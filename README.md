@@ -4,7 +4,9 @@
 
 AMIR is a four-wheel omnidirectional robot built around ROS 2. The goal is to navigate with a 2D LiDAR while moving forward, sideways, and diagonally without having to turn first.
 
-The current code translates joystick input into velocity commands and converts those commands into four wheel speeds. The motor controller drives paired PWM outputs through `pigpio`. The joystick maps forward motion and turning. Other publishers can also command lateral motion on `/cmd_vel`.
+[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [Gazebo demo](#try-planar-motion-in-gazebo)
+
+The joystick commands forward motion and turning. Other publishers can also command lateral motion on `/cmd_vel`. The controller converts those commands into four wheel rates and drives paired PWM outputs through `pigpio`.
 
 **Project status** — The encoder node currently publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. The SLAM and Nav2 launch files start individual components. Autonomous navigation still needs measured odometry, a complete transform tree, and a configured navigation stack. The Gazebo demo illustrates ideal body motion without wheel dynamics or LiDAR.
 
@@ -115,7 +117,7 @@ ros2 launch amir_bringup bringup.launch.py --show-args
 
 Motor output requires the Python `pigpio` module and a running `pigpiod` daemon on a compatible Raspberry Pi. If the module is absent, the controller logs wheel commands. Verify the daemon connection separately when using GPIO.
 
-Before powering the motors, check the pin pairs, wheel dimensions, and joystick mapping against your hardware. The controller holds the last command, so keep the wheels clear of the ground during bench tests.
+Before powering the motors, check the pin pairs, wheel dimensions, and joystick mapping against your hardware. Read the [bench checklist](docs/hardware.md#before-a-bench-test) first. **The controller holds the last command and can reach full duty even at low requested speeds.** Keep the wheels clear of the ground and provide an independent power cutoff.
 
 | Configuration | What to set |
 | --- | --- |

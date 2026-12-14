@@ -1,0 +1,6 @@
+Item,Quantity,Source,Specification to confirm
+Omni wheel,4,Project description and four controller channels,Radius defaults to 33 mm - confirm roller geometry
+Motor output channel,4,Four forward/reverse GPIO pairs,Driver part number and input mode
+GPIO host,1,pigpio interface,Compatible Raspberry Pi model and GPIO availability
+2D LiDAR,1,rplidar_ros launch configuration,Sensor model and serial settings
+Joystick,1,Optional joy_node input,Axis mapping and device compatibility
