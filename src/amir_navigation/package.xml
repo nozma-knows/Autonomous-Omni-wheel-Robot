@@ -2,7 +2,7 @@
 <package format="3">
   <name>amir_navigation</name>
   <version>0.1.0</version>
-  <description>SLAM and navigation launch files, parameters, and maps for AMIR.</description>
+  <description>SLAM and navigation launch files and parameters for AMIR.</description>
   <maintainer email="58397985+nozma-knows@users.noreply.github.com">Noah Milberger</maintainer>
   <license>Apache-2.0</license>
 

@@ -1,10 +1,12 @@
 # Autonomous Omni-Wheel Robot (AMIR)
 
+[![ROS 2 build and tests](https://github.com/nozma-knows/Autonomous-Omni-wheel-Robot/actions/workflows/ros.yml/badge.svg)](https://github.com/nozma-knows/Autonomous-Omni-wheel-Robot/actions/workflows/ros.yml)
+
 AMIR is a four-wheel omnidirectional robot built around ROS 2. The goal is to navigate with a 2D LiDAR while moving forward, sideways, and diagonally without having to turn first.
 
 The current code translates joystick input into velocity commands and converts those commands into four wheel speeds. The motor controller drives paired PWM outputs through `pigpio`. The joystick maps forward motion and turning. Other publishers can also command lateral motion on `/cmd_vel`.
 
-**Project status** — The encoder node currently publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. The RViz view and maps are placeholders. The SLAM and Nav2 launch files start individual components. Autonomous navigation still needs measured odometry, a complete transform tree, and a configured navigation stack. This workspace does not include a Gazebo simulation.
+**Project status** — The encoder node currently publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. The SLAM and Nav2 launch files start individual components. Autonomous navigation still needs measured odometry, a complete transform tree, and a configured navigation stack. The Gazebo demo illustrates ideal body motion without wheel dynamics or LiDAR.
 
 ## How commands reach the wheels
 
@@ -69,16 +71,44 @@ Each package lives under `src/`. The workspace root is where you run `colcon bui
 | [amir_description](src/amir_description/) | Xacro robot description and RViz configuration |
 | [amir_hardware](src/amir_hardware/) | Motor output, encoder publisher, and hardware parameters |
 | [amir_teleop](src/amir_teleop/) | Joystick mapping and axis parameters |
-| [amir_navigation](src/amir_navigation/) | SLAM Toolbox and Nav2 launch files, parameters, and map placeholders |
-| [amir_msgs](src/amir_msgs/) | Reserved for custom ROS interfaces. The current nodes use standard messages. |
+| [amir_navigation](src/amir_navigation/) | SLAM Toolbox and Nav2 launch files and parameters |
+| [amir_simulation](src/amir_simulation/) | Gazebo planar motion demo and ROS bridge |
+
+## Run the tests
+
+From the repository root, run the wheel and joystick tests with Python 3 and pytest 7 or later. The ROS callback test is skipped when `rclpy` is unavailable.
+
+```bash
+python3 -m pytest -q
+```
+
+## Try planar motion in Gazebo
+
+On Ubuntu 24.04 with ROS 2 Jazzy and Gazebo Harmonic, source ROS and run these commands from the repository root.
+
+```bash
+rosdep install --from-paths src/amir_simulation --ignore-src -y
+colcon build --packages-select amir_simulation --symlink-install
+source install/setup.bash
+ros2 launch amir_simulation demo.launch.py
+```
+
+In a second ROS terminal, send a diagonal command and then stop. The orange stripe marks the front of the model. It should move forward and left without changing its heading.
+
+```bash
+ros2 topic pub --once /sim/cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.2, y: 0.2}}'
+ros2 topic pub --once /sim/cmd_vel geometry_msgs/msg/Twist '{}'
+```
+
+Gazebo holds the last command. The [demo world](src/amir_simulation/worlds/planar.sdf) uses a separate velocity topic and starts no hardware nodes. It applies velocity directly to a visual approximation of the chassis, bypassing the wheel controller. It cannot validate traction, motor output, mapping, or navigation.
 
 ## Robot setup
 
 On the robot, start a fresh terminal with ROS 2 sourced. From the workspace root, install the ROS dependencies and build all packages.
 
 ```bash
-rosdep install --from-paths src --ignore-src -r -y
-colcon build --symlink-install
+rosdep install --from-paths src --ignore-src --skip-keys="ros_gz_sim ros_gz_bridge" -y
+colcon build --packages-skip amir_simulation --symlink-install
 source install/setup.bash
 ros2 launch amir_bringup bringup.launch.py --show-args
 ```
@@ -101,6 +131,12 @@ ros2 launch amir_bringup bringup.launch.py use_slam:=false
 
 # Run the base and LiDAR with an external velocity publisher
 ros2 launch amir_bringup bringup.launch.py use_slam:=false use_joy:=false
+```
+
+On a machine with RViz and the workspace installed, open the LiDAR view while the driver publishes `/scan`. The fixed frame is `laser_frame`, so the scan can be inspected before the base transforms are available.
+
+```bash
+rviz2 -d "$(ros2 pkg prefix --share amir_description)/rviz/view_config.rviz"
 ```
 
 ### Launch options

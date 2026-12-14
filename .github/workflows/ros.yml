@@ -1,0 +1,45 @@
+name: ROS 2
+on:
+  push:
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+      - 'hardware/**'
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  jazzy:
+    runs-on: ubuntu-24.04
+    container: ros:jazzy-ros-base
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install test and simulation dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends python3-colcon-common-extensions \
+            python3-pytest ros-jazzy-xacro ros-jazzy-ros-gz-sim ros-jazzy-ros-gz-bridge
+      - name: Build the workspace
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          colcon build --event-handlers console_direct+
+      - name: Test wheel commands and joystick mapping
+        run: |
+          source install/setup.bash
+          colcon test --packages-select amir_hardware amir_teleop --return-code-on-test-failure
+          colcon test-result --verbose
+      - name: Check installed launch files and load the Gazebo world headlessly
+        run: |
+          source install/setup.bash
+          ros2 launch amir_bringup bringup.launch.py --show-args
+          ros2 launch amir_simulation demo.launch.py --show-args
+          world="$(ros2 pkg prefix --share amir_simulation)/worlds/planar.sdf"
+          timeout 60 gz sim -s -r --iterations 10 "$world"

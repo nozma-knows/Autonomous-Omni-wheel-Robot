@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>amir_simulation</name>
+  <version>0.1.0</version>
+  <description>Gazebo planar motion demo for AMIR.</description>
+  <maintainer email="58397985+nozma-knows@users.noreply.github.com">Noah Milberger</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

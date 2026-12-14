@@ -1,8 +1,10 @@
-
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import Joy
 from geometry_msgs.msg import Twist
+
+from amir_teleop.mapping import joystick_velocity
+
 
 class TeleopJoystickNode(Node):
     def __init__(self):
@@ -20,8 +22,10 @@ class TeleopJoystickNode(Node):
 
     def cb(self, msg: Joy):
         twist = Twist()
-        twist.linear.x  = msg.axes[self.axis_linear] * self.scale_linear
-        twist.angular.z = msg.axes[self.axis_angular] * self.scale_angular
+        twist.linear.x, twist.angular.z = joystick_velocity(
+            msg.axes, self.axis_linear, self.axis_angular,
+            self.scale_linear, self.scale_angular,
+        )
         self.pub.publish(twist)
 
 def main():
