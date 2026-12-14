@@ -1,0 +1,6 @@
+teleop_joystick_node:
+  ros__parameters:
+    axis_linear: 1
+    axis_angular: 0
+    scale_linear: 0.5
+    scale_angular: 1.0

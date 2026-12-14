@@ -2,9 +2,22 @@
 <package format="3">
   <name>amir_bringup</name>
   <version>0.1.0</version>
-  <description>amir_bringup package</description>
-  <maintainer email="you@example.com">Your Name</maintainer>
-  <license>MIT</license>
-  <buildtool_depend>ament_python</buildtool_depend>
-  <exec_depend>launch</exec_depend><exec_depend>launch_ros</exec_depend>
+  <description>Launch files for the AMIR mobile robot.</description>
+  <maintainer email="58397985+nozma-knows@users.noreply.github.com">Noah Milberger</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>amir_description</exec_depend>
+  <exec_depend>amir_hardware</exec_depend>
+  <exec_depend>amir_navigation</exec_depend>
+  <exec_depend>amir_teleop</exec_depend>
+  <exec_depend>joy</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>rplidar_ros</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
 </package>

@@ -2,9 +2,14 @@
 <package format="3">
   <name>amir_teleop</name>
   <version>0.1.0</version>
-  <description>amir_teleop package</description>
-  <maintainer email="you@example.com">Your Name</maintainer>
-  <license>MIT</license>
-  <buildtool_depend>ament_python</buildtool_depend>
-  <exec_depend>rclpy</exec_depend><exec_depend>sensor_msgs</exec_depend><exec_depend>geometry_msgs</exec_depend>
+  <description>Joystick velocity commands for AMIR.</description>
+  <maintainer email="58397985+nozma-knows@users.noreply.github.com">Noah Milberger</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
 </package>
