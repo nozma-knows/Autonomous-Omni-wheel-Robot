@@ -4,11 +4,25 @@
 
 AMIR is a four-wheel omnidirectional robot built around ROS 2. The goal is to navigate with a 2D LiDAR while moving forward, sideways, and diagonally without having to turn first.
 
-[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [RPLIDAR A1 test](docs/hardware.md#lidar-check) · [Simulated SLAM](docs/simulation.md) · [Gazebo demo](#try-planar-motion-in-gazebo)
+[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [RPLIDAR A1 test](docs/hardware.md#lidar-check) · [Simulated SLAM](docs/simulation.md) · [Autonomous exploration](docs/exploration.md) · [Gazebo demo](#try-planar-motion-in-gazebo)
 
 The joystick commands forward motion and turning. Other publishers can also command lateral motion on `/cmd_vel`. The controller converts those commands into four wheel rates and drives paired PWM outputs through `pigpio`.
 
-**Project status** — The encoder node currently publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. The SLAM and Nav2 launch files start individual components. Autonomous navigation still needs measured odometry, a complete transform tree, and a configured navigation stack. The separate Gazebo obstacle course supports manual mapping with simulated LiDAR and ideal pose-based odometry.
+**Physical robot** — The encoder node publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. Hardware navigation still needs measured odometry, a complete transform tree and a configured navigation stack.
+
+## Explore an unknown course autonomously
+
+The [exploration guide](docs/exploration.md) covers building and testing phases 3 and 4 on Ubuntu 24.04 with ROS 2 Jazzy. Gazebo supplies simulated LiDAR and ideal odometry. Nav2 uses the live SLAM map for omnidirectional motion. The explorer selects a reachable viewpoint near unknown space, sends it to Nav2 and repeats as the map grows. No saved map or keyboard driving is needed.
+
+From a built and sourced exploration workspace, run one of these modes at a time.
+
+```bash
+export ROS_DOMAIN_ID=43 GZ_PARTITION=amir_exploration
+# Autonomous exploration
+ros2 launch amir_exploration autonomous_exploration.launch.py
+# Alternatively, select goals yourself in RViz
+ros2 launch amir_exploration autonomous_exploration.launch.py explore:=false
+```
 
 ## Map an obstacle course in Gazebo
 
@@ -98,10 +112,11 @@ Each package lives under `src/`. The workspace root is where you run `colcon bui
 | [amir_teleop](src/amir_teleop/) | Joystick mapping and axis parameters |
 | [amir_navigation](src/amir_navigation/) | SLAM Toolbox and Nav2 launch files and parameters |
 | [amir_simulation](src/amir_simulation/) | Gazebo obstacle course, simulated LiDAR, SLAM and planar demo |
+| [amir_exploration](src/amir_exploration/) | Simulated Nav2 navigation and autonomous frontier exploration |
 
 ## Run the tests
 
-From the repository root, run the offline simulation, LiDAR launch, wheel, and joystick tests with Python 3 and pytest 7 or later. The ROS callback test is skipped when `rclpy` is unavailable.
+From the repository root, run the offline exploration, simulation, LiDAR launch, wheel, and joystick tests with Python 3 and pytest 7 or later. The ROS callback test is skipped when `rclpy` is unavailable.
 
 ```bash
 python3 -m pytest -q
@@ -136,8 +151,8 @@ Use the [A1 bench test](docs/hardware.md#lidar-check) on Ubuntu 24.04 with ROS 2
 On the robot, start a fresh terminal with ROS 2 sourced. From the workspace root, install the ROS dependencies and build all packages.
 
 ```bash
-rosdep install --from-paths src --ignore-src --skip-keys="ros_gz_sim ros_gz_bridge" -y
-colcon build --packages-skip amir_simulation --symlink-install
+rosdep install --from-paths src/amir_{bringup,description,hardware,navigation,teleop} --ignore-src -y
+colcon build --packages-skip amir_simulation amir_exploration --symlink-install
 source install/setup.bash
 ros2 launch amir_bringup bringup.launch.py --show-args
 ```
@@ -176,7 +191,7 @@ rviz2 -d "$(ros2 pkg prefix --share amir_description)/rviz/view_config.rviz"
 | `use_slam` | `true` | Start the synchronous SLAM Toolbox node. |
 | `use_nav2` | `false` | Start only the Nav2 behavior tree navigator. |
 
-Setting `use_nav2:=true` alone cannot drive the robot to a goal. The launch files do not bring up the planner, controller, or lifecycle manager. The navigation parameter files currently set only the clock source. Mapping also needs a transform from `base_link` to `laser_frame` and a live transform from `odom` to `base_link`.
+Setting `use_nav2:=true` alone cannot drive the robot to a goal. The hardware launch files do not bring up the planner, controller, or lifecycle manager. The navigation parameter files currently set only the clock source. Mapping also needs a transform from `base_link` to `laser_frame` and a live transform from `odom` to `base_link`.
 
 ## License
 
