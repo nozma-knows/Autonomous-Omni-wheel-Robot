@@ -51,4 +51,5 @@ jobs:
           LIBGL_ALWAYS_SOFTWARE: '1'
         run: |
           source /opt/ros/jazzy/setup.bash
+          source install/setup.bash
           xvfb-run -a python3 src/amir_simulation/test/smoke_slam.py
