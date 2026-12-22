@@ -70,6 +70,19 @@ Visualization Manager:
       Head Length: 0.10
       Shaft Radius: 0.035
       Head Radius: 0.08
+    - Class: rviz_default_plugins/Pose
+      Name: Home
+      Enabled: true
+      Topic:
+        Value: /exploration/home
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Color: 0; 178; 115
+      Shape: Arrow
+      Shaft Length: 0.32
+      Head Length: 0.12
+      Shaft Radius: 0.045
+      Head Radius: 0.10
   Tools:
     - Class: rviz_default_plugins/Interact
     - Class: rviz_default_plugins/MoveCamera

@@ -54,7 +54,7 @@ jobs:
           source /opt/ros/jazzy/setup.bash
           source install/setup.bash
           xvfb-run -a python3 src/amir_simulation/test/smoke_slam.py
-      - name: Verify autonomous exploration from a fresh map
+      - name: Verify exploration, early return and map export
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
         run: |

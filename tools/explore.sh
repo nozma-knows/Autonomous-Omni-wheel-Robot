@@ -21,5 +21,5 @@ if ! rosdep check --from-paths src/amir_simulation src/amir_exploration --ignore
 fi
 colcon build --packages-up-to amir_exploration --symlink-install
 source install/setup.bash
-export ROS_DOMAIN_ID=43 GZ_PARTITION=amir_exploration
+export ROS_DOMAIN_ID=44 GZ_PARTITION=amir_mission
 exec ros2 launch amir_exploration autonomous_exploration.launch.py "$@"
