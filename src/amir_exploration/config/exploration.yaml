@@ -1,0 +1,6 @@
+frontier_explorer:
+  ros__parameters:
+    clearance: 0.30          # meters from the center to obstacles and unknown space
+    min_frontier_size: 0.30 # meters of connected frontier cells
+    goal_timeout: 75.0      # seconds of simulation time
+    max_failures: 5         # consecutive failed Nav2 actions before pausing

@@ -2,7 +2,7 @@
 
 The [SLAM simulation](../docs/simulation.md) builds a fresh occupancy grid from laser scans. It does not preload a map. Each saved grid consists of a YAML file with the origin, resolution and thresholds, and a PGM image with the same base name. Keep the pair together so the relative image path resolves.
 
-To save a run, stop the robot with `k` and leave SLAM running. In a terminal with the same ROS domain as the simulation, run these commands from the workspace root.
+To save a run, pause [autonomous exploration](../docs/exploration.md#pause-and-resume) or press `k` during keyboard driving. Wait for the robot to stop and leave SLAM running. In a terminal with the same ROS domain as the simulation, run these commands from the workspace root.
 
 ```bash
 source /opt/ros/jazzy/setup.bash
