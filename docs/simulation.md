@@ -109,12 +109,12 @@ If the map is blank, check `ros2 topic echo /clock --once`, then `ros2 topic ech
 Press **k** and wait for the map to update. Save a new occupancy grid in Terminal 3 while SLAM is running.
 
 ```bash
-mkdir -p ~/maps
-ros2 run nav2_map_server map_saver_cli -f "$HOME/maps/amir_$(date +%Y%m%d_%H%M%S)" \
+mkdir -p maps
+ros2 run nav2_map_server map_saver_cli -f "maps/amir_obstacle_course_$(date +%Y%m%d_%H%M%S)" --fmt pgm \
   --ros-args -p use_sim_time:=true -p save_map_timeout:=10.0
 ```
 
-The YAML and image are a static map. Continuing the same mapping session later would require saving the SLAM Toolbox pose graph separately. Stop teleop and the simulation with Ctrl+C. If teleop disconnects mid-command, send a stop from a sourced terminal.
+Keep the YAML and image together in [maps/](../maps/README.md). The map guide also explains how to save the pose graph for continued mapping. Stop teleop and the simulation with Ctrl+C. If teleop disconnects mid-command, send a stop from a sourced terminal.
 
 ```bash
 ros2 topic pub --once /sim/cmd_vel geometry_msgs/msg/Twist '{}'
