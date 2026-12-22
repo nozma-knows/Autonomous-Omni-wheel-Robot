@@ -9,6 +9,7 @@ from launch.conditions import IfCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node, SetParameter
+from launch_ros.parameter_descriptions import ParameterValue
 
 
 def generate_launch_description():
@@ -29,6 +30,10 @@ def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument('explore', default_value='true', choices=['true', 'false'],
                               description='Choose goals autonomously. Disable for RViz goals.'),
+        DeclareLaunchArgument('finish_mission', default_value='true', choices=['true', 'false'],
+                              description='Return home and save the map after exploration.'),
+        DeclareLaunchArgument('map_directory', default_value=str(Path.cwd() / 'maps'),
+                              description='Parent directory for unique map snapshots.'),
         DeclareLaunchArgument('use_rviz', default_value='true', choices=['true', 'false']),
         DeclareLaunchArgument('headless', default_value='false', choices=['true', 'false'],
                               description='Hide the Gazebo GUI. Laser rendering is still required.'),
@@ -50,7 +55,10 @@ def generate_launch_description():
              parameters=[{'autostart': True, 'node_names': [s[1] for s in servers]}]),
         Node(package='amir_exploration', executable='frontier_explorer',
              condition=IfCondition(LaunchConfiguration('explore')), output='screen',
-             parameters=[str(share / 'config' / 'exploration.yaml')]),
+             parameters=[str(share / 'config' / 'exploration.yaml'), {
+                 'finish_mission': ParameterValue(LaunchConfiguration('finish_mission'), value_type=bool),
+                 'map_directory': ParameterValue(LaunchConfiguration('map_directory'), value_type=str),
+             }]),
         Node(package='rviz2', executable='rviz2', output='screen',
              condition=IfCondition(LaunchConfiguration('use_rviz')),
              arguments=['-d', str(share / 'rviz' / 'exploration.rviz')]),

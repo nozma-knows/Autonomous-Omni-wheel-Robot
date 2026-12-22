@@ -12,13 +12,13 @@ The joystick commands forward motion and turning. Other publishers can also comm
 
 ## Explore an unknown course autonomously
 
-The [exploration guide](docs/exploration.md) covers building and testing phases 3 and 4 on Ubuntu 24.04 with ROS 2 Jazzy. Gazebo supplies simulated LiDAR and ideal odometry. Nav2 uses the live SLAM map for omnidirectional motion. The explorer selects a reachable viewpoint near unknown space, sends it to Nav2 and repeats as the map grows. No saved map or keyboard driving is needed.
+The [exploration guide](docs/exploration.md) covers building and testing phases 3–5 on Ubuntu 24.04 with ROS 2 Jazzy. Gazebo supplies simulated LiDAR and ideal odometry. Nav2 uses the live SLAM map for omnidirectional motion. The explorer selects a reachable viewpoint near unknown space, sends it to Nav2 and repeats as the map grows. When exploration ends, AMIR drives back to its starting position and heading, verifies it has stopped and [saves a Nav2 map](docs/exploration.md#return-home-and-save). Each run starts with an unknown map.
 
 From a built and sourced exploration workspace, run one of these modes at a time.
 
 ```bash
-export ROS_DOMAIN_ID=43 GZ_PARTITION=amir_exploration
-# Autonomous exploration
+export ROS_DOMAIN_ID=44 GZ_PARTITION=amir_mission
+# Explore, return home and save a map
 ros2 launch amir_exploration autonomous_exploration.launch.py
 # Alternatively, select goals yourself in RViz
 ros2 launch amir_exploration autonomous_exploration.launch.py explore:=false
@@ -116,7 +116,7 @@ Each package lives under `src/`. The workspace root is where you run `colcon bui
 
 ## Run the tests
 
-From the repository root, run the offline exploration, simulation, LiDAR launch, wheel, and joystick tests with Python 3 and pytest 7 or later. The ROS callback test is skipped when `rclpy` is unavailable.
+From the repository root, run the offline exploration, simulation, LiDAR launch, wheel, and joystick tests with Python 3 and pytest 7 or later. ROS callback tests are skipped when `rclpy` is unavailable.
 
 ```bash
 python3 -m pytest -q

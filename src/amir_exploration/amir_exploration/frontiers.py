@@ -82,6 +82,9 @@ def viewpoints(grid, robot, clearance=0.30, min_frontier_size=0.30):
     # Conservative square footprint including the robot's circumscribed circle.
     # Treat unknown space and the edge of the current map as blocked.
     pad = max(1, ceil(clearance / res - 0.5))
+    # Nav2 can finish up to 14 cm off the requested pose. Give endpoints
+    # extra clearance so the next search can start even after that offset.
+    goal_pad = pad + ceil(0.14 / res)
     blocked = _prefix(grid, lambda v: v != 0)
     unknown = _prefix(grid, lambda v: v < 0)
     safe = bytearray(w * h)
@@ -115,10 +118,10 @@ def viewpoints(grid, robot, clearance=0.30, min_frontier_size=0.30):
 
     # Look back from the unknown boundary for a safe observation pose. Keep
     # multiple options on long frontiers instead of aiming at a centroid in a wall.
-    limit = pad + ceil(0.30 / res)
+    limit = goal_pad + ceil(0.30 / res)
     offsets = sorted((dx*dx + dy*dy, dx, dy)
                      for dx in range(-limit, limit+1) for dy in range(-limit, limit+1)
-                     if pad*pad <= dx*dx + dy*dy <= limit*limit)
+                     if goal_pad*goal_pad <= dx*dx + dy*dy <= limit*limit)
     candidates = {}
     for group in _clusters(frontier, w):
         if len(group) * res < min_frontier_size:
@@ -133,7 +136,9 @@ def viewpoints(grid, robot, clearance=0.30, min_frontier_size=0.30):
                 if not (0 <= col < w and 0 <= row < h):
                     continue
                 j = row*w + col
-                if distance[j] < 0:
+                if (distance[j] < 0 or not (goal_pad <= col < w-goal_pad
+                                            and goal_pad <= row < h-goal_pad)
+                        or blocked(col, row, goal_pad)):
                     continue
                 # Reject approaches through a thin wall or across unknown gaps.
                 n = max(abs(dx), abs(dy))

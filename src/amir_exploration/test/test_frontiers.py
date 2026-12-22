@@ -18,13 +18,13 @@ class FrontierTest(unittest.TestCase):
         goals = viewpoints(grid, (0, 0))
         self.assertTrue(goals)
         best = goals[0]
-        self.assertAlmostEqual(best.x, 1.65)
+        self.assertAlmostEqual(best.x, 1.45)
         self.assertLess(abs(best.y), 0.2)
         self.assertGreater(best.gain, 0.5)
         for goal in goals:
             x, y = grid.cell(goal.x, goal.y)
             self.assertTrue(all(grid.cells[j*grid.width+i] == 0
-                                for j in range(y-3, y+4) for i in range(x-3, x+4)))
+                                for j in range(y-5, y+6) for i in range(x-5, x+6)))
 
     def test_wall_and_narrow_gap_block_the_frontier(self):
         grid = room()
@@ -57,5 +57,5 @@ class FrontierTest(unittest.TestCase):
         grid = Grid(60, 40, 0.1, 10, -4, math.pi/2, base.cells)
         self.assertEqual(grid.cell(*grid.world(25, 13)), (25, 13))
         goal = viewpoints(grid, grid.world(10, 20))[0]
-        self.assertAlmostEqual(goal.y, -1.35)
+        self.assertAlmostEqual(goal.y, -1.55)
         self.assertLess(abs(goal.x - 8), 0.2)
