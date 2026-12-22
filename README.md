@@ -4,11 +4,34 @@
 
 AMIR is a four-wheel omnidirectional robot built around ROS 2. The goal is to navigate with a 2D LiDAR while moving forward, sideways, and diagonally without having to turn first.
 
-[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [Gazebo demo](#try-planar-motion-in-gazebo)
+[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [RPLIDAR A1 test](docs/hardware.md#lidar-check) · [Simulated SLAM](docs/simulation.md) · [Gazebo demo](#try-planar-motion-in-gazebo)
 
 The joystick commands forward motion and turning. Other publishers can also command lateral motion on `/cmd_vel`. The controller converts those commands into four wheel rates and drives paired PWM outputs through `pigpio`.
 
-**Project status** — The encoder node currently publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. The SLAM and Nav2 launch files start individual components. Autonomous navigation still needs measured odometry, a complete transform tree, and a configured navigation stack. The Gazebo demo illustrates ideal body motion without wheel dynamics or LiDAR.
+**Project status** — The encoder node currently publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. The SLAM and Nav2 launch files start individual components. Autonomous navigation still needs measured odometry, a complete transform tree, and a configured navigation stack. The separate Gazebo obstacle course supports manual mapping with simulated LiDAR and ideal pose-based odometry.
+
+## Map an obstacle course in Gazebo
+
+![Gazebo obstacle course on the left and the occupancy grid with live LiDAR returns in RViz on the right](docs/images/amir-slam.png)
+
+*AMIR mapping the 10 m × 10 m course in an Ubuntu 24.04 VM. Orange points show live laser returns. Black cells mark obstacles, white cells mark open space and gray-green areas are still unknown.*
+
+Follow the [Ubuntu setup and driving guide](docs/simulation.md) to build **v0.2.0** with ROS 2 Jazzy and Gazebo Harmonic. It covers dependency installation, a simulation test, a driving loop and map export. No physical robot is required.
+
+From the built workspace, run the following in two terminals. In both, first run `source /opt/ros/jazzy/setup.bash`, `source install/setup.bash` and `export ROS_DOMAIN_ID=42 GZ_PARTITION=amir_course`. Leave hardware bringup and other Gazebo worlds stopped.
+
+**Terminal 1** starts Gazebo, the simulated A1, SLAM Toolbox and RViz.
+
+```bash
+ros2 launch amir_simulation slam_sim.launch.py
+```
+
+**Terminal 2** sends keyboard commands to the simulation. Press `i` to move forward, `Shift+J` or `Shift+L` to strafe and `k` to stop. Releasing a key leaves the previous command active.
+
+```bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args \
+  -r cmd_vel:=/sim/cmd_vel -p speed:=0.3 -p turn:=0.5
+```
 
 ## How commands reach the wheels
 
@@ -74,11 +97,11 @@ Each package lives under `src/`. The workspace root is where you run `colcon bui
 | [amir_hardware](src/amir_hardware/) | Motor output, encoder publisher, and hardware parameters |
 | [amir_teleop](src/amir_teleop/) | Joystick mapping and axis parameters |
 | [amir_navigation](src/amir_navigation/) | SLAM Toolbox and Nav2 launch files and parameters |
-| [amir_simulation](src/amir_simulation/) | Gazebo planar motion demo and ROS bridge |
+| [amir_simulation](src/amir_simulation/) | Gazebo obstacle course, simulated LiDAR, SLAM and planar demo |
 
 ## Run the tests
 
-From the repository root, run the wheel and joystick tests with Python 3 and pytest 7 or later. The ROS callback test is skipped when `rclpy` is unavailable.
+From the repository root, run the offline simulation, LiDAR launch, wheel, and joystick tests with Python 3 and pytest 7 or later. The ROS callback test is skipped when `rclpy` is unavailable.
 
 ```bash
 python3 -m pytest -q
@@ -103,6 +126,10 @@ ros2 topic pub --once /sim/cmd_vel geometry_msgs/msg/Twist '{}'
 ```
 
 Gazebo holds the last command. The [demo world](src/amir_simulation/worlds/planar.sdf) uses a separate velocity topic and starts no hardware nodes. It applies velocity directly to a visual approximation of the chassis, bypassing the wheel controller. It cannot validate traction, motor output, mapping, or navigation.
+
+## Test the RPLIDAR A1 by itself
+
+Use the [A1 bench test](docs/hardware.md#lidar-check) on Ubuntu 24.04 with ROS 2 Jazzy. It starts only the driver by default. Add `use_rviz:=true` for the existing scan view. Full robot bringup always starts the wheel controller, even with the joystick disabled.
 
 ## Robot setup
 

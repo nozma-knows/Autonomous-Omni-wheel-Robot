@@ -55,4 +55,6 @@ This is open-loop control. The original normalization preserves wheel ratios but
 
 ## Simulation boundary
 
-The [Gazebo world](../src/amir_simulation/worlds/planar.sdf) receives `/sim/cmd_vel` through a one-way ROS-to-Gazebo bridge. It uses ideal velocity control in zero gravity. The marker and fixed wheel visuals show orientation. The wheel radius and offsets come from the controller defaults, while deck size and wheel width are illustrative. No motor, contact, encoder or LiDAR model participates in this demo.
+The [planar demo](../src/amir_simulation/worlds/planar.sdf) receives `/sim/cmd_vel` through a one-way ROS-to-Gazebo bridge. It uses ideal velocity control in zero gravity. The marker and fixed wheel visuals show orientation. The wheel radius and offsets come from the controller defaults, while deck size and wheel width are illustrative. No motor, contact, encoder or LiDAR model participates in this demo.
+
+The [SLAM simulation](simulation.md) adds a separate obstacle course, a simulated laser, pose-based odometry and a complete simulation transform tree. It uses the same isolated command topic. Its mapping configuration is independent of the physical robot launch and preserves the hardware defaults.
