@@ -4,7 +4,7 @@
 
 AMIR is a four-wheel omnidirectional robot built around ROS 2. The goal is to navigate with a 2D LiDAR while moving forward, sideways, and diagonally without having to turn first.
 
-[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [RPLIDAR A1 test](docs/hardware.md#lidar-check) · [Simulated SLAM](docs/simulation.md) · [Autonomous exploration](docs/exploration.md) · [Gazebo demo](#try-planar-motion-in-gazebo)
+[Architecture and wheel math](docs/architecture.md) · [GPIO diagram](docs/hardware.md) · [Component list](hardware/bom.csv) · [RPLIDAR A1 test](docs/hardware.md#lidar-check) · [Simulated SLAM](docs/simulation.md) · [Autonomous exploration](docs/exploration.md) · [Saved-map navigation](docs/saved-navigation.md) · [Gazebo demo](#try-planar-motion-in-gazebo)
 
 The joystick commands forward motion and turning. Other publishers can also command lateral motion on `/cmd_vel`. The controller converts those commands into four wheel rates and drives paired PWM outputs through `pigpio`.
 
@@ -23,6 +23,16 @@ ros2 launch amir_exploration autonomous_exploration.launch.py
 # Alternatively, select goals yourself in RViz
 ros2 launch amir_exploration autonomous_exploration.launch.py explore:=false
 ```
+
+## Navigate the saved course
+
+[Phase 6](docs/saved-navigation.md) loads a saved Phase 5 map, localizes AMIR with AMCL and lets you choose destinations in RViz. To watch a trip to the east room in the Ubuntu VM, run this command at the workspace root.
+
+```bash
+bash tools/explore.sh --saved-map destination:=east
+```
+
+Omit `destination:=east` to start stationary. Use **2D Goal Pose** to click a destination and drag to set the heading. The simulator uses only `/sim/cmd_vel` for driving.
 
 ## Map an obstacle course in Gazebo
 
@@ -112,7 +122,7 @@ Each package lives under `src/`. The workspace root is where you run `colcon bui
 | [amir_teleop](src/amir_teleop/) | Joystick mapping and axis parameters |
 | [amir_navigation](src/amir_navigation/) | SLAM Toolbox and Nav2 launch files and parameters |
 | [amir_simulation](src/amir_simulation/) | Gazebo obstacle course, simulated LiDAR, SLAM and planar demo |
-| [amir_exploration](src/amir_exploration/) | Simulated Nav2 navigation and autonomous frontier exploration |
+| [amir_exploration](src/amir_exploration/) | Simulated Nav2 navigation, autonomous exploration and saved-map localization |
 
 ## Run the tests
 

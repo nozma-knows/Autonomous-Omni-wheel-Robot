@@ -1,0 +1,24 @@
+amcl:
+  ros__parameters:
+    global_frame_id: map
+    odom_frame_id: odom
+    base_frame_id: base_link
+    scan_topic: /scan
+    map_topic: /map
+    tf_broadcast: true
+    robot_model_type: nav2_amcl::OmniMotionModel
+    # The simulation has ideal odometry. These values need retuning on wheels.
+    alpha1: 0.01
+    alpha2: 0.01
+    alpha3: 0.01
+    alpha4: 0.01
+    alpha5: 0.01
+    laser_model_type: likelihood_field
+    laser_max_range: 12.0
+    max_beams: 90
+    min_particles: 500
+    max_particles: 2000
+    update_min_d: 0.05
+    update_min_a: 0.05
+    transform_tolerance: 0.5
+    # The launcher supplies set_initial_pose and initial_pose.* separately.

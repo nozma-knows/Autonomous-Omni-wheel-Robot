@@ -16,7 +16,7 @@ from std_msgs.msg import String
 from std_srvs.srv import SetBool, Trigger
 
 from amir_exploration.mission import at_home
-from measure_course import read_map
+from amir_exploration.saved_map import read_map
 
 
 def planar(pose):

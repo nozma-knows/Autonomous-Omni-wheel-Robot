@@ -14,6 +14,7 @@ setup(
         ('share/' + name, ['package.xml']),
         ('share/' + name + '/launch', glob('launch/*.launch.py')),
         ('share/' + name + '/config', glob('config/*.yaml')),
+        ('share/' + name + '/maps/course', glob('maps/course/map.*')),
         ('share/' + name + '/rviz', glob('rviz/*.rviz')),
     ],
     install_requires=['setuptools'],
@@ -24,6 +25,7 @@ setup(
     description='Live Nav2 navigation and frontier exploration for simulated AMIR.',
     license='Apache-2.0',
     entry_points={'console_scripts': [
+        'course_destination = amir_exploration.destination:main',
         'frontier_explorer = amir_exploration.explorer:main',
     ]},
 )

@@ -4,6 +4,8 @@ The [SLAM simulation](../docs/simulation.md) builds a fresh occupancy grid from 
 
 [Phase 5](../docs/exploration.md#return-home-and-save) saves `map.yaml` and `map.pgm` in a new timestamped subdirectory here when AMIR returns home and stops. The `/exploration/saved_map` topic gives the YAML path.
 
+[Saved-map navigation](../docs/saved-navigation.md) can load any complete Phase 5 map of this course by its YAML path. The default [YAML](../src/amir_exploration/maps/course/map.yaml) and [PGM](../src/amir_exploration/maps/course/map.pgm) are packaged with the ROS node so they also work from an installed workspace. That autonomous run reached 17 exploration goals and returned home. Its connected free floor coverage was 96.61%.
+
 ## Manual export
 
 To save a run manually, pause [autonomous exploration](../docs/exploration.md#pause-and-resume) or press `k` during keyboard driving. Wait for the robot to stop and leave SLAM running. In a terminal with the same ROS domain as the simulation, run these commands from the workspace root.

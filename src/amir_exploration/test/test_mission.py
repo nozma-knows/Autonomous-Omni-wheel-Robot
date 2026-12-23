@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from amir_exploration.frontiers import Grid
 from amir_exploration.mission import StopCheck, at_home, save_map
-from measure_course import read_pgm
+from amir_exploration.saved_map import read_pgm
 
 
 class ArrivalTest(unittest.TestCase):
