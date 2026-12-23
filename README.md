@@ -10,6 +10,8 @@ The joystick commands forward motion and turning. Other publishers can also comm
 
 **Physical robot** — The encoder node publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. Hardware navigation still needs measured odometry, a complete transform tree and a configured navigation stack.
 
+**Phase 7 controller** — [Rev A.2 hardware](hardware/README.md) includes the [schematic PDF](hardware/kicad/reviews/AMIR-Rev-A2-review.pdf), KiCad projects and [bench plan](hardware/kicad/rev-a2.md). This engineering prototype is on hold for layout, fabrication and power-up. Keep the legacy GPIO motor node disconnected from this board.
+
 ## Explore an unknown course autonomously
 
 The [exploration guide](docs/exploration.md) covers building and testing phases 3–5 on Ubuntu 24.04 with ROS 2 Jazzy. Gazebo supplies simulated LiDAR and ideal odometry. Nav2 uses the live SLAM map for omnidirectional motion. The explorer selects a reachable viewpoint near unknown space, sends it to Nav2 and repeats as the map grows. When exploration ends, AMIR drives back to its starting position and heading, verifies it has stopped and [saves a Nav2 map](docs/exploration.md#return-home-and-save). Each run starts with an unknown map.
