@@ -4,53 +4,25 @@ Use Ubuntu 24.04 Desktop, ROS 2 Jazzy and Gazebo Harmonic. The simulator provide
 
 ## Prepare the Ubuntu VM
 
-1. On Apple Silicon, use an **ARM64** Ubuntu 24.04 guest. A starting allocation is 4 CPU cores, 8 GB RAM and a 50 GB disk. Enable accelerated graphics if the VM supports it. Log into the Ubuntu desktop and check internet access.
-2. Follow the [official ROS 2 Jazzy Ubuntu deb instructions](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html) through locale, Ubuntu Universe and ROS repository configuration. Use Bash in the guest and install the desktop tools.
-
-```bash
-sudo apt update
-sudo apt install -y git ros-jazzy-desktop ros-dev-tools
-```
-
-3. Clone the tagged workspace onto the guest filesystem so colcon can create symlinks. These commands use a fresh directory to preserve any existing workspace. Omit `--branch v0.2.0` to follow the latest main branch.
-
-```bash
-git clone --branch v0.2.0 https://github.com/nozma-knows/Autonomous-Omni-wheel-Robot.git ~/amir_v020
-cd ~/amir_v020
-```
-
-4. Install the simulation dependencies and build the package. This includes the Gazebo bridge, SLAM Toolbox, RViz, keyboard teleop and Nav2's map saver.
-
-```bash
-source /opt/ros/jazzy/setup.bash
-sudo apt update
-# Run initialization only on a fresh rosdep installation.
-if [ ! -f /etc/ros/rosdep/sources.list.d/20-default.list ]; then sudo rosdep init; fi
-rosdep update
-rosdep install --from-paths src/amir_simulation --ignore-src -y
-colcon build --packages-select amir_simulation --symlink-install
-source install/setup.bash
-ros2 launch amir_simulation slam_sim.launch.py --show-args
-```
-
-No USB passthrough, serial device, RPLIDAR driver, GPIO daemon, motor controller or wheel controllers are needed. You can skip the TurtleBot demo and full Nav2 bringup.
+Follow the [Ubuntu and ROS setup](setup.md) once. Return to the repository root in each new terminal. The simulation uses Gazebo Harmonic and needs no physical devices or GPIO services.
 
 ## Check the VM before driving
 
-From the sourced workspace, run this optional end-to-end test in a desktop terminal. It launches a separate Gazebo server and SLAM Toolbox on ROS domain 84, checks scans and transforms, commands a short forward and sideways move, checks the occupancy grid and shuts down. Keep domain 84 free during the check.
+From the workspace root, run this optional end-to-end test in a desktop terminal. It launches a separate Gazebo server and SLAM Toolbox on ROS domain 84, checks scans and transforms, commands a short forward and sideways move, checks the occupancy grid and shuts down. Keep domain 84 free during the check.
 
 ```bash
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
 python3 src/amir_simulation/test/smoke_slam.py
 ```
 
-The simulated laser needs OpenGL even with the Gazebo window hidden. If OGRE reports a rendering error, try `export LIBGL_ALWAYS_SOFTWARE=1` in the launch terminal and retry. This uses Mesa software rendering where available and may slow simulation. On a display-less Linux host, use `xvfb-run -a` with Mesa and Xvfb installed. For graphics diagnostics, `glxinfo -B` from the optional Ubuntu `mesa-utils` package reports the renderer and OpenGL version. Aim for OpenGL 3.3 or newer.
+The simulated laser needs OpenGL even with Gazebo hidden. See [graphics troubleshooting](setup.md#graphics-and-vms) if scans are missing.
 
 ## Start mapping
 
 In **each terminal**, enter the workspace and set up the same isolated ROS domain and Gazebo partition.
 
 ```bash
-cd ~/amir_v020
 source /opt/ros/jazzy/setup.bash
 source install/setup.bash
 export ROS_DOMAIN_ID=42 GZ_PARTITION=amir_course
@@ -126,4 +98,29 @@ The 10 m square [course](../src/amir_simulation/worlds/obstacle_course.sdf) has 
 
 The [bridge](../src/amir_simulation/config/bridge.yaml) forwards `/sim/cmd_vel` into Gazebo and brings back `/clock`, `/scan`, `/odom` and `/tf`. Gazebo supplies `odom → base_link`, a static publisher supplies `base_link → laser_frame`, and [SLAM Toolbox](../src/amir_simulation/config/slam_sim.yaml) supplies `map → odom` and a 5 cm occupancy grid. No ground-truth map is loaded.
 
-Body velocity and pose-based odometry are idealized. This test exercises sensing and mapping. Wheel slip, encoder drift, motor response, automatic obstacle avoidance and path planning remain outside this simulation.
+Body velocity and pose-based odometry are idealized. This test exercises sensing and mapping. This manual launch omits path planning and obstacle avoidance. Use [Nav2 exploration](exploration.md) to test those features. Both modes omit wheel slip, encoder drift and motor response.
+
+## Try planar motion in Gazebo
+
+After [setup](setup.md), stop all other simulations. Run the following from the workspace root in two terminals.
+
+```bash
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+export ROS_DOMAIN_ID=42 GZ_PARTITION=amir_course
+```
+
+In the first terminal, launch the demo.
+
+```bash
+ros2 launch amir_simulation demo.launch.py
+```
+
+In the second terminal, send a diagonal command and then stop. The orange stripe marks the front of the model. It should move forward and left without changing its heading.
+
+```bash
+ros2 topic pub --once /sim/cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.2, y: 0.2}}'
+ros2 topic pub --once /sim/cmd_vel geometry_msgs/msg/Twist '{}'
+```
+
+Gazebo holds the last command. The [demo world](../src/amir_simulation/worlds/planar.sdf) uses a separate velocity topic and starts no hardware nodes. It applies velocity directly to a visual approximation of the chassis, bypassing the wheel controller. It cannot validate traction, motor output, mapping, or navigation.

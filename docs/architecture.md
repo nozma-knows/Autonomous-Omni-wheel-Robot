@@ -1,8 +1,41 @@
-# From a joystick reading to four motor commands
+# AMIR architecture
 
-[Workspace](../README.md) · [Hardware connections](hardware.md) · [Wheel tests](../src/amir_hardware/test/test_kinematics.py)
+[Project home](../README.md) · [Simulation setup](setup.md) · [Bench wiring](hardware.md) · [Wheel tests](../src/amir_hardware/test/test_kinematics.py)
 
-## Command path
+## Navigation in Gazebo
+
+```mermaid
+flowchart TD
+    G[Gazebo course] -->|Laser scans and odometry| S[SLAM Toolbox]
+    G -->|Laser scans and odometry| A[AMCL]
+    M[Saved occupancy grid] --> V[Nav2 map server]
+    S -->|Live map and pose| F[Frontier explorer]
+    S -->|Live map and transform| N[Nav2 planner and controller]
+    V -->|Saved map| A
+    V -->|Saved map| N
+    A -->|Localization transform| N
+    F -->|Exploration and return goals| N
+    R[RViz] -->|User goals| N
+    G -->|Local obstacle scans| N
+    N -->|/sim/nav_cmd_vel| W[Velocity smoother]
+    W -->|/sim/cmd_vel| G
+```
+
+The diagram combines two alternative launches. [Exploration](exploration.md) builds a map with SLAM Toolbox and chooses goals near unexplored areas. [Saved-map navigation](saved-navigation.md) substitutes a map server and AMCL and accepts preset or RViz goals. Both modes use simulated time and the same Gazebo course.
+
+## Simulation boundary
+
+The [planar demo](../src/amir_simulation/worlds/planar.sdf) receives `/sim/cmd_vel` through a one-way ROS-to-Gazebo bridge. It uses ideal velocity control in zero gravity. The marker and fixed wheel visuals show orientation. The wheel radius and offsets come from the controller defaults, while deck size and wheel width are illustrative. No motor, contact, encoder or LiDAR model participates in this demo.
+
+The [SLAM simulation](simulation.md) adds a separate obstacle course, a simulated laser, pose-based odometry and a complete simulation transform tree. It uses the same isolated command topic. Its mapping configuration is independent of the physical robot launch and preserves the hardware defaults.
+
+[Autonomous exploration](exploration.md) adds Nav2 and a frontier selector to the simulated SLAM session. The explorer sends one `NavigateToPose` goal at a time. Nav2 plans on `/map`, checks obstacles against `/scan` and sends `/sim/nav_cmd_vel` to a velocity smoother. The smoother publishes unstamped Twist messages on `/sim/cmd_vel`. The hardware navigation package and wheel controller do not participate.
+
+The [mission checks](../src/amir_exploration/amir_exploration/mission.py) use the starting map pose and simulated odometry. A successful return action alone cannot trigger a save. The explorer verifies the final pose, observes a stationary interval and waits for a new SLAM map. It publishes the snapshot path only after both files are in place. The physical encoder publisher currently reports zero motion even if the wheels turn, so this check is simulation-only.
+
+## Legacy Raspberry Pi command path
+
+**Bench use only.** The [original GPIO software](bench.md) has no command timeout. Keep it disconnected from the Phase 7 controller.
 
 ```mermaid
 flowchart LR
@@ -44,7 +77,7 @@ For example, a diagonal command of `vx = vy = 0.033 m/s` with zero yaw and a 0.0
 
 This is open-loop control. The original normalization preserves wheel ratios but saturates at a peak of 1 rad/s. Doubling an already saturated command produces the same PWM output. The requested speed cannot be interpreted as measured chassis speed.
 
-## Sensing and navigation
+## Physical sensing and navigation
 
 | Component | Current behavior | What remains |
 | --- | --- | --- |
@@ -53,12 +86,16 @@ This is open-loop control. The original normalization preserves wheel ratios but
 | Mapping | The SLAM launch file starts the synchronous SLAM Toolbox node. | Configure and activate it with real scans and transforms, then save a map. |
 | Navigation | The Nav2 launch file starts the behavior tree navigator. | Configure planning, control, localization, costmaps and lifecycle management. |
 
-## Simulation boundary
+## Workspace layout
 
-The [planar demo](../src/amir_simulation/worlds/planar.sdf) receives `/sim/cmd_vel` through a one-way ROS-to-Gazebo bridge. It uses ideal velocity control in zero gravity. The marker and fixed wheel visuals show orientation. The wheel radius and offsets come from the controller defaults, while deck size and wheel width are illustrative. No motor, contact, encoder or LiDAR model participates in this demo.
+Each package lives under `src/`. The workspace root is where you run `colcon build`. Colcon generates `build/`, `install/`, and `log/` locally.
 
-The [SLAM simulation](simulation.md) adds a separate obstacle course, a simulated laser, pose-based odometry and a complete simulation transform tree. It uses the same isolated command topic. Its mapping configuration is independent of the physical robot launch and preserves the hardware defaults.
-
-[Autonomous exploration](exploration.md) adds Nav2 and a frontier selector to the simulated SLAM session. The explorer sends one `NavigateToPose` goal at a time. Nav2 plans on `/map`, checks obstacles against `/scan` and sends `/sim/nav_cmd_vel` to a velocity smoother. The smoother publishes unstamped Twist messages on `/sim/cmd_vel`. The hardware navigation package and wheel controller do not participate.
-
-The [mission checks](../src/amir_exploration/amir_exploration/mission.py) use the starting map pose and simulated odometry. A successful return action alone cannot trigger a save. The explorer verifies the final pose, observes a stationary interval and waits for a new SLAM map. It publishes the snapshot path only after both files are in place. The physical encoder publisher currently reports zero motion even if the wheels turn, so this check is simulation-only.
+| Package | Purpose |
+| --- | --- |
+| [amir_bringup](../src/amir_bringup/launch/) | Launch the robot and select joystick and mapping components |
+| [amir_description](../src/amir_description/) | Xacro robot description and RViz configuration |
+| [amir_hardware](../src/amir_hardware/) | Motor output, encoder publisher, and hardware parameters |
+| [amir_teleop](../src/amir_teleop/) | Joystick mapping and axis parameters |
+| [amir_navigation](../src/amir_navigation/) | SLAM Toolbox and Nav2 launch files and parameters |
+| [amir_simulation](../src/amir_simulation/) | Gazebo obstacle course, simulated LiDAR, SLAM and planar demo |
+| [amir_exploration](../src/amir_exploration/) | Simulated Nav2 navigation, autonomous exploration and saved-map localization |

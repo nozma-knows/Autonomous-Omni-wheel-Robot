@@ -3,12 +3,12 @@
 set -eo pipefail
 cd "$(dirname "$0")/.."
 if [[ ! -r /opt/ros/jazzy/setup.bash ]]; then
-    echo 'Run this in the Ubuntu 24.04 guest with ROS 2 Jazzy installed.' >&2
+    echo 'Run this in Ubuntu 24.04 with ROS 2 Jazzy installed. See docs/setup.md.' >&2
     exit 1
 fi
 source /opt/ros/jazzy/setup.bash
 if ! command -v colcon >/dev/null || ! command -v rosdep >/dev/null; then
-    echo 'Install ros-dev-tools in Ubuntu and initialize rosdep. See docs/simulation.md.' >&2
+    echo 'Install ros-dev-tools in Ubuntu and initialize rosdep. See docs/setup.md.' >&2
     exit 1
 fi
 launch_file=autonomous_exploration.launch.py
@@ -21,11 +21,7 @@ if [[ ${1:-} == --saved-map ]]; then
     check_args=()
 fi
 if ! rosdep check --from-paths src/amir_simulation src/amir_exploration --ignore-src "${check_args[@]}"; then
-    echo 'Check the errors above. For missing dependencies, run in this workspace:' >&2
-    echo 'source /opt/ros/jazzy/setup.bash' >&2
-    echo 'rosdep update' >&2
-    echo 'rosdep install --from-paths src/amir_simulation src/amir_exploration --ignore-src -y' >&2
-    echo 'Then retry bash tools/explore.sh.' >&2
+    echo 'Check the errors above, then run bash tools/setup.sh from the repository root. See docs/setup.md.' >&2
     exit 1
 fi
 colcon build --packages-up-to amir_exploration --symlink-install

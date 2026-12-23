@@ -1,23 +1,11 @@
 # Navigate and explore with live SLAM
 
-Use the Ubuntu 24.04 desktop VM with ROS 2 Jazzy and Gazebo Harmonic. The [manual simulation guide](simulation.md#prepare-the-ubuntu-vm) covers ROS installation. Use the workspace containing **both** `src/amir_exploration` and `src/amir_simulation`. The older `v0.2.0` tag contains only the manual simulation.
-
 ## Build in Ubuntu
 
-Use the root of the workspace containing these changes on the Ubuntu disk. Check that `src/amir_exploration/amir_exploration/mission.py` is present. The `v0.3.0` release covers phases 3 and 4 only.
-
-For a quick start in a fresh terminal in this workspace, run `bash tools/explore.sh`. It checks dependencies, builds both packages and launches both windows. It does not install software. If the check reports missing dependencies, follow its instructions and retry.
-
-Alternatively, run the full sequence below. These commands assume rosdep is initialized. The dependency step installs missing packages, including Nav2's planner, MPPI controller and velocity smoother.
+Complete the [Ubuntu setup](setup.md) once. Run this command from the workspace root in a fresh desktop terminal. The launcher checks dependencies, rebuilds the two simulation packages incrementally and selects ROS domain 44 and Gazebo partition `amir_mission`.
 
 ```bash
-source /opt/ros/jazzy/setup.bash
-rosdep update
-rosdep install --from-paths src/amir_simulation src/amir_exploration --ignore-src -y
-colcon build --packages-up-to amir_exploration --symlink-install
-source install/setup.bash
-export ROS_DOMAIN_ID=44 GZ_PARTITION=amir_mission
-ros2 launch amir_exploration autonomous_exploration.launch.py
+bash tools/explore.sh
 ```
 
 This launches the obstacle course, simulated A1, SLAM Toolbox, Nav2, frontier explorer and RViz. Keep hardware bringup, keyboard teleop and other simulation sessions stopped. No prebuilt map, physical sensor or motor driver is used.
@@ -29,7 +17,7 @@ Watch RViz for orange laser returns, a green home arrow, a purple target arrow a
 For phase 3 alone, use the following command **instead** of the autonomous launch. Wait until Nav2 is active. In RViz, use **2D Goal Pose** to click a clear spot in the white mapped area and drag to set the final heading. Try a short sideways move first. A goal in unknown space may be rejected.
 
 ```bash
-ros2 launch amir_exploration autonomous_exploration.launch.py explore:=false
+bash tools/explore.sh explore:=false
 ```
 
 This mode omits the explorer, its services and automatic map saving. Use `finish_mission:=false` with exploration enabled to stop at the end of phase 4 without automatically returning or saving. Both modes accept `headless:=true` to hide Gazebo and `use_rviz:=false` to hide RViz. The simulated laser still needs graphics support. On the UTM Ubuntu ARM64 VM, use the desktop’s default graphics settings. Run `unset LIBGL_ALWAYS_SOFTWARE` if you previously forced software rendering. Forcing it can crash the simulated laser renderer on this VM.
@@ -99,6 +87,8 @@ For offline tests without ROS, run from the workspace root.
 The course test casts ideal rays and moves directly to selected viewpoints. Its coverage check tests goal selection only. To exercise actual simulated driving, stop the interactive launch and run this command in the sourced Ubuntu desktop terminal with ROS domain 85 free.
 
 ```bash
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
 python3 src/amir_exploration/test/smoke_exploration.py
 ```
 

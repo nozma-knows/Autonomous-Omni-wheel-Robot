@@ -8,7 +8,7 @@ Phase 6 starts a fresh Gazebo session and loads the [map from AMIR’s Phase 5 r
 
 ## Watch the first trip
 
-Use an Ubuntu 24.04 desktop with ROS 2 Jazzy and Gazebo Harmonic. Follow the [exploration setup](exploration.md#build-in-ubuntu) for a fresh workspace. Existing Phase 5 installations need one additional ROS package, `ros-jazzy-nav2-amcl`. The launcher checks dependencies without installing anything.
+Use an Ubuntu 24.04 desktop with ROS 2 Jazzy and Gazebo Harmonic. Follow the [Ubuntu setup](setup.md) once, including after upgrading from Phase 5 to install `ros-jazzy-nav2-amcl`. The launcher checks dependencies without installing anything.
 
 In a fresh Ubuntu terminal, start at the workspace root and run the following command.
 
@@ -52,6 +52,8 @@ If localization stalls, check `/scan`, `/odom` and the initial estimate. If RViz
 With the workspace built and sourced and ROS domain 89 free, run the following command.
 
 ```bash
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
 python3 src/amir_exploration/test/smoke_navigation.py
 ```
 

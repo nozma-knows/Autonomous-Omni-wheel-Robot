@@ -15,6 +15,11 @@ jobs:
           persist-credentials: false
       - name: Check Markdown links, images and headings
         run: python3 tools/check_docs.py
+      - name: Check simulation scripts
+        run: |
+          bash -n tools/setup.sh
+          bash -n tools/explore.sh
+          bash tools/setup.sh --help
 
   hardware:
     runs-on: ubuntu-24.04
