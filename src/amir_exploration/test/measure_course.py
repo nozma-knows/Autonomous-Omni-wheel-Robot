@@ -11,6 +11,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from amir_exploration.frontiers import Grid
+from amir_exploration.saved_map import read_map
 
 
 COURSE = Path(__file__).resolve().parents[2] / 'amir_simulation/worlds/obstacle_course.sdf'
@@ -52,40 +53,6 @@ def reference_course():
     solid = obstacles(grid)
     floor = {y * grid.width + x for y in range(3, 203) for x in range(3, 203)} - solid
     return grid, solid, floor
-
-
-def read_pgm(path, origin, resolution):
-    """Read the 8-bit binary PGM produced by map_saver_cli in trinary mode."""
-    with path.open('rb') as stream:
-        if stream.readline().strip() != b'P5':
-            raise ValueError('Expected a binary P5 occupancy image')
-        line = stream.readline()
-        while line.startswith(b'#'):
-            line = stream.readline()
-        width, height = map(int, line.split())
-        if width <= 0 or height <= 0 or stream.readline().strip() != b'255':
-            raise ValueError('Expected positive dimensions and 8-bit pixels')
-        pixels = stream.read()
-    if len(pixels) != width * height:
-        raise ValueError('Occupancy image size does not match header')
-    values = {0: 100, 205: -1, 254: 0}
-    if not set(pixels).issubset(values):
-        raise ValueError('Expected Nav2 trinary pixel values 0, 205 and 254')
-    # A PGM starts at top left. OccupancyGrid starts at bottom left.
-    cells = [values[p] for y in reversed(range(height))
-             for p in pixels[y * width:(y + 1) * width]]
-    return Grid(width, height, resolution, *origin, cells)
-
-
-def read_map(path):
-    import yaml
-
-    meta = yaml.safe_load(path.read_text())
-    if meta['mode'] != 'trinary' or meta['negate'] != 0 or meta['resolution'] <= 0:
-        raise ValueError('Use an unmodified Nav2 trinary PGM/YAML export')
-    if not 1/255 < meta['free_thresh'] < 50/255 < meta['occupied_thresh'] < 1:
-        raise ValueError('Map thresholds must preserve the free, unknown and occupied pixels')
-    return read_pgm(path.parent / meta['image'], meta['origin'], meta['resolution'])
 
 
 def connected_free(grid):

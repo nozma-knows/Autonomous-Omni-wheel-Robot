@@ -11,22 +11,12 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node, SetParameter
 from launch_ros.parameter_descriptions import ParameterValue
 
+from amir_exploration.navigation import navigation_nodes
+
 
 def generate_launch_description():
     share = Path(get_package_share_directory('amir_exploration'))
     sim = Path(get_package_share_directory('amir_simulation'))
-    params = str(share / 'config' / 'nav2.yaml')
-    # Only the smoother can command Gazebo. Both ordinary motion and recovery
-    # behaviors go through its timeout, including when exploration is disabled.
-    velocity = [('cmd_vel', '/sim/nav_cmd_vel')]
-    servers = [
-        ('nav2_controller', 'controller_server', velocity),
-        ('nav2_planner', 'planner_server', []),
-        ('nav2_behaviors', 'behavior_server', velocity),
-        ('nav2_velocity_smoother', 'velocity_smoother',
-         velocity + [('cmd_vel_smoothed', '/sim/cmd_vel')]),
-        ('nav2_bt_navigator', 'bt_navigator', []),
-    ]
     return LaunchDescription([
         DeclareLaunchArgument('explore', default_value='true', choices=['true', 'false'],
                               description='Choose goals autonomously. Disable for RViz goals.'),
@@ -47,12 +37,7 @@ def generate_launch_description():
                 launch_arguments={'use_rviz': 'false'}.items(),
             ),
         ]),
-        *[Node(package=package, executable=name, name=name, output='screen',
-               parameters=[params], remappings=remaps)
-          for package, name, remaps in servers],
-        Node(package='nav2_lifecycle_manager', executable='lifecycle_manager',
-             name='lifecycle_manager_navigation', output='screen',
-             parameters=[{'autostart': True, 'node_names': [s[1] for s in servers]}]),
+        *navigation_nodes(share),
         Node(package='amir_exploration', executable='frontier_explorer',
              condition=IfCondition(LaunchConfiguration('explore')), output='screen',
              parameters=[str(share / 'config' / 'exploration.yaml'), {

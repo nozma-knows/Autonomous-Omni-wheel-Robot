@@ -74,7 +74,7 @@ ros2 topic echo /exploration/home --once --qos-durability transient_local
 ros2 topic echo /exploration/saved_map --once --qos-durability transient_local
 ```
 
-The default directory is `maps/amir_<UTC timestamp>_<id>/` under the launch working directory. Keep `map.yaml` and `map.pgm` together. To choose a different parent, launch with `bash tools/explore.sh map_directory:="$HOME/robot-maps"`. The saved grid can be loaded by Nav2. It excludes the [SLAM pose graph](../maps/README.md), and a new launch always starts from scratch.
+The default directory is `maps/amir_<UTC timestamp>_<id>/` under the launch working directory. Keep `map.yaml` and `map.pgm` together. To choose a different parent, launch with `bash tools/explore.sh map_directory:="$HOME/robot-maps"`. The saved grid can be loaded by Nav2. It excludes the [SLAM pose graph](../maps/README.md), and a new exploration session always starts from scratch. To drive on the map you just saved, switch to [Phase 6 saved-map navigation](saved-navigation.md#use-your-own-phase-5-map).
 
 A `blocked` status indicates that the mission needs attention. Check the robot pose and clearance, the Nav2 action result or the directory permissions as indicated. No automatic save occurs on a failed return or unconfirmed stop. Once saving succeeds, relaunch for a new mission.
 

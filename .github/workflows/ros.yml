@@ -45,6 +45,7 @@ jobs:
           ros2 launch amir_simulation demo.launch.py --show-args
           ros2 launch amir_simulation slam_sim.launch.py --show-args
           ros2 launch amir_exploration autonomous_exploration.launch.py --show-args
+          ros2 launch amir_exploration saved_map_navigation.launch.py --show-args
           world="$(ros2 pkg prefix --share amir_simulation)/worlds/planar.sdf"
           timeout 60 gz sim -s -r --iterations 10 "$world"
       - name: Drive the simulated robot and check the SLAM map
@@ -61,3 +62,10 @@ jobs:
           source /opt/ros/jazzy/setup.bash
           source install/setup.bash
           xvfb-run -a python3 src/amir_exploration/test/smoke_exploration.py
+      - name: Localize on a saved map and drive to the east room and back
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          source install/setup.bash
+          xvfb-run -a python3 src/amir_exploration/test/smoke_navigation.py

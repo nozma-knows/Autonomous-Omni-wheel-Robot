@@ -5,7 +5,8 @@ import tempfile
 import unittest
 
 from amir_exploration.frontiers import Grid
-from measure_course import connected_free, read_pgm, reference_course, score
+from amir_exploration.saved_map import read_pgm
+from measure_course import connected_free, reference_course, score
 
 
 class MapTest(unittest.TestCase):
