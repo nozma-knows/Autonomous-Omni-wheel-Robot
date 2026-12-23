@@ -1,5 +1,7 @@
 # AMIR controller schematics
 
+Each project carries its own `AMIR.kicad_sym` and `sym-lib-table`. Keep both files beside the sheets. The local `PWR_FLAG` comes from the [KiCad power library](https://gitlab.com/kicad/libraries/kicad-symbols) under the [KiCad libraries license](https://www.kicad.org/libraries/license/). This lets the same electrical checks run with an empty global symbol table.
+
 ## Rev A.2 · development controller
 
 Open [AMIR-Rev-A2.kicad_pro](AMIR-Rev-A2/AMIR-Rev-A2.kicad_pro) in KiCad 10. Start with [the bring-up guide](rev-a2.md), [sheet 09](AMIR-Rev-A2/development.kicad_sch), [probe map](../rev-a2-probes.csv) and [assembly snapshot](../rev-a2-pcba.csv). A.2 reuses the [A.1 MCU and Pi pins](../rev-a1-pins.csv). Run `python3 -B hardware/kicad/check_rev_a2.py` from the repository root.

@@ -4301,7 +4301,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
+		(symbol "AMIR:PWR_FLAG"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -10727,7 +10727,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
+		(lib_id "AMIR:PWR_FLAG")
 		(at 464.82 59.69 0)
 		(unit 1)
 		(body_style 1)
