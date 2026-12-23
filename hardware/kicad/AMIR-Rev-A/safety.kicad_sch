@@ -1,0 +1,6400 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8f3422bd-fff3-48eb-ad6a-f659404b1215")
+	(paper "A3")
+	(title_block
+		(title "AMIR   /   Drive interlocks")
+		(rev "A.0")
+		(company "PHASE 7     /     ENGINEERING DRAFT")
+		(comment 1 "UNRELEASED    -    NO POWER OR FABRICATION")
+	)
+	(lib_symbols
+		(symbol "AMIR:2N7002"
+			(pin_names
+				(offset 0.75)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "2N7002"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C8545"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N7002_0_1"
+				(rectangle
+					(start -6.35 2.54)
+					(end 6.35 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -3.81 180)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:C_100n"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.75)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "C_100n"
+				(at 0 3.429 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_100n_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.7145) (xy -0.508 1.7145)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.7145) (xy 0.508 1.7145)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_100n_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:Probe"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.75)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "Probe"
+				(at 0 3.429 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Probe_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Probe_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:R_10k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.75)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "R_10k"
+				(at 0 3.429 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_10k_0_1"
+				(rectangle
+					(start -2.54 0.9144)
+					(end 2.54 -0.9144)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_10k_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:R_47k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.75)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "R_47k"
+				(at 0 3.429 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C25819"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_47k_0_1"
+				(rectangle
+					(start -2.54 0.9144)
+					(end 2.54 -0.9144)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_47k_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:SN74LVC08APWR"
+			(pin_names
+				(offset 0.75)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "SN74LVC08APWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc08a.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SN74LVC08APWR_0_1"
+				(rectangle
+					(start -8.89 2.54)
+					(end 8.89 -36.83)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SN74LVC08APWR_1_1"
+				(pin input line
+					(at -11.43 0 0)
+					(length 2.54)
+					(name "1A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -3.81 0)
+					(length 2.54)
+					(name "1B"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 0 180)
+					(length 2.54)
+					(name "1Y"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -7.62 0)
+					(length 2.54)
+					(name "2A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -11.43 0)
+					(length 2.54)
+					(name "2B"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -7.62 180)
+					(length 2.54)
+					(name "2Y"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -34.29 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -15.24 180)
+					(length 2.54)
+					(name "3Y"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -15.24 0)
+					(length 2.54)
+					(name "3A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -19.05 0)
+					(length 2.54)
+					(name "3B"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -22.86 180)
+					(length 2.54)
+					(name "4Y"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -22.86 0)
+					(length 2.54)
+					(name "4A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -26.67 0)
+					(length 2.54)
+					(name "4B"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -30.48 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:SN74LVC1G14DBVR"
+			(pin_names
+				(offset 0.75)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "SN74LVC1G14DBVR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SN74LVC1G14DBVR_0_1"
+				(rectangle
+					(start -7.62 2.54)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SN74LVC1G14DBVR_1_1"
+				(pin no_connect line
+					(at -10.16 -7.62 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "Y"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 -3.81 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:SN74LVC1G74DCTR"
+			(pin_names
+				(offset 0.75)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "SN74LVC1G74DCTR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SN74LVC1G74DCTR_0_1"
+				(rectangle
+					(start -8.89 2.54)
+					(end 8.89 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SN74LVC1G74DCTR_1_1"
+				(pin input line
+					(at -11.43 0 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -3.81 0)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 -3.81 180)
+					(length 2.54)
+					(name "nQ"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -11.43 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 0 180)
+					(length 2.54)
+					(name "Q"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -7.62 0)
+					(length 2.54)
+					(name "nCLR"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -11.43 0)
+					(length 2.54)
+					(name "nPRE"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -7.62 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMIR:STWD100NXWY3F"
+			(pin_names
+				(offset 0.75)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Value" "STWD100NXWY3F"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.04 1.04)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stwd100.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STWD100NXWY3F_0_1"
+				(rectangle
+					(start -8.89 2.54)
+					(end 8.89 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "STWD100NXWY3F_1_1"
+				(pin open_collector line
+					(at 11.43 0 180)
+					(length 2.54)
+					(name "nWDO"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 11.43 -3.81 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -3.81 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -7.62 0)
+					(length 2.54)
+					(name "WDI"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 0 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "HOLD    /    Test every veto independently with motors disconnected. Measure the DRVOFF timing at all four bridges."
+		(exclude_from_sim no)
+		(at 19.05 237.49 0)
+		(effects
+			(font
+				(size 1.54 1.54)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0e1cadc5-9b60-458b-85ec-e1ac5f35a951")
+	)
+	(text "Supply checks, independent watchdog, fault tree and arm latch"
+		(exclude_from_sim no)
+		(at 19.05 26.67 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "154d26b0-8d59-489a-874f-3270dfd6e451")
+	)
+	(text "04    Safety checks"
+		(exclude_from_sim no)
+		(at 19.05 172.72 0)
+		(effects
+			(font
+				(size 1.73 1.73)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "22d73562-adc0-4c2e-a949-927d6a21f728")
+	)
+	(text "03    Arm edge and feedback"
+		(exclude_from_sim no)
+		(at 284.48 39.37 0)
+		(effects
+			(font
+				(size 1.73 1.73)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "2c10320f-a6a7-4036-bb9f-a9b59b904505")
+	)
+	(text "Raw USB detection bypasses charge logic. Verify dropout."
+		(exclude_from_sim no)
+		(at 19.05 144.78 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "53dc7a73-86b7-4743-bfd8-aa050edb5dcd")
+	)
+	(text "Verify low-VGS sink, release time and reset transients."
+		(exclude_from_sim no)
+		(at 284.48 187.96 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "66a86590-c327-4779-8298-2589e617db95")
+	)
+	(text "Test opening cutoff with residual motor bus voltage."
+		(exclude_from_sim no)
+		(at 19.05 208.28 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "8d37cd99-1de6-4477-b58c-4ac575c59b55")
+	)
+	(text "01    Watchdog and independent USB veto"
+		(exclude_from_sim no)
+		(at 19.05 39.37 0)
+		(effects
+			(font
+				(size 1.73 1.73)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9c48484b-3ade-458c-aaa7-789e10644f6d")
+	)
+	(text "Motor-side 3V3 biases DRVOFF independently of MCU."
+		(exclude_from_sim no)
+		(at 284.48 179.07 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "a8751725-b799-4b9f-863f-e1250789538d")
+	)
+	(text "02    All conditions required   /   asynchronous clear"
+		(exclude_from_sim no)
+		(at 154.94 39.37 0)
+		(effects
+			(font
+				(size 1.73 1.73)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "afc33be0-960a-4409-b529-217dc07e0507")
+	)
+	(text "PB0 toggles every 20 ms only in a healthy control loop."
+		(exclude_from_sim no)
+		(at 19.05 153.67 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "b4222b1c-1700-443f-8fe6-dbb0633bb2ab")
+	)
+	(text "Q drives an open-drain inverter. nQ is a probe only."
+		(exclude_from_sim no)
+		(at 284.48 170.18 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "c2110745-6194-4571-a1d2-7187bafa15ea")
+	)
+	(text "No automatic restart. Require a new arm edge."
+		(exclude_from_sim no)
+		(at 19.05 190.5 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "c2fcb31e-7c6e-403a-b9f2-df5572b6faae")
+	)
+	(text "AMIR    /    07     DRIVE INTERLOCKS"
+		(exclude_from_sim no)
+		(at 19.05 19.05 0)
+		(effects
+			(font
+				(size 2.45 2.45)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f3138101-7cb6-458c-950b-b7d57d36b8f8")
+	)
+	(text "A timeout must force PC5 low before recovery."
+		(exclude_from_sim no)
+		(at 19.05 199.39 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "fe0fa62f-d512-47d0-9123-4e40a40313df")
+	)
+	(junction
+		(at 265.43 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b719a21-876a-497c-94e1-49ed1220996c")
+	)
+	(junction
+		(at 250.19 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cba0572e-8b4b-4f83-8796-f1852b3a1acd")
+	)
+	(no_connect
+		(at 41.91 130.81)
+		(uuid "3b801e02-b9ed-4d29-8bdf-d390a45f0990")
+	)
+	(no_connect
+		(at 222.25 187.96)
+		(uuid "d387063c-f371-48f3-b59d-22be6a42b963")
+	)
+	(wire
+		(pts
+			(xy 378.46 139.7) (xy 382.27 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01746cf3-34d5-407f-b64e-4cd7d79a23e5")
+	)
+	(wire
+		(pts
+			(xy 199.39 111.76) (xy 195.58 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "018cb03b-6376-4f47-876b-7e45b19e2467")
+	)
+	(wire
+		(pts
+			(xy 199.39 134.62) (xy 195.58 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0309c978-2ab5-4805-a55b-403026e0dfa7")
+	)
+	(wire
+		(pts
+			(xy 222.25 92.71) (xy 226.06 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "083c80b6-cb40-437b-a8d6-167c6ee5f8d3")
+	)
+	(wire
+		(pts
+			(xy 199.39 180.34) (xy 195.58 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aedc7cf-f978-4ea5-a0cf-1503039e5ad6")
+	)
+	(wire
+		(pts
+			(xy 39.37 59.69) (xy 35.56 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f43cbde-47c3-442d-bb38-b493e48f68f0")
+	)
+	(wire
+		(pts
+			(xy 335.28 71.12) (xy 339.09 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "198c1ae4-1e7f-457a-aa17-27e2dfc0d7a2")
+	)
+	(wire
+		(pts
+			(xy 113.03 123.19) (xy 116.84 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d93fdf-dd0f-41cc-ab66-16f6c7aaca8d")
+	)
+	(wire
+		(pts
+			(xy 250.19 166.37) (xy 250.19 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19ff0d2d-bfbe-4a34-bd14-f1125ac73a98")
+	)
+	(wire
+		(pts
+			(xy 222.25 172.72) (xy 226.06 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b4bcc6d-e40a-48fd-8354-c02cd8647225")
+	)
+	(wire
+		(pts
+			(xy 335.28 63.5) (xy 339.09 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cdda6f1-f9d8-4bfa-a1a0-f5702872ae44")
+	)
+	(wire
+		(pts
+			(xy 222.25 142.24) (xy 226.06 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20b12b0e-5c29-43ce-86a4-f9eb3faaa9da")
+	)
+	(wire
+		(pts
+			(xy 372.11 83.82) (xy 368.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "241ed77c-5b81-40a8-a6be-f821419fb156")
+	)
+	(wire
+		(pts
+			(xy 254 186.69) (xy 250.19 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2606d452-a62e-4566-8fdc-13219769fb29")
+	)
+	(wire
+		(pts
+			(xy 254 166.37) (xy 250.19 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2649fce2-3e2d-4ad5-a643-208777220e21")
+	)
+	(wire
+		(pts
+			(xy 370.84 139.7) (xy 367.03 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c0d0099-2215-4e6b-a9fd-d626d49f3cff")
+	)
+	(wire
+		(pts
+			(xy 265.43 176.53) (xy 265.43 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd30040-4701-4841-b126-207ffb3b48ed")
+	)
+	(wire
+		(pts
+			(xy 39.37 63.5) (xy 35.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d84d5cf-7ceb-402e-922e-62def8fa173f")
+	)
+	(wire
+		(pts
+			(xy 199.39 115.57) (xy 195.58 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2de2eb95-6300-4435-9b4f-7637aab7533b")
+	)
+	(wire
+		(pts
+			(xy 199.39 127) (xy 195.58 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f5557cb-3cbd-4c7e-b0d7-daecfcb13692")
+	)
+	(wire
+		(pts
+			(xy 199.39 66.04) (xy 195.58 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31cd9ad1-3893-453f-bfba-85f9882d3353")
+	)
+	(polyline
+		(pts
+			(xy 284.48 43.18) (xy 400.05 43.18)
+		)
+		(stroke
+			(width 0.32)
+			(type default)
+		)
+		(uuid "32890242-be53-4ee5-b2c9-f10122fc9c54")
+	)
+	(wire
+		(pts
+			(xy 199.39 123.19) (xy 195.58 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "352a1a54-358d-44e5-863a-81ddcbec5c6d")
+	)
+	(wire
+		(pts
+			(xy 199.39 58.42) (xy 195.58 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3539784b-2f29-444d-b844-a222e04d142f")
+	)
+	(wire
+		(pts
+			(xy 222.25 81.28) (xy 226.06 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36d43013-7b8f-4607-b1e1-2bc3479ce303")
+	)
+	(wire
+		(pts
+			(xy 114.3 59.69) (xy 118.11 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3896e640-6459-4a07-847c-d067b91e0f31")
+	)
+	(wire
+		(pts
+			(xy 105.41 92.71) (xy 101.6 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ac6dcd8-c00d-4d9e-9b09-d2573559bbe6")
+	)
+	(wire
+		(pts
+			(xy 199.39 73.66) (xy 195.58 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e9aa99b-8ed5-4037-b42c-ebda3aad2329")
+	)
+	(wire
+		(pts
+			(xy 199.39 69.85) (xy 195.58 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd38a06-f012-4faa-9cea-41cd5b902741")
+	)
+	(wire
+		(pts
+			(xy 265.43 166.37) (xy 265.43 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "411bbb88-4ede-4a52-b4e8-f3f1bdd24f99")
+	)
+	(wire
+		(pts
+			(xy 57.15 92.71) (xy 60.96 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44249e53-ec7d-4a6d-b679-cb3aac32f375")
+	)
+	(wire
+		(pts
+			(xy 222.25 146.05) (xy 226.06 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "492e3675-23f0-4e32-96fb-58fa2f48aa19")
+	)
+	(wire
+		(pts
+			(xy 106.68 72.39) (xy 102.87 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b0604c4-3e3f-46da-a198-6662ee60e5f9")
+	)
+	(wire
+		(pts
+			(xy 199.39 85.09) (xy 195.58 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5064be18-e2dc-49cb-a011-725f7329b390")
+	)
+	(polyline
+		(pts
+			(xy 19.05 43.18) (xy 139.7 43.18)
+		)
+		(stroke
+			(width 0.32)
+			(type default)
+		)
+		(uuid "520e93a9-2597-48c5-9171-956447ddde33")
+	)
+	(wire
+		(pts
+			(xy 62.23 63.5) (xy 66.04 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "539fdad5-4b40-45b0-9ddd-49d7e67696ec")
+	)
+	(wire
+		(pts
+			(xy 62.23 127) (xy 66.04 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "553be448-2dbc-40c5-92bd-a08043135e36")
+	)
+	(wire
+		(pts
+			(xy 199.39 81.28) (xy 195.58 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5903a894-7604-47b0-b532-ff35ad776681")
+	)
+	(wire
+		(pts
+			(xy 199.39 130.81) (xy 195.58 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a0fd066-8726-4878-b79c-33525e3a9c4e")
+	)
+	(wire
+		(pts
+			(xy 114.3 72.39) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a121b5b-e2d2-47aa-85c5-047e70f80e5c")
+	)
+	(wire
+		(pts
+			(xy 199.39 191.77) (xy 195.58 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b91be07-2170-40dc-8c5d-19da9676e1af")
+	)
+	(wire
+		(pts
+			(xy 261.62 166.37) (xy 265.43 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d1ae99d-acd6-4cb5-b3fc-2f357b4e8397")
+	)
+	(wire
+		(pts
+			(xy 316.23 152.4) (xy 312.42 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef6e613-c080-4485-98c1-75067b5b3c94")
+	)
+	(wire
+		(pts
+			(xy 374.65 152.4) (xy 370.84 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "609f9489-5232-45e0-b154-0b1e80b5f070")
+	)
+	(wire
+		(pts
+			(xy 41.91 123.19) (xy 38.1 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "618077ab-926f-4809-a60c-6bd66a893312")
+	)
+	(wire
+		(pts
+			(xy 222.25 119.38) (xy 226.06 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a44378c-eff8-4317-95dd-c5115650f595")
+	)
+	(wire
+		(pts
+			(xy 62.23 59.69) (xy 66.04 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae86dd6-524a-4b47-ae68-f0d6a10c85b3")
+	)
+	(wire
+		(pts
+			(xy 199.39 187.96) (xy 195.58 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e392e1a-e87f-4ccc-8665-e7c31ad685f4")
+	)
+	(wire
+		(pts
+			(xy 199.39 77.47) (xy 195.58 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f63db85-4054-400b-9903-05503b31665b")
+	)
+	(wire
+		(pts
+			(xy 312.42 71.12) (xy 308.61 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76363983-c11b-48ad-8de5-616827c8f040")
+	)
+	(wire
+		(pts
+			(xy 199.39 165.1) (xy 195.58 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76ef6594-5eeb-4bdb-af67-09fa98be93dd")
+	)
+	(wire
+		(pts
+			(xy 222.25 66.04) (xy 226.06 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8707c78a-5fa9-4c8e-b21f-49d49932bba9")
+	)
+	(wire
+		(pts
+			(xy 316.23 104.14) (xy 312.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c3e6fe3-0076-4330-ab0f-b5ef1adf0d3e")
+	)
+	(wire
+		(pts
+			(xy 222.25 165.1) (xy 226.06 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e19865f-412b-4716-9fdb-523c21aa3f34")
+	)
+	(wire
+		(pts
+			(xy 222.25 88.9) (xy 226.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9065c662-bf37-49dc-b48a-ad378996ab09")
+	)
+	(wire
+		(pts
+			(xy 39.37 67.31) (xy 35.56 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92647ad1-4406-4315-904e-45a12e897b3d")
+	)
+	(wire
+		(pts
+			(xy 312.42 129.54) (xy 308.61 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96d1647b-cbc4-426c-ac32-84a3d96aa975")
+	)
+	(wire
+		(pts
+			(xy 312.42 67.31) (xy 308.61 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97d34e72-3e9e-4715-abc5-f607b4c6660d")
+	)
+	(wire
+		(pts
+			(xy 199.39 172.72) (xy 195.58 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9844130b-d8fb-4bd8-93e4-5a6795217140")
+	)
+	(wire
+		(pts
+			(xy 222.25 134.62) (xy 226.06 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a5ad3a7-43e7-4065-a740-2bc37ed2109f")
+	)
+	(wire
+		(pts
+			(xy 222.25 195.58) (xy 226.06 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a68cdec-a679-466e-8394-d79cf187ccd8")
+	)
+	(wire
+		(pts
+			(xy 250.19 176.53) (xy 250.19 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dc9f54a-4e52-4cad-941d-62ac2b9d65d0")
+	)
+	(wire
+		(pts
+			(xy 222.25 58.42) (xy 226.06 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e1727a4-09fa-4331-b533-62f46c31f7f6")
+	)
+	(wire
+		(pts
+			(xy 254 176.53) (xy 250.19 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ea451b3-a680-4ef7-b48d-126340ff9f21")
+	)
+	(wire
+		(pts
+			(xy 370.84 125.73) (xy 367.03 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ef2a25d-718e-46b1-a8ae-8c61a3aee69e")
+	)
+	(wire
+		(pts
+			(xy 222.25 127) (xy 226.06 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a670ff81-47a5-41d4-8619-510addba207b")
+	)
+	(wire
+		(pts
+			(xy 222.25 111.76) (xy 226.06 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab9be3b1-5456-4d57-83be-dc18acc5c2ae")
+	)
+	(wire
+		(pts
+			(xy 41.91 127) (xy 38.1 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad8dede6-5a36-4e2a-be3f-cc6f2e61b890")
+	)
+	(polyline
+		(pts
+			(xy 154.94 43.18) (xy 274.32 43.18)
+		)
+		(stroke
+			(width 0.32)
+			(type default)
+		)
+		(uuid "b0893574-d58e-4c55-94de-8379617f7b93")
+	)
+	(wire
+		(pts
+			(xy 330.2 133.35) (xy 334.01 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b08b56ad-57c1-492e-a1a6-ea32f4052efe")
+	)
+	(wire
+		(pts
+			(xy 335.28 59.69) (xy 339.09 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1225536-76b1-4700-a664-81a973656ae9")
+	)
+	(wire
+		(pts
+			(xy 199.39 184.15) (xy 195.58 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b148d553-11e5-4d9b-8a4a-a2c8a5280d32")
+	)
+	(wire
+		(pts
+			(xy 222.25 73.66) (xy 226.06 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b294d1e3-0dec-41f8-9c90-b7f81443d05b")
+	)
+	(wire
+		(pts
+			(xy 113.03 92.71) (xy 116.84 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b470f967-f870-43f1-ba7c-50841c0b591b")
+	)
+	(wire
+		(pts
+			(xy 57.15 96.52) (xy 60.96 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ae6297-4941-4208-9dc4-91dc88c9e159")
+	)
+	(wire
+		(pts
+			(xy 39.37 92.71) (xy 35.56 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b88bc648-a8c3-4c94-b263-a0859b81807d")
+	)
+	(wire
+		(pts
+			(xy 105.41 123.19) (xy 101.6 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba9a5736-c23a-4577-9440-dd7d3eca0670")
+	)
+	(wire
+		(pts
+			(xy 312.42 59.69) (xy 308.61 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdace100-4cf3-4801-8f00-8521dd554e4d")
+	)
+	(wire
+		(pts
+			(xy 199.39 119.38) (xy 195.58 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0293277-6e2a-4901-ba1e-1c054039e566")
+	)
+	(wire
+		(pts
+			(xy 312.42 63.5) (xy 308.61 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4aa3f6d-5423-420f-900a-8bceaf6c3dcb")
+	)
+	(wire
+		(pts
+			(xy 261.62 186.69) (xy 265.43 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4c235c2-088a-4894-b9fa-219525641293")
+	)
+	(wire
+		(pts
+			(xy 335.28 67.31) (xy 339.09 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c6eb4e-bdf3-468c-85e3-855229913a43")
+	)
+	(wire
+		(pts
+			(xy 330.2 129.54) (xy 334.01 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c872501b-c283-4b16-94fd-84fcc321d957")
+	)
+	(wire
+		(pts
+			(xy 379.73 83.82) (xy 383.54 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8b18696-425d-40d2-a40d-cf7ca4dad16f")
+	)
+	(wire
+		(pts
+			(xy 378.46 125.73) (xy 382.27 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce460b61-3cfa-4cb0-b7c8-c1e818ee258e")
+	)
+	(wire
+		(pts
+			(xy 199.39 168.91) (xy 195.58 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce817bf3-cddc-4aff-831b-24c9063b5b06")
+	)
+	(wire
+		(pts
+			(xy 199.39 62.23) (xy 195.58 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d88a5e52-d1ec-4435-8649-38ad19100dfb")
+	)
+	(wire
+		(pts
+			(xy 62.23 123.19) (xy 66.04 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfdc929c-ba45-4344-954c-35ea1c9c30a4")
+	)
+	(wire
+		(pts
+			(xy 199.39 138.43) (xy 195.58 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6dbc995-5957-49d0-b581-46be4645b28a")
+	)
+	(wire
+		(pts
+			(xy 199.39 176.53) (xy 195.58 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb281522-4fc0-4e96-ac9d-f92f1a434505")
+	)
+	(wire
+		(pts
+			(xy 106.68 59.69) (xy 102.87 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee7e0759-931c-454b-8eb8-35521c0e3bbd")
+	)
+	(wire
+		(pts
+			(xy 222.25 180.34) (xy 226.06 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eea016e9-0c53-4a98-86ec-318508c93c2f")
+	)
+	(polyline
+		(pts
+			(xy 19.05 176.53) (xy 139.7 176.53)
+		)
+		(stroke
+			(width 0.32)
+			(type default)
+		)
+		(uuid "f264f666-a6c6-4039-bacd-40b74bdde72c")
+	)
+	(wire
+		(pts
+			(xy 222.25 199.39) (xy 226.06 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fadd9f13-bf63-47f9-8912-92ec5a60a28e")
+	)
+	(wire
+		(pts
+			(xy 261.62 176.53) (xy 265.43 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fccaffeb-7b77-423e-87d4-8cabd12154c8")
+	)
+	(wire
+		(pts
+			(xy 316.23 88.9) (xy 312.42 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff214a80-2a21-45d6-b07e-7c86d5e54c7f")
+	)
+	(label "WD_OK"
+		(at 66.04 59.69 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "03c9bf15-1917-414a-8d3b-a89cf9fed41c")
+	)
+	(label "REAR_OK"
+		(at 195.58 115.57 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "061c437c-4770-470c-90af-afd328e3df3a")
+	)
+	(label "PERMIT_A"
+		(at 226.06 165.1 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b670c21-c31d-49b7-8a3d-1003b969ae0f")
+	)
+	(label "WD_OK"
+		(at 195.58 77.47 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d2d0567-25b2-4876-b7ca-9f2014f063ab")
+	)
+	(label "FAULTS_OK"
+		(at 195.58 165.1 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "33ae1fa0-26b1-45a7-8f3b-cc5de9deb8ba")
+	)
+	(label "USB_ABSENT"
+		(at 38.1 123.19 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a5e18a2-71ba-40bd-8517-9e8aa24a8fa8")
+	)
+	(label "MODE_OK"
+		(at 195.58 176.53 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ef7f533-8c4e-490a-bedb-994da6f4d81a")
+	)
+	(label "BASE_OK"
+		(at 195.58 168.91 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4598dfe4-e457-476c-8678-2dcce5c0ff67")
+	)
+	(label "USB_ABSENT"
+		(at 60.96 92.71 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "568603a5-07ae-4c96-be69-9b87f58825ef")
+	)
+	(label "USB_ABSENT"
+		(at 116.84 92.71 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "61096d1e-9ed9-48ca-94d9-a842fc7f2ffa")
+	)
+	(label "PERMIT_A"
+		(at 195.58 180.34 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "63f15146-0637-4ff0-9261-4a54b5074ece")
+	)
+	(label "FAULTS_OK"
+		(at 226.06 111.76 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "69e1b7b5-2295-416f-b9f6-a4694dba90d9")
+	)
+	(label "SUPPLY_OK"
+		(at 226.06 81.28 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7481c55c-1a2a-4550-8113-bb81a32c8476")
+	)
+	(label "DRIVE_N"
+		(at 339.09 63.5 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ddd470e-2c23-4301-b1bb-3bc81b900142")
+	)
+	(label "WD_OK"
+		(at 118.11 59.69 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f8bfd67-acb1-4219-86ad-328efd457785")
+	)
+	(label "REAR_OK"
+		(at 226.06 66.04 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "94545050-f624-477a-b2de-89cd12700a4f")
+	)
+	(label "RAILS_OK"
+		(at 195.58 172.72 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a2e0eb6-8d88-47f2-a04a-8cf53d67eba5")
+	)
+	(label "CPU_OK"
+		(at 195.58 119.38 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f0477e9-b34e-41fb-a96f-03c6f10b9d55")
+	)
+	(label "MODE_OK"
+		(at 226.06 134.62 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a254ea9b-c437-460a-b0c9-b9e29ffdd129")
+	)
+	(label "FRONT_OK"
+		(at 226.06 58.42 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "aad9ee5d-c8a0-4959-b2e5-091c4efb512b")
+	)
+	(label "CLEAR_N"
+		(at 312.42 104.14 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ad20792c-7b4a-4e2d-9541-1b2a3e309013")
+	)
+	(label "PERMIT_B"
+		(at 226.06 172.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0d648ca-426f-428e-b894-950409982f87")
+	)
+	(label "CPU_OK"
+		(at 226.06 73.66 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb7da1b8-02f8-4fd2-8ace-7ed2323b52b0")
+	)
+	(label "PERMIT_B"
+		(at 195.58 184.15 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c84bf4ad-3b86-45aa-9f7f-99ed0ace1165")
+	)
+	(label "USB_ABSENT"
+		(at 195.58 134.62 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ca99c958-7d7b-4c90-82d3-bb0485a6b2be")
+	)
+	(label "RAILS_OK"
+		(at 226.06 127 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0cd3964-c9be-42e2-af39-5b8fb611ac33")
+	)
+	(label "CLEAR_N"
+		(at 308.61 67.31 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d549086f-1abe-41de-a518-3b03c2e761ed")
+	)
+	(label "BASE_OK"
+		(at 226.06 119.38 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d994ea81-198a-4325-aa8c-9e7e221eb000")
+	)
+	(label "SUPPLY_OK"
+		(at 195.58 123.19 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "de44457e-b15a-4780-92fa-31e2d65495f6")
+	)
+	(label "FRONT_OK"
+		(at 195.58 111.76 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e312ecfb-713a-4064-93dd-9b214de1f48a")
+	)
+	(label "CLEAR_N"
+		(at 226.06 180.34 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f16aa85e-c793-4581-8a14-91a1b6356e26")
+	)
+	(label "DRIVE_N"
+		(at 312.42 88.9 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9d49aba-deb9-47e9-8af1-df25fe232ec2")
+	)
+	(global_label "USB_PRESENT"
+		(shape bidirectional)
+		(at 66.04 123.19 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "068b3324-5f45-41fd-aeef-e712830665df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRIVE_ENABLED"
+		(shape bidirectional)
+		(at 339.09 59.69 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "0aec5915-d548-4f00-8901-6a19f44a652c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.09 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 383.54 83.82 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "19074a35-dc17-4856-9bed-a6e19e19786b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 383.54 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 102.87 59.69 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "1b3bb87e-098d-4e0b-aae5-fe77c855298f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 250.19 166.37 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "20db881b-0cbc-4013-a546-9d54a45cc09e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.19 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "WDI"
+		(shape bidirectional)
+		(at 35.56 67.31 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "21ed0db4-8ff8-4142-bf9f-a85cd4e766d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "FR_nFAULT"
+		(shape bidirectional)
+		(at 195.58 62.23 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "3654515e-7d84-439e-b94e-a23de90d0bd5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRIVE_ENABLED"
+		(shape bidirectional)
+		(at 367.03 139.7 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "39684e24-84fa-4f07-8f16-0679c6528786")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 265.43 166.37 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "3ac3bcae-8fb4-4951-87e4-794b596551f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.43 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 226.06 92.71 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "4ad81ad0-0e19-4a6d-8356-c1197977f0df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BRIDGE_nSLEEP"
+		(shape bidirectional)
+		(at 370.84 152.4 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "4cb31ee0-1412-4794-9bc1-03d415431d0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.84 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "NRST"
+		(shape bidirectional)
+		(at 195.58 73.66 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "4cb9bb2e-9b9c-45b5-93f7-c0de0d12d4d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 66.04 127 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "4e33d2d3-010d-41d4-85a5-a1de8d76c94c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 60.96 96.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "4e69509c-2538-4003-aefc-0cbd979ff9df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 66.04 63.5 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "5008b204-6bf3-4a4d-bfcb-c5ed18aaeedc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 101.6 92.71 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "5234fb6d-8f91-4afc-bee4-ef6eb920b106")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 334.01 133.35 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "54310d79-63ca-4a57-b2cf-d71b9b7803fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 334.01 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 35.56 92.71 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "58aa1ff9-04cb-4d06-ab4c-c1feabee0a30")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 116.84 123.19 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "595aaad1-f77b-40ab-a3d1-b60218a3fd78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 116.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 339.09 67.31 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "5b7d09f4-9cf9-4839-8a6e-c4feff6d72c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.09 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRIVE_ENABLED"
+		(shape bidirectional)
+		(at 308.61 129.54 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "67040f04-674f-4370-83cd-6a93ebb75243")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 308.61 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRVOFF"
+		(shape bidirectional)
+		(at 312.42 152.4 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "6ab9ad51-a5da-4cc0-80a5-4648ba99d35b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 312.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RR_nFAULT"
+		(shape bidirectional)
+		(at 195.58 69.85 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "6c67f8e3-203b-450a-99ae-250276cf2a59")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LOG_PG"
+		(shape bidirectional)
+		(at 195.58 130.81 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "73aedc98-8c17-44e8-b55a-fb5c7f4f3de8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RL_nFAULT"
+		(shape bidirectional)
+		(at 195.58 66.04 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "752aed28-8500-497b-bb37-4243497a28a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BAT_OK"
+		(shape bidirectional)
+		(at 195.58 81.28 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "78a73c9a-93fe-46ec-b764-b8b64570a8fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "ARM_REQUEST"
+		(shape bidirectional)
+		(at 308.61 59.69 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "89fde443-b349-4e3b-98d7-37fbad1396f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 308.61 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 38.1 127 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "8fcd9b37-6ccd-42d1-89f4-274d6f69c28c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 308.61 63.5 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "93da4fbf-cc7e-427a-b03e-ebf520ad2405")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 308.61 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 226.06 88.9 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "982594ea-3574-432e-99b7-7f3ad2ec928d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BR_3V3"
+		(shape bidirectional)
+		(at 367.03 125.73 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "a3d4c9e0-b32d-42ea-b4a6-8cb92a609e26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 367.03 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BRIDGE_nSLEEP"
+		(shape bidirectional)
+		(at 195.58 138.43 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "a567ffc2-2e23-4d96-ac68-90d2a3d093c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 35.56 63.5 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "a779a7f2-6ede-4173-9f64-5a5a1e16159a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 118.11 72.39 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "a93f388b-4c74-4671-9239-908a86eb8f96")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.11 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 339.09 71.12 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "aad66f5b-0025-49e6-a055-51f478ebdee6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.09 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 102.87 72.39 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "b1425ed9-629f-499f-8469-06a912c697e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRVOFF"
+		(shape bidirectional)
+		(at 334.01 129.54 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "b4141b06-c5a9-46a3-a6e7-2b72d4782b89")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 334.01 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 368.3 83.82 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "bd3de9ff-b71f-47f2-8788-8cf0340f5933")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRVOFF"
+		(shape bidirectional)
+		(at 382.27 125.73 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "c21cc6fa-30ab-42b7-9cc2-debe51196cb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 195.58 191.77 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "c4da772d-7105-4292-853a-3c0aaa543245")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV_PG"
+		(shape bidirectional)
+		(at 195.58 127 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "d3aa45b9-c3b2-4017-912a-0a89996d40ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 308.61 71.12 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "d6433597-12d4-414d-bc44-254c769a14c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 308.61 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 226.06 195.58 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "d93b66c8-8877-45c7-927a-c0e3cb9d8b83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 35.56 59.69 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "dea5b6f8-9fa5-4be9-96a7-febbebebc564")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 226.06 142.24 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "e2c14820-6474-4db6-a68e-999a561ba1d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 226.06 146.05 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "e7bfe453-231c-4adf-87d6-7c4efdba477e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 195.58 187.96 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "ea323976-949b-4753-aea8-b8e6ec37ec65")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "FL_nFAULT"
+		(shape bidirectional)
+		(at 195.58 58.42 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "edc2b4f4-0353-4316-891a-200131896c87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CUTOFF_OK"
+		(shape bidirectional)
+		(at 195.58 85.09 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "f0cfef26-c91c-4977-974e-e9ce85bef760")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 382.27 139.7 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "fa1a2b45-d90f-43b4-95aa-f31954abe0c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 382.27 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 226.06 199.39 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "fad6fdc3-36c6-488e-a2a9-fee893c6b189")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.06 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape bidirectional)
+		(at 101.6 123.19 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "faee7c5c-9f2d-40bc-a26d-ae1162330f6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:C_100n")
+		(at 257.81 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06029ac4-be25-43f5-9a22-7f0ab250df92")
+		(property "Reference" "C704"
+			(at 257.81 172.974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 257.81 179.959 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+			(at 257.81 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 257.81 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 257.81 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19c6e332-2764-4aad-b505-de71b287c285")
+		)
+		(pin "2"
+			(uuid "5daab9ea-d597-4eca-8610-be7e9dbdd5f7")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "C704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:C_100n")
+		(at 257.81 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19fcddc0-3517-459c-a408-a55061e73aa7")
+		(property "Reference" "C703"
+			(at 257.81 162.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 257.81 169.799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+			(at 257.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 257.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 257.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dcb25384-354f-4f4f-a946-a0c5afa1be9e")
+		)
+		(pin "2"
+			(uuid "1b14e58f-8a34-4309-b24d-3f04209d1c1c")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "C703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:2N7002")
+		(at 321.31 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3005b560-2d2c-44c5-8399-a9357b8e0159")
+		(property "Reference" "Q702"
+			(at 321.31 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 321.31 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 321.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C8545"
+			(at 321.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 321.31 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002"
+			(at 321.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C8545"
+			(at 321.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ef7b002-a2f5-47d4-a9b7-a449e66266dc")
+		)
+		(pin "3"
+			(uuid "dbd1529b-fabb-41b0-8d35-c6487c08e4af")
+		)
+		(pin "2"
+			(uuid "cf501f9d-37bd-4291-ae1f-c55528d449c3")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "Q702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:Probe")
+		(at 318.77 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a4020c4-02c7-4fc4-9070-7f0db85bcd38")
+		(property "Reference" "TP702"
+			(at 318.77 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "PAD"
+			(at 318.77 107.569 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 318.77 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a578b6e4-2540-46b2-8d48-45030799bb1b")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "TP702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:R_10k")
+		(at 110.49 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4badccb1-a093-44de-9233-845a2bda45ea")
+		(property "Reference" "R701"
+			(at 110.49 56.134 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 110.49 63.119 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
+			(at 110.49 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 110.49 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 110.49 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec268ba3-2e0a-4712-af50-b8577998af41")
+		)
+		(pin "2"
+			(uuid "ec1fe96f-d3b5-4766-90c3-781b29d287eb")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "R701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:Probe")
+		(at 377.19 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52ea45ff-ee9f-445e-a433-066334b71a5c")
+		(property "Reference" "TP704"
+			(at 377.19 148.844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "PAD"
+			(at 377.19 155.829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 377.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 377.19 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb3bf88d-1f4a-44fa-a25b-3d2a21a812a6")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "TP704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:SN74LVC08APWR")
+		(at 210.82 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f29f4e1-a562-4975-83c1-e90c6c1d4096")
+		(property "Reference" "U705"
+			(at 210.82 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC08APWR"
+			(at 210.82 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc08a.pdf"
+			(at 210.82 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC08APWR"
+			(at 210.82 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C465737"
+			(at 210.82 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27ab1995-0fe6-4a59-a8e5-6b30ba417dcf")
+		)
+		(pin "2"
+			(uuid "1c791451-07d7-4781-b0ea-6430d5071f95")
+		)
+		(pin "4"
+			(uuid "9de3ee12-b01d-4e7b-9953-80cc7b3c823d")
+		)
+		(pin "5"
+			(uuid "eb99a2d4-d66b-4b5e-9978-2ee4fa0c51ee")
+		)
+		(pin "9"
+			(uuid "2123b981-02ee-4b3c-a21c-434977b0a000")
+		)
+		(pin "10"
+			(uuid "3a89e9b3-2e10-48ac-a41b-02681cbc86a8")
+		)
+		(pin "12"
+			(uuid "1847e9f0-effa-4919-927f-65a17e78fd2d")
+		)
+		(pin "13"
+			(uuid "15b1de57-dce2-42ad-bdd2-eb44000a5d6d")
+		)
+		(pin "3"
+			(uuid "91c0ae90-7ee9-46e6-ac4a-e3f32f4a12a1")
+		)
+		(pin "6"
+			(uuid "a31d8d58-b891-4be2-b400-33978956795a")
+		)
+		(pin "8"
+			(uuid "3b6a0460-d640-4c07-938a-61810fb84cc0")
+		)
+		(pin "11"
+			(uuid "7c1fc8b2-2c29-4761-b4e3-ded66d9a8632")
+		)
+		(pin "14"
+			(uuid "e01a1fae-9bfd-4736-9e6a-6995546f23e3")
+		)
+		(pin "7"
+			(uuid "53e66b16-a43b-4fc4-9d3f-1e47b551509f")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "U705")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:Probe")
+		(at 318.77 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5fdda679-cfd2-4fca-89ed-35400839fef2")
+		(property "Reference" "TP703"
+			(at 318.77 148.844 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "PAD"
+			(at 318.77 155.829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 318.77 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "209d7621-c596-474d-bbcf-55b4cd5df9bc")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "TP703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:STWD100NXWY3F")
+		(at 50.8 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64b981b5-05fd-4565-b319-b7b665e72790")
+		(property "Reference" "U701"
+			(at 50.8 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "STWD100NXWY3F"
+			(at 50.8 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stwd100.pdf"
+			(at 50.8 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "STWD100NXWY3F"
+			(at 50.8 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C1852782"
+			(at 50.8 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "9b24e638-36f0-42b5-a14a-52c1ff837ad3")
+		)
+		(pin "3"
+			(uuid "b6651a05-4583-46b1-9d13-93f2ca9f6bcc")
+		)
+		(pin "4"
+			(uuid "c9a660a0-24c7-467b-b64a-8aa5ca08d13e")
+		)
+		(pin "1"
+			(uuid "85c7ef72-f4f8-4c19-b18d-15b7562f6e88")
+		)
+		(pin "2"
+			(uuid "4219cfbc-ab98-4222-b1a8-1d54a4ff5fbb")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "U701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:Probe")
+		(at 318.77 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "685954b7-9d1d-45a1-a4a5-31e554cb080d")
+		(property "Reference" "TP701"
+			(at 318.77 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "PAD"
+			(at 318.77 92.329 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 318.77 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03ed59da-b656-4ea0-acee-d9087bda0f05")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "TP701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:R_10k")
+		(at 374.65 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7346b237-9cce-4709-8fee-3d44926cba10")
+		(property "Reference" "R703"
+			(at 374.65 122.174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 374.65 129.159 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 374.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
+			(at 374.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 374.65 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 374.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 374.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0590b4e-45aa-4314-b4f2-2e6941c27bb7")
+		)
+		(pin "2"
+			(uuid "fbccbfa5-3a7c-4c70-9c34-6ce9623c6cde")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "R703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:C_100n")
+		(at 109.22 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a152bab-2b6f-481c-aa4c-d9350bd3fd8f")
+		(property "Reference" "C702"
+			(at 109.22 119.634 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 109.22 126.619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+			(at 109.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 109.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 109.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f4ce294-5eaf-4366-a86b-bef28ea750e5")
+		)
+		(pin "2"
+			(uuid "f503acec-2815-4d31-b930-bf8760b41938")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "C702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:R_47k")
+		(at 374.65 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "961a51b0-9ae2-4de0-8901-b363085e6879")
+		(property "Reference" "R704"
+			(at 374.65 136.144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 374.65 143.129 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 374.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25819"
+			(at 374.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 374.65 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4702T5E"
+			(at 374.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C25819"
+			(at 374.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18aba085-c20e-4696-8e20-962bf728de9e")
+		)
+		(pin "2"
+			(uuid "559edceb-674c-4b4e-ac0b-4b6ad75c21e0")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "R704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:SN74LVC08APWR")
+		(at 210.82 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bda14a00-044f-4b90-9e25-67104d1797b6")
+		(property "Reference" "U703"
+			(at 210.82 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC08APWR"
+			(at 210.82 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc08a.pdf"
+			(at 210.82 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC08APWR"
+			(at 210.82 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C465737"
+			(at 210.82 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e64c69ca-056d-49c7-9730-57e11d8cf7ff")
+		)
+		(pin "2"
+			(uuid "d9f68eff-3072-434c-8584-e35e4fe50ad9")
+		)
+		(pin "4"
+			(uuid "23c5d825-585b-417c-9aa0-f397fb2817d1")
+		)
+		(pin "5"
+			(uuid "1962f530-1f80-4473-91b1-1b0d2c1422ad")
+		)
+		(pin "9"
+			(uuid "93bf92ee-0222-4f53-8995-1cc1d4c77839")
+		)
+		(pin "10"
+			(uuid "92960e57-92a7-4530-8850-cfff96844233")
+		)
+		(pin "12"
+			(uuid "b37dec48-d9cd-424c-91a6-f8fb01ab3bab")
+		)
+		(pin "13"
+			(uuid "b85672bb-b0ff-4152-a678-3e728b84d53b")
+		)
+		(pin "3"
+			(uuid "4223cde6-cb6b-4f71-ab9d-8ebcc5581ac6")
+		)
+		(pin "6"
+			(uuid "df0a68ae-479b-499a-a22b-2cf1177c2ffc")
+		)
+		(pin "8"
+			(uuid "cc9bbeda-18a7-4ef0-a529-3131c2c75bb2")
+		)
+		(pin "11"
+			(uuid "5ee99076-4bfd-45e6-88f4-8332da8853bf")
+		)
+		(pin "14"
+			(uuid "f1d39a00-b455-42a2-b0cd-657e7ad502ab")
+		)
+		(pin "7"
+			(uuid "b5f0dfdf-3843-4b13-b48e-a91fbe6c51c3")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "U703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:C_100n")
+		(at 375.92 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c53f1eae-341b-47b1-8cc5-eabcbac1960c")
+		(property "Reference" "C706"
+			(at 375.92 80.264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 375.92 87.249 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 375.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+			(at 375.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 375.92 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 375.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 375.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a268d137-739c-42ac-9ac6-dd036439c123")
+		)
+		(pin "2"
+			(uuid "f74dca2e-651c-4686-b21f-1004978773ff")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "C706")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:SN74LVC1G74DCTR")
+		(at 323.85 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb0a0adc-7b39-4fa3-928b-210fe4e17b03")
+		(property "Reference" "U706"
+			(at 323.85 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC1G74DCTR"
+			(at 323.85 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 323.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf"
+			(at 323.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 323.85 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G74DCTR"
+			(at 323.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C840104"
+			(at 323.85 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df58ed28-c8ad-4c11-a037-d5d556c9b04d")
+		)
+		(pin "2"
+			(uuid "bb17703c-0183-49f6-8e34-9acfa0369f2a")
+		)
+		(pin "6"
+			(uuid "ed02a048-5c8f-4a12-a854-3691ec531784")
+		)
+		(pin "7"
+			(uuid "97134e13-700e-4ece-8628-1a2cfec621c5")
+		)
+		(pin "5"
+			(uuid "8049e055-2b79-4350-b114-9dda706c01c9")
+		)
+		(pin "3"
+			(uuid "15f52d21-ec76-408c-aa61-301f573431ec")
+		)
+		(pin "8"
+			(uuid "3ff2a717-b91d-4387-8a61-412abfa1c55f")
+		)
+		(pin "4"
+			(uuid "32d716d5-11e0-4653-a533-cdc084be0a08")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "U706")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:R_10k")
+		(at 109.22 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ceeec240-80bf-48a4-afc9-e48ef02f5718")
+		(property "Reference" "R702"
+			(at 109.22 89.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 109.22 96.139 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
+			(at 109.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 109.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C25804"
+			(at 109.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50f7cb81-03b4-45cd-b281-ab4a07039e39")
+		)
+		(pin "2"
+			(uuid "438a0f85-bcdf-4d27-b604-4bbc4a3fea0d")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "R702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:SN74LVC1G14DBVR")
+		(at 52.07 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5932a83-3d64-4e55-84fa-22b09d724025")
+		(property "Reference" "U702"
+			(at 52.07 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC1G14DBVR"
+			(at 52.07 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf"
+			(at 52.07 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G14DBVR"
+			(at 52.07 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C7835"
+			(at 52.07 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d48b6282-6b86-4c16-9866-dbb34cf94a1b")
+		)
+		(pin "3"
+			(uuid "a026af2c-a8db-45d7-8dc9-1f578beef924")
+		)
+		(pin "1"
+			(uuid "06aa47ef-b445-49cf-8393-9b6fe48d31d0")
+		)
+		(pin "4"
+			(uuid "66b48b91-a97e-4397-b557-c344a381ca72")
+		)
+		(pin "5"
+			(uuid "57758e59-f808-4cfd-8fbc-8e729a1c507b")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "U702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:SN74LVC08APWR")
+		(at 210.82 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da6e4d1d-0471-4892-a126-7bfcb6679654")
+		(property "Reference" "U704"
+			(at 210.82 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC08APWR"
+			(at 210.82 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc08a.pdf"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC08APWR"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C465737"
+			(at 210.82 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bc64fe7-81a7-42a8-ac41-250dc2558721")
+		)
+		(pin "2"
+			(uuid "d2c867da-3a32-4527-bc2e-3ee5887184e1")
+		)
+		(pin "4"
+			(uuid "7d49133c-4cfa-4ada-86e5-0ece65aaadd1")
+		)
+		(pin "5"
+			(uuid "0177f590-3c9b-4547-8ca2-9347181c1927")
+		)
+		(pin "9"
+			(uuid "404870d4-b98c-4788-aa5d-8c9fb65060c6")
+		)
+		(pin "10"
+			(uuid "47130ee0-9e9b-455a-b864-07c29e5122af")
+		)
+		(pin "12"
+			(uuid "23c88e0f-6251-42bd-a835-ab45992df8a2")
+		)
+		(pin "13"
+			(uuid "1e6302dc-f51f-4386-8c43-811bf612c6cf")
+		)
+		(pin "3"
+			(uuid "3526e4ea-83f4-4217-8025-ed9e3965f83f")
+		)
+		(pin "6"
+			(uuid "b7ea3050-a372-4278-ab4e-c4ca3d20fe15")
+		)
+		(pin "8"
+			(uuid "0f84c153-260d-4c2a-b3b4-b5514a35d001")
+		)
+		(pin "11"
+			(uuid "19c5c704-e5d7-4ba8-bb0b-d398da4943f9")
+		)
+		(pin "14"
+			(uuid "f6421f5c-a039-4bdc-8c86-212ab8d1a52b")
+		)
+		(pin "7"
+			(uuid "0adecf64-a05b-42af-bfd5-bfc5b97f117a")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "U704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:C_100n")
+		(at 110.49 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eef26877-6143-4863-af02-5de79f86ade1")
+		(property "Reference" "C701"
+			(at 110.49 68.834 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 110.49 75.819 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+			(at 110.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 110.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 110.49 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93eead63-04ef-4d4d-bb1b-e1d86d274658")
+		)
+		(pin "2"
+			(uuid "fe3665f3-4a8a-4633-9804-21991439cbc8")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "C701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:2N7002")
+		(at 48.26 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f71473f2-6d76-4256-ac46-3039d570f663")
+		(property "Reference" "Q701"
+			(at 48.26 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 48.26 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C8545"
+			(at 48.26 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002"
+			(at 48.26 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C8545"
+			(at 48.26 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdd1a253-cc13-45ac-ab61-a2614f6a4142")
+		)
+		(pin "3"
+			(uuid "945f76cd-5deb-4827-a543-caacccd26c1e")
+		)
+		(pin "2"
+			(uuid "b2832b33-499f-4ae7-8cff-48b6d72dba2c")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "Q701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMIR:C_100n")
+		(at 257.81 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb1e9522-1f74-438d-a01f-5c7741d02e23")
+		(property "Reference" "C705"
+			(at 257.81 183.134 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 257.81 190.119 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+			(at 257.81 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 257.81 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 257.81 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a14a0251-1a9f-468b-b0cd-7ccc513f0adb")
+		)
+		(pin "2"
+			(uuid "be8a734f-d9e6-4d28-a9ca-b935c8a24d79")
+		)
+		(instances
+			(project "AMIR-Rev-A"
+				(path "/d855fb4c-99a6-4ec6-b382-e0574da24d47/7696917a-dcbb-40cd-ba99-906cd3c5ce07"
+					(reference "C705")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

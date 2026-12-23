@@ -1,0 +1,77 @@
+JLCPCB,Manufacturer,MPN,Package,Function,Per_board,Stock_2026_12_22,USD_each_at_5_boards,Class,Service,Assembly,Joints_est,Xray_est,Source
+C94355,STMicroelectronics,STM32F411RET6,LQFP-64(10x10),Motion MCU,1,136,10.6609,Extended,Economic and Standard,SMT,64,0,https://jlcpcb.com/partdetail/C94355
+C3040833,Texas Instruments,DRV8243HQRXYRQ1,VQFN-HR-14(3x4.5),H-bridge with IPROPI and DRVOFF,4,34,5.3655,Extended,Economic and Standard,SMT,15,1,https://jlcpcb.com/partdetail/C3040833
+C6093,Nexperia,"74LVC541APW,118",TSSOP-20,Eight encoder inputs at 3.3 V,1,24,0.5372,Extended,Economic and Standard,SMT,20,0,https://jlcpcb.com/partdetail/C6093
+C1852782,STMicroelectronics,STWD100NXWY3F,SOT-23-5,102 ms nominal external watchdog,1,33,0.9833,Extended,Economic and Standard,SMT,5,0,https://jlcpcb.com/partdetail/C1852782
+C43698,Texas Instruments,TPS3808G33DBVR,SOT-23-6,3.3 V reset supervisor,1,8112,0.7489,Extended,Economic and Standard,SMT,6,0,https://jlcpcb.com/partdetail/C43698
+C19653,Texas Instruments,TPS3808G01DBVR,SOT-23-6,Low battery propulsion inhibit,1,1120,1.833,Extended,Economic and Standard,SMT,6,0,https://jlcpcb.com/partdetail/C19653
+C840104,Texas Instruments,SN74LVC1G74DCTR,MSOP-8,Edge-triggered drive latch,1,5201,1.3333,Extended,Economic and Standard,SMT,8,0,https://jlcpcb.com/partdetail/C840104
+C465737,Texas Instruments,SN74LVC08APWR,TSSOP-14,Interlock AND trees and charge qualification,3,13510,0.3419,Extended,Economic and Standard,SMT,14,0,https://jlcpcb.com/partdetail/C465737
+C7835,Texas Instruments,SN74LVC1G14DBVR,SOT-23-5,Schmitt inverter for status and interlocks,2,15347,0.056,Extended,Economic and Standard,SMT,5,0,https://jlcpcb.com/partdetail/C7835
+C94600,Texas Instruments,SN74LVC2G02DCTR,MSOP-8-2.8mm,USB-C current decode and qualification,1,63,0.7554,Extended,Economic and Standard,SMT,8,0,https://jlcpcb.com/partdetail/C94600
+C2866330,Texas Instruments,LM393LVDR,SOIC-8,Independent pack temperature window,1,6530,0.2266,Extended,Economic and Standard,SMT,8,0,https://jlcpcb.com/partdetail/C2866330
+C21404,Texas Instruments,SN74LVC2G125DCUR,VSSOP-8,UART buffer allowance pending A1 and rail sequencing checks,2,11308,0.3256,Extended,Economic and Standard,SMT,8,0,https://jlcpcb.com/partdetail/C21404
+C2655100,STMicroelectronics,LSM6DSOTR,LGA-14(2.5x3),Optional IMU included in estimate,1,19527,3.8369,Extended,Standard Only,SMT,14,1,https://jlcpcb.com/partdetail/C2655100
+C580883,Analog Devices,LTC4365ITS8#TRMPBF,TSOT-23-8,Battery reverse and window protection,1,95,5.5869,Extended,Economic and Standard,SMT,8,0,https://jlcpcb.com/partdetail/C580883
+C157569,Texas Instruments,CSD17576Q5B,VSONP-8(5x6),Opposed battery pass FETs - hold for gate and SOA review,2,291,0.8579,Extended,Economic and Standard,SMT,9,1,https://jlcpcb.com/partdetail/C157569
+C353325,Shandong Jingdao Microelectronics,SMBJ9.0A,SMB,Protected bus transient clamp candidate after reverse protection,1,2968,0.0414,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C353325
+C22428366,Texas Instruments,TPS56837RPAR,VQFN-HR-10(3x3),Independent logic and propulsion bucks,2,8816,1.8379,Extended,Economic and Standard,SMT,11,1,https://jlcpcb.com/partdetail/C22428366
+C408483,Sunlord,MWSA1004S-3R3MT,"SMD,11x10mm",3.3 uH logic buck,1,1337,0.2683,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C408483
+C408484,Sunlord,MWSA1004S-4R7MT,"SMD,11x10mm",4.7 uH propulsion buck,1,3386,0.2659,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C408484
+C404027,Texas Instruments,TLV75533PDBVR,SOT-23-5,Local logic 3.3 V,1,11887,0.1212,Extended,Economic and Standard,SMT,5,0,https://jlcpcb.com/partdetail/C404027
+C3662799,Texas Instruments,TPS259470ARPWR,QFN-10(2x2),Pi feed reverse blocking and current limit,1,6740,1.4668,Extended,Economic and Standard,SMT,11,1,https://jlcpcb.com/partdetail/C3662799
+C62505,Texas Instruments,TLV3012AIDBVR,SOT-23-6,Brake shunt comparator - pulse and startup tests required,1,18,2.7153,Extended,Economic and Standard,SMT,6,0,https://jlcpcb.com/partdetail/C62505
+C294987,Texas Instruments,CSD17308Q3,VSON-CLIP-8(3.3x3.3),Brake shunt FET - verify pulse SOA,1,1412,0.8677,Extended,Economic and Standard,SMT,9,1,https://jlcpcb.com/partdetail/C294987
+C89347,Texas Instruments,TPS70933DBVR,SOT-23-5,Separate 3.3 V bias supplies for USB detection and brake comparator,2,102452,0.3263,Extended,Economic and Standard,SMT,5,0,https://jlcpcb.com/partdetail/C89347
+C3020560,Global Connector Technology,USB4105-GF-A,SMD,USB-C charging receptacle - confirm shell soldering,1,801,1.2763,Extended,Economic and Standard,SMT,16,0,https://jlcpcb.com/partdetail/C3020560
+C138714,Texas Instruments,TPD4E05U06DQAR,USON-10(1x2.5),ESD array for USB D pair and CC pair,1,46932,0.0989,Extended,Economic and Standard,SMT,10,1,https://jlcpcb.com/partdetail/C138714
+C132554,Texas Instruments,TUSB320LAIRWBR,X2-QFN-12(1.6x1.6),CC current detection,1,39,1.3463,Extended,Standard Only,SMT,12,1,https://jlcpcb.com/partdetail/C132554
+C2870148,Texas Instruments,TPS259472LRPWR,VQFN-10(2x2),USB input eFuse,1,45,0.9805,Extended,Economic and Standard,SMT,11,1,https://jlcpcb.com/partdetail/C2870148
+C2765094,Texas Instruments,BQ25886RGER,VQFN-24-EP(4x4),Standalone boost charger,1,4420,1.2698,Extended,Economic and Standard,SMT,25,1,https://jlcpcb.com/partdetail/C2765094
+C285734,Chilisin Elec,MHCI05020-1R0M-R8,"SMD,5.7x5.4mm",1 uH charger,1,160,0.2216,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C285734
+C8545,"Jiangsu Changjing Electronics Technology Co., Ltd.",2N7002,SOT-23,USB presence isolation and charge/status gates - allowance,6,4574087,0.015,Basic,Economic and Standard,SMT,3,0,https://jlcpcb.com/partdetail/C8545
+C2128,"Jiangsu Changjing Electronics Technology Co., Ltd.",1N4148WS,SOD-323,Steering / isolation allowance,4,4222419,0.0097,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C2128
+C2286,Hubei KENTO Elec,KT-0603R,0603,Red MCU status,1,9235677,0.0076,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C2286
+C2287,Hubei KENTO Elec,KT-0603Y,0603,Amber charge or blinking fault,1,109203,0.0106,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C2287
+C2986059,Everlight Elec,19-217/GHC-YR1S2/6T,0603,Green qualified complete,1,1305340,0.0168,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C2986059
+C7500803,XUNPU,FH2.54-09-20PZS,"Plugin,P=2.54mm",Pi J8 female underside - hold for mated height,1,67,0.56,Extended,Economic and Standard,Manual,40,0,https://jlcpcb.com/partdetail/C7500803
+C431092,Changzhou Amass Elec,XT30PW-M30.G.Y,-,XT30 battery input - verify mate and anchors,1,80787,0.3826,Extended,Economic and Standard,Manual,2,0,https://jlcpcb.com/partdetail/C431092
+C8465,Ningbo Kangnex Elec,WJ500V-5.08-2P,"Plugin,P=5.08mm",Master and traction cutoff loops plus bench dump load,3,274813,0.1273,Extended,Economic and Standard,Manual,2,0,https://jlcpcb.com/partdetail/C8465
+C158012,JST,B2B-XH-A(LF)(SN),"Plugin,P=2.5mm",XH wheel motor candidates - verify existing plugs,4,263159,0.037,Extended,Economic and Standard,Manual,2,0,https://jlcpcb.com/partdetail/C158012
+C144395,JST,B4B-XH-A(LF)(SN),"Plugin,P=2.5mm",XH wheel encoder candidates - verify existing plugs,4,344385,0.0497,Extended,Economic and Standard,Manual,4,0,https://jlcpcb.com/partdetail/C144395
+C131337,JST,B2B-PH-K-S(LF)(SN),"Plugin,P=2mm",PH thermistor,1,414721,0.0311,Extended,Economic and Standard,Manual,2,0,https://jlcpcb.com/partdetail/C131337
+C157981,JST,B7B-PH-K-S(LF)(SN),"Plugin,P=2mm",PH seven-way A1 adapter harness fallback only - no factory fit claim,1,13525,0.0705,Extended,Economic and Standard,Manual,7,0,https://jlcpcb.com/partdetail/C157981
+C1579437,PANASONIC,EEU-FR1C471B,"Plugin,D8xL11.5mm",470 uF 16 V local motor bus bulk,1,39,0.8856,Extended,Economic and Standard,Manual,2,0,https://jlcpcb.com/partdetail/C1579437
+C21397,Murata Electronics,GRM32ER71E226KE15L,1210,22 uF 25 V - each buck 2 in and 2 out plus 4 bridge VM and charger 2 PMID 2 BAT 5 SYS,21,138834,0.2179,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C21397
+C14663,YAGEO,CC0603KRX7R9BB104,0603,100 nF - IC bypass and two buck bootstrap plus MCU reset and local filters,40,35867618,0.0044,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C14663
+C19666,Samsung Electro-Mechanics,CL10A475KO8NNNC,0603,4.7 uF - VCAP and VDD bulk plus LDO rails REGN and local bypass,10,3029448,0.0139,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C19666
+C15849,Samsung Electro-Mechanics,CL10A105KB8NNNC,0603,1 uF - VDDA and local bias / USB bypass,6,12148920,0.0087,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C15849
+C1622,Samsung Electro-Mechanics,CL10B473KB8NNNC,0603,47 nF charger BTST,1,1513660,0.0054,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C1622
+C57112,FH (Guangdong Fenghua Advanced Tech),0603B103K500NT,0603,10 nF - ADC pack filter and eFuse slew and converter soft-start allowances,5,4383829,0.0044,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C57112
+C107038,YAGEO,CC0603JRNPO9BN151,0603,150 pF C0G logic feed-forward,1,497615,0.005,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C107038
+C14858,Samsung Electro-Mechanics,CL10C101JB8NNNC,0603,100 pF C0G drive feed-forward,1,5010724,0.0049,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C14858
+C23018,UNI-ROYAL(Uniroyal Elec),0603WAF3901T5E,0603,3.90 k - four IPROPI and one ICHGSET,5,749040,0.0015,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23018
+C25981,UNI-ROYAL(Uniroyal Elec),0603WAF8201T5E,0603,8.2 k ITRIP,4,471375,0.0018,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C25981
+C31850,UNI-ROYAL(Uniroyal Elec),0603WAF2202T5E,0603,22 k bridge SR,4,2200228,0.002,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C31850
+C25803,UNI-ROYAL(Uniroyal Elec),0603WAF1003T5E,0603,100 k - four DIAG straps plus eight IPROPI divider parts and bias/protection,19,17082803,0.002,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C25803
+C25804,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,0603,10 k - pull-ups/down and both MODE and feedback plus protection and temperature dividers,34,45243158,0.0017,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C25804
+C14890,UNI-ROYAL(Uniroyal Elec),0603WAF7322T5E,0603,73.2 k - logic feedback and battery OV,2,146356,0.0019,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C14890
+C23129,UNI-ROYAL(Uniroyal Elec),0603WAF9092T5E,0603,90.9 k drive feedback,1,77588,0.0016,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23129
+C23065,UNI-ROYAL(Uniroyal Elec),0603WAF4990T5E,0603,499 ohm charger ILIM / 499 ohm Pi ILM series,2,336338,0.0015,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23065
+C23068,UNI-ROYAL(Uniroyal Elec),0603WAF5231T5E,0603,5.23 k TS upper,1,105506,0.0017,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23068
+C23000,UNI-ROYAL(Uniroyal Elec),0603WAF3012T5E,0603,30.1 k TS lower,1,59678,0.0016,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23000
+C22767,UNI-ROYAL(Uniroyal Elec),0603WAF1301T5E,0603,1.30 k USB eFuse ILM,1,265082,0.0017,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C22767
+C23178,UNI-ROYAL(Uniroyal Elec),0603WAF4703T5E,0603,470 k VBUS_DET series,1,1032577,0.0016,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23178
+C25969,UNI-ROYAL(Uniroyal Elec),0603WAF4303T5E,0603,430 k VBUS_DET series,1,160217,0.0027,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C25969
+C4184,UNI-ROYAL(Uniroyal Elec),0603WAF2002T5E,0603,20 k - battery ADC and cold reference,2,8628070,0.0016,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C4184
+C23221,UNI-ROYAL(Uniroyal Elec),0603WAF6202T5E,0603,62 k - low battery threshold series,1,211412,0.0019,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23221
+C23172,UNI-ROYAL(Uniroyal Elec),0603WAF4302T5E,0603,43 k - brake divider,1,183799,0.0016,Extended,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23172
+C22935,UNI-ROYAL(Uniroyal Elec),0603WAF1004T5E,0603,1 M - shunt hysteresis,1,4928855,0.0015,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C22935
+C23162,UNI-ROYAL(Uniroyal Elec),0603WAF4701T5E,0603,4.7 k I2C bus and logic pulls,6,22777072,0.0016,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23162
+C21190,UNI-ROYAL(Uniroyal Elec),0603WAF1001T5E,0603,1 k LED limits and signal protection allowance,9,31700307,0.0015,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C21190
+C22775,UNI-ROYAL(Uniroyal Elec),0603WAF1000T5E,0603,100 ohm series allowance for encoder and serial lines,16,12128573,0.0016,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C22775
+C23179,UNI-ROYAL(Uniroyal Elec),0603WAF4700T5E,0603,47 ohm shunt gate,1,4742608,0.0018,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C23179
+C22966,UNI-ROYAL(Uniroyal Elec),0603WAF2700T5E,0603,270 ohm Pi ILM series,1,596577,0.0016,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C22966
+C22978,UNI-ROYAL(Uniroyal Elec),0603WAF3301T5E,0603,3.3 k Pi OV divider upper portion,1,3434212,0.0019,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C22978
+C22984,UNI-ROYAL(Uniroyal Elec),0603WAF3002T5E,0603,30 k Pi OV divider upper portion,1,2082199,0.0017,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C22984
+C25819,UNI-ROYAL(Uniroyal Elec),0603WAF4702T5E,0603,47 k gate and enable biases,5,4817407,0.0033,Basic,Economic and Standard,SMT,2,0,https://jlcpcb.com/partdetail/C25819

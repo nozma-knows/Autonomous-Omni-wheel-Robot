@@ -2,7 +2,9 @@
 
 [Workspace](../README.md) · [Component list](../hardware/bom.csv) · [Controller configuration](../src/amir_hardware/config/hardware.yaml)
 
-This reference describes the software defaults. The component list is a partial inventory inferred from the project and its interfaces. Verify it against the physical build before ordering parts or connecting power.
+The [Phase 7 requirements](../hardware/phase-7-requirements.md) describe the proposed controller and chassis. The [inventory](../hardware/bom.csv) separates existing hardware from candidates. See the [Rev A.2 engineering hold and bench plan](../hardware/kicad/rev-a2.md) and [JLCPCB population list](../hardware/rev-a2-pcba.csv). Record measurements in the [verification checklist](../hardware/phase-7-checks.csv) before releasing the design.
+
+The diagram below describes the existing direct GPIO software. The [Rev A.2 pin plan](../hardware/rev-a1-pins.csv) reuses BCM5, 12 and 13 for serial links. Do not start the GPIO motor node with the Rev A board attached. Keep the measured 5 V encoder signals off Pi GPIO. See [Raspberry Pi GPIO voltage limits](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio).
 
 ## Signal paths
 
@@ -26,17 +28,19 @@ The [motor node](../src/amir_hardware/amir_hardware/motor_controller_node.py) tr
 | 3 | 5 | 6 | 29, 31 |
 | 4 | 13 | 19 | 33, 35 |
 
-Driver model, power supply, logic levels, grounding, enable lines, encoder wiring and wheel-to-channel assignments have not been verified. The diagram only covers signal routing. Consult the actual driver and board specifications for electrical connections.
+The bench prototype uses two L298N modules. Verify the actual input wiring, enable lines, power, grounding, encoder protection and wheel assignments before using these software defaults. The diagram only covers signal routing. Consult the actual driver and board specifications for electrical connections.
 
 ## Before a bench test
 
 1. Keep motor power disconnected. Verify the BCM numbers, driver input mode, polarity, and pin availability. Check that the Pi can connect to `pigpiod`.
-2. Check the joystick output with the [hardware-free example](../README.md#try-the-joystick-mapping-without-hardware). Inspect `/cmd_vel` with the motor node stopped. Confirm neutral returns a zero twist.
+2. Check the joystick output with the [hardware-free example](bench.md#try-the-joystick-mapping-without-hardware). Inspect `/cmd_vel` with the motor node stopped. Confirm neutral returns a zero twist.
 3. Compare the configured 33 mm radius and 180 mm and 140 mm offsets with the chassis. Treat 360 ticks per revolution as an unverified setting. The current odometry node does not read the encoders.
 4. Secure the chassis with all wheels clear. Provide an independent motor power cutoff. The controller has no command timeout, and even small commands can reach full duty. A lost publisher or stopped process does not guarantee a stop.
 5. Check the [expected wheel signs](architecture.md#wheel-kinematics) against the actual wiring. Send a zero command and confirm the outputs have stopped before disconnecting control or lowering the robot.
 
 ## LiDAR check
+
+This bench test uses the standalone USB adapter. The [Rev A design](../hardware/phase-7-requirements.md#direct-a1-interface) connects the A1 directly to the controller PCB and will require separate spin control before this test can run over the Pi UART.
 
 The [RPLIDAR A1 launch file](../src/amir_bringup/launch/rplidar_a1.launch.py) starts only `rplidar_ros/rplidar_composition` and, if requested, RViz. Keep drive power disconnected and full robot bringup stopped. The A1 itself will spin.
 

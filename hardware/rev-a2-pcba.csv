@@ -1,0 +1,85 @@
+JLCPCB,Manufacturer,MPN,Package,Value,Fit_refs,DNP_refs,Per_board,Qty_5,Stock_2026_12_22,USD_each_at_5_boards,Class,Service,Assembly,Source
+C14663,YAGEO,CC0603KRX7R9BB104,0603,100n,C101 C102 C104 C105 C203 C204 C205 C210 C220 C301 C306 C309 C314 C324 C325 C330 C401 C402 C403 C404 C406 C409 C410 C502 C503 C505 C506 C508 C509 C511 C512 C513 C601 C602 C603 C605 C606 C701 C702 C703 C704 C705 C706 C801 C802 C803 C804 C805 C806 C807 C808 C809 C811 C901 C906 C909 C910 C911 C912,,59,295,36252400,0.0044,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C14663
+C57112,FH (Guangdong Fenghua Advanced Tech),0603B103K500NT,0603,10n,C103 C206 C319 C607,,4,20,4331637,0.0044,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C57112
+C15849,Samsung Electro-Mechanics,CL10A105KB8NNNC,0603,1u,C201 C320 C321 C322 C407 C608 C609 C810,,8,40,12077714,0.0087,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C15849
+C19666,Samsung Electro-Mechanics,CL10A475KO8NNNC,0603,4u7,C202 C208 C209 C317 C318 C323 C405 C408 C604,,9,45,3012104,0.0183,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C19666
+C1622,Samsung Electro-Mechanics,CL10B473KB8NNNC,0603,47n,C207 C308 C316 C908,,4,20,1511803,0.0054,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C1622
+C21397,Murata Electronics,GRM32ER71E226KE15L,1210,22u / 25V,C211 C212 C213 C214 C215 C216 C217 C218 C219 C302 C303 C304 C305 C310 C311 C312 C313 C326 C327 C328 C329 C501 C504 C507 C510 C902 C903 C904 C905,,29,145,135451,0.2178,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C21397
+C107038,YAGEO,CC0603JRNPO9BN151,0603,150p,C307,,1,5,492295,0.005,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C107038
+C14858,Samsung Electro-Mechanics,CL10C101JB8NNNC,0603,100p,C315 C907,,2,10,4997112,0.0049,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C14858
+C353325,Shandong Jingdao Microelectronics,SMBJ9.0A,SMB,SMBJ9.0A,D101,,1,5,2968,0.0414,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C353325
+C2287,Hubei KENTO Elec,KT-0603Y,0603,AMBER,D201,,1,5,108872,0.0106,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2287
+C22452,MDD(Microdiode Semiconductor),SS54,SMA(DO-214AC),SS54,D301,,1,5,1508540,0.0433,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22452
+C2286,Hubei KENTO Elec,KT-0603R,0603,RED,D401,,1,5,9179203,0.0076,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2286
+C2128,"Jiangsu Changjing Electronics Technology Co., Ltd.",1N4148WS,SOD-323,1N4148WS,D801 D802 D803,,3,15,4187773,0.0097,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2128
+C2986059,Everlight Elec,19-217/GHC-YR1S2/6T,0603,GREEN,D804,,1,5,1304303,0.0168,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2986059
+C85840,Murata Electronics,BLM21PG221SN1D,0805,220R@100MHz,FB601,,1,5,605310,0.0285,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C85840
+C431092,Changzhou Amass Elec,XT30PW-M30.G.Y,-,XT30PW,J101,,1,5,80413,0.3826,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C431092
+C8465,Ningbo Kangnex Elec,WJ500V-5.08-2P,"Plugin,P=5.08mm",CUTOFF | DRY_LOOP | MASTER | PULSE_1R,J102 J103 J301 J801,,4,20,271702,0.1273,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C8465
+C3020560,Global Connector Technology,USB4105-GF-A,SMD,USB4105-GF-A,J201,,1,5,759,1.2762,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C3020560
+C131337,JST,B2B-PH-K-S(LF)(SN),"Plugin,P=2mm",B2B-PH,J202,,1,5,413821,0.0311,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C131337
+C158012,JST,B2B-XH-A(LF)(SN),"Plugin,P=2.5mm",B2B-XH,J501 J503 J505 J507,,4,20,264071,0.037,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C158012
+C144395,JST,B4B-XH-A(LF)(SN),"Plugin,P=2.5mm",B4B-XH,J502 J504 J506 J508,,4,20,346225,0.0497,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C144395
+C7500803,XUNPU,FH2.54-09-20PZS,"Plugin,P=2.54mm",Pi_J8_2x20,J601,,1,5,67,0.56,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C7500803
+C124375,Ckmtw(Shenzhen Cankemeng),B-2100S02P-A110,"Plugin,P=2.54mm",ARM | DRIVE | LOGIC | PI | SCAN,J901 J902 J903 J904 J905,,5,25,105980,0.0271,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C124375
+C157981,JST,B7B-PH-K-S(LF)(SN),"Plugin,P=2mm",A1_HARNESS,J906,,1,5,13525,0.0705,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C157981
+C124378,Ckmtw(Shenzhen Cankemeng),B-2100S04P-A110,"Plugin,P=2.54mm",SWD_REF,J907,,1,5,60768,0.0505,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C124378
+C124376,Ckmtw(Shenzhen Cankemeng),B-2100S03P-A110,"Plugin,P=2.54mm",UART_3V3,J908,,1,5,49335,0.0347,Extended,Economic and Standard,Manual,https://jlcpcb.com/partdetail/C124376
+C285734,Chilisin Elec,MHCI05020-1R0M-R8,"SMD,5.7x5.4mm",1u,L201,,1,5,160,0.2216,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C285734
+C408483,Sunlord,MWSA1004S-3R3MT,"SMD,11x10mm",3u3,L301,,1,5,1337,0.2683,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C408483
+C408484,Sunlord,MWSA1004S-4R7MT,"SMD,11x10mm",4u7,L302 L901,,2,10,3386,0.2659,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C408484
+C157569,Texas Instruments,CSD17576Q5B,VSONP-8(5x6),CSD17576Q5B,Q101 Q102,,2,10,289,0.8579,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C157569
+C10487,Vishay Intertech,SI2301CDS-T1-GE3,SOT-23,SI2301CDS-T1-GE3,Q103,,1,5,206258,0.0863,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C10487
+C8545,"Jiangsu Changjing Electronics Technology Co., Ltd.",2N7002,SOT-23,2N7002,Q104 Q601 Q701 Q702 Q801 Q802 Q803 Q901,,8,40,4548662,0.015,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C8545
+C294987,Texas Instruments,CSD17308Q3,VSON-CLIP-8(3.3x3.3),CSD17308Q3,Q301,,1,5,794,0.8676,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C294987
+C25803,UNI-ROYAL(Uniroyal Elec),0603WAF1003T5E,0603,100k,R101 R103 R106 R107 R108 R111 R116 R501 R512 R523 R534 R805 R914,,13,65,17024779,0.002,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C25803
+C25804,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,0603,10k,R102 R105 R110 R113 R114 R115 R117 R118 R119 R120 R203 R204 R205 R207 R209 R212 R215 R216 R217 R219 R220 R222 R304 R305 R310 R311 R312 R320 R321 R330 R401 R402 R403 R404 R405 R406 R407 R504 R505 R506 R515 R516 R517 R526 R527 R528 R537 R538 R539 R604 R606 R607 R608 R609 R701 R702 R703 R801 R802 R804 R806 R807 R809 R810 R812 R902 R904 R906 R908 R912 R913 R915 R916 R917 R918 R920,,76,380,44836649,0.0017,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C25804
+C14890,UNI-ROYAL(Uniroyal Elec),0603WAF7322T5E,0603,73k2,R104,,1,5,146286,0.0019,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C14890
+C4184,UNI-ROYAL(Uniroyal Elec),0603WAF2002T5E,0603,20k,R109 R218 R901,,3,15,8536724,0.0016,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C4184
+C25819,UNI-ROYAL(Uniroyal Elec),0603WAF4702T5E,0603,47k,R112 R327 R508 R509 R519 R520 R530 R531 R541 R542 R601 R605 R704 R811,,14,70,4782676,0.0033,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C25819
+C23178,UNI-ROYAL(Uniroyal Elec),0603WAF4703T5E,0603,470k,R201,,1,5,1033223,0.0016,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23178
+C25969,UNI-ROYAL(Uniroyal Elec),0603WAF4303T5E,0603,430k,R202,,1,5,160447,0.0027,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C25969
+C22767,UNI-ROYAL(Uniroyal Elec),0603WAF1301T5E,0603,1k30,R206,,1,5,264667,0.0017,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22767
+C31850,UNI-ROYAL(Uniroyal Elec),0603WAF2202T5E,0603,22k,R208 R502 R513 R524 R535,,5,25,2190844,0.002,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C31850
+C23065,UNI-ROYAL(Uniroyal Elec),0603WAF4990T5E,0603,499,R210,,1,5,336366,0.0015,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23065
+C23018,UNI-ROYAL(Uniroyal Elec),0603WAF3901T5E,0603,3k90,R211 R507 R518 R529 R540,,5,25,726451,0.0015,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23018
+C23068,UNI-ROYAL(Uniroyal Elec),0603WAF5231T5E,0603,5k23,R213,,1,5,105176,0.0017,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23068
+C23000,UNI-ROYAL(Uniroyal Elec),0603WAF3012T5E,0603,30k1,R214,,1,5,59578,0.0016,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23000
+C21190,UNI-ROYAL(Uniroyal Elec),0603WAF1001T5E,0603,1k,R221 R318 R328 R331 R332 R333 R408 R813 R907,R803,9,45,31465842,0.0015,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C21190
+C844901,Vishay Intertech,WSL2512R0100FEA,2512,10m,R223,,1,5,15747,0.3573,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C844901
+C723587,YAGEO,RT0603BRD0775KL,0603,75k 0.1%,R301 R306 R909,,3,15,138049,0.029,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C723587
+C22808,UNI-ROYAL(Uniroyal Elec),0603WAF1500T5E,0603,150,R302 R324 R611 R919,,4,20,1342016,0.0014,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22808
+C328421,RESI,PTFR0603B10K0P9,0603,10k 0.1%,R303 R307 R309 R313 R314 R315 R317 R326 R612 R613 R614 R617 R911,,13,65,2522,0.0393,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C328421
+C22978,UNI-ROYAL(Uniroyal Elec),0603WAF3301T5E,0603,3k3,R308 R615 R616 R910,,4,20,3407967,0.0019,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22978
+C23162,UNI-ROYAL(Uniroyal Elec),0603WAF4701T5E,0603,4k7,R316 R602 R603 R903 R905,,5,25,22676756,0.0016,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23162
+C22775,UNI-ROYAL(Uniroyal Elec),0603WAF1000T5E,0603,100,R319 R329 R510 R511 R521 R522 R532 R533 R543 R544,R814,10,50,11926978,0.0016,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22775
+C22966,UNI-ROYAL(Uniroyal Elec),0603WAF2700T5E,0603,270,R322,,1,5,589871,0.0016,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22966
+C22935,UNI-ROYAL(Uniroyal Elec),0603WAF1004T5E,0603,1M,R323,,1,5,4902199,0.0015,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22935
+C23172,UNI-ROYAL(Uniroyal Elec),0603WAF4302T5E,0603,43k,R325,,1,5,183292,0.0016,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23172
+C25981,UNI-ROYAL(Uniroyal Elec),0603WAF8201T5E,0603,8k2,R503 R514 R525 R536,,4,20,465264,0.0018,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C25981
+C22843,UNI-ROYAL(Uniroyal Elec),0603WAF1501T5E,0603,1k5,R610,,1,5,2455490,0.0015,Basic,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22843
+C23129,UNI-ROYAL(Uniroyal Elec),0603WAF9092T5E,0603,90k9,R808,,1,5,77533,0.0016,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C23129
+C580883,Analog Devices,LTC4365ITS8#TRMPBF,TSOT-23-8,LTC4365ITS8#TRMPBF,U101,,1,5,100,5.5864,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C580883
+C19653,Texas Instruments,TPS3808G01DBVR,SOT-23-6,TPS3808G01DBVR,U102 U103 U309 U802 U804 U902,,6,30,1105,1.395,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C19653
+C138714,Texas Instruments,TPD4E05U06DQAR,USON-10(1x2.5),TPD4E05U06DQAR,U201,,1,5,46459,0.0989,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C138714
+C89347,Texas Instruments,TPS70933DBVR,SOT-23-5,TPS70933DBVR,U202 U305,,2,10,101815,0.3263,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C89347
+C132554,Texas Instruments,TUSB320LAIRWBR,X2-QFN-12(1.6x1.6),TUSB320LAIRWBR,U203,,1,5,22,1.3462,Extended,Standard Only,SMT,https://jlcpcb.com/partdetail/C132554
+C7835,Texas Instruments,SN74LVC1G14DBVR,SOT-23-5,SN74LVC1G14DBVR,U204 U208 U308 U702 U805 U807 U903,,7,35,15135,0.056,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C7835
+C2870148,Texas Instruments,TPS259472LRPWR,VQFN-10(2x2),TPS259472LRPWR,U205,,1,5,45,0.9804,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2870148
+C2765094,Texas Instruments,BQ25886RGER,VQFN-24-EP(4x4),BQ25886RGER,U206,,1,5,4420,1.2697,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2765094
+C2866330,Texas Instruments,LM393LVDR,SOIC-8,LM393LVDR,U207,,1,5,6060,0.2266,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2866330
+C22428366,Texas Instruments,TPS56837RPAR,VQFN-HR-10(3x3),TPS56837RPAR,U301 U302 U901,,3,15,8811,1.8377,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C22428366
+C404027,Texas Instruments,TLV75533PDBVR,SOT-23-5,TLV75533PDBVR,U303,,1,5,11736,0.1212,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C404027
+C35020830,Texas Instruments,TPS259481AYWPR,DSBGA-12,TPS259481AYWPR,U304,,1,5,41,3.625,Extended,Standard Only,SMT,https://jlcpcb.com/partdetail/C35020830
+C105188,Texas Instruments,TLV3201AIDBVR,SOT-23-5,TLV3201AIDBVR,U306,,1,5,45498,0.8611,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C105188
+C398375,Texas Instruments,TLV431BIDBZR,SOT-23-3,TLV431BIDBZR,U307,,1,5,12194,0.3988,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C398375
+C94355,STMicroelectronics,STM32F411RET6,LQFP-64(10x10),STM32F411RET6,U401,,1,5,133,10.66,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C94355
+C43698,Texas Instruments,TPS3808G33DBVR,SOT-23-6,TPS3808G33DBVR,U402 U801 U809,,3,15,8052,0.6316,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C43698
+C3040833,Texas Instruments,DRV8243HQRXYRQ1,VQFN-HR-14(3x4.5),DRV8243HQRXYRQ1,U501 U502 U503 U504,,4,20,34,5.365,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C3040833
+C6093,Nexperia,"74LVC541APW,118",TSSOP-20,74LVC541APW,U505,,1,5,24,0.5372,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C6093
+C21404,Texas Instruments,SN74LVC2G125DCUR,VSSOP-8,SN74LVC2G125DCUR,U601 U603 U905,,3,15,11281,0.3256,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C21404
+C2655100,STMicroelectronics,LSM6DSOTR,LGA-14(2.5x3),LSM6DSOTR,U602,,1,5,19506,3.8366,Extended,Standard Only,SMT,https://jlcpcb.com/partdetail/C2655100
+C3662799,Texas Instruments,TPS259470ARPWR,QFN-10(2x2),TPS259470ARPWR,U604,,1,5,6683,1.4666,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C3662799
+C1852782,STMicroelectronics,STWD100NXWY3F,SOT-23-5,STWD100NXWY3F,U701,,1,5,33,0.9832,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C1852782
+C2868022,Texas Instruments,SN74HCS08PWR,TSSOP-14,SN74HCS08PWR,U703 U704 U705 U803 U806 U904,,6,30,781,0.2852,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C2868022
+C840104,Texas Instruments,SN74LVC1G74DCTR,MSOP-8,SN74LVC1G74DCTR,U706 U808,,2,10,5186,1.2094,Extended,Economic and Standard,SMT,https://jlcpcb.com/partdetail/C840104

@@ -1,0 +1,47 @@
+Device,Pin,GPIO,Function,Signal,Connection or constraint
+STM32F411RET6,21,PA5,TIM2_CH1 AF1,FL_A,Encoder buffer
+STM32F411RET6,55,PB3,TIM2_CH2 AF1,FL_B,Encoder buffer after SWO disabled
+STM32F411RET6,22,PA6,TIM3_CH1 AF2,FR_A,Encoder buffer
+STM32F411RET6,23,PA7,TIM3_CH2 AF2,FR_B,Encoder buffer
+STM32F411RET6,58,PB6,TIM4_CH1 AF2,RL_A,Encoder buffer
+STM32F411RET6,59,PB7,TIM4_CH2 AF2,RL_B,Encoder buffer
+STM32F411RET6,14,PA0,TIM5_CH1 AF2,RR_A,Encoder buffer
+STM32F411RET6,15,PA1,TIM5_CH2 AF2,RR_B,Encoder buffer
+STM32F411RET6,41,PA8,TIM1_CH1 AF1,FL_EN,Pull low
+STM32F411RET6,42,PA9,TIM1_CH2 AF1,FR_EN,Pull low
+STM32F411RET6,43,PA10,TIM1_CH3 AF1,RL_EN,Pull low
+STM32F411RET6,44,PA11,TIM1_CH4 AF1,RR_EN,Pull low
+STM32F411RET6,33,PB12,Output,FL_PH,Define direction before arming
+STM32F411RET6,34,PB13,Output,FR_PH,Define direction before arming
+STM32F411RET6,35,PB14,Output,RL_PH,Define direction before arming
+STM32F411RET6,36,PB15,Output,RR_PH,Define direction before arming
+STM32F411RET6,39,PC8,Input,FL_nFAULT,Pull up to 3.3 V
+STM32F411RET6,40,PC9,Input,FR_nFAULT,Pull up to 3.3 V
+STM32F411RET6,51,PC10,Input,RL_nFAULT,Pull up to 3.3 V
+STM32F411RET6,52,PC11,Input,RR_nFAULT,Pull up to 3.3 V
+STM32F411RET6,8,PC0,ADC1_IN10,FL_IPROPI,47k over 47k ADC tap - check settling and off-state
+STM32F411RET6,9,PC1,ADC1_IN11,FR_IPROPI,47k over 47k ADC tap - check settling and off-state
+STM32F411RET6,10,PC2,ADC1_IN12,RL_IPROPI,47k over 47k ADC tap - check settling and off-state
+STM32F411RET6,11,PC3,ADC1_IN13,RR_IPROPI,47k over 47k ADC tap - check settling and off-state
+STM32F411RET6,24,PC4,ADC1_IN14,VBAT_SENSE,Switched divider - characterize power-off injection
+STM32F411RET6,25,PC5,Output,BRIDGE_nSLEEP,Common wake and reset pulse only - external pull-down
+STM32F411RET6,53,PC12,Output,ARM_REQUEST,Rising edge clocks hardware latch - default low
+STM32F411RET6,26,PB0,Output,WDI,External watchdog heartbeat
+STM32F411RET6,27,PB1,Input,USB_PRESENT,Isolate from unswitched USB supply
+STM32F411RET6,29,PB10,Input,CUTOFF_OK,Conditioned cutoff feedback
+STM32F411RET6,17,PA3,Input,DRIVE_ENABLED,Latch Q feedback - Q drives inverting Q702
+STM32F411RET6,57,PB5,Output,ENC_ENABLE_N,Pull high until PB3 is configured
+STM32F411RET6,16,PA2,TIM9_CH1 AF3,A1_SPIN,Default off through revision-specific interface
+STM32F411RET6,37,PC6,USART6_TX AF8,MCU_TO_PI,Pi RXD3
+STM32F411RET6,38,PC7,USART6_RX AF8,PI_TO_MCU,Pi TXD3
+STM32F411RET6,61,PB8,I2C1_SCL AF4,IMU_SCL,Fitted 4k7 pull-up
+STM32F411RET6,62,PB9,I2C1_SDA AF4,IMU_SDA,Fitted 4k7 pull-up
+STM32F411RET6,20,PA4,Input,IMU_INT,Fitted INT1
+STM32F411RET6,54,PD2,Output,STATUS_LED,Motion controller only
+STM32F411RET6,46,PA13,SWDIO AF0,SWDIO,Reserve for debug
+STM32F411RET6,49,PA14,SWCLK AF0,SWCLK,Reserve for debug
+Pi 4B J8,1,3V3,Power sense,PI_REF,Only Q601 gate and pull-down
+Pi 4B J8,7,BCM4,TXD3 ALT4,PI_TX3,MCU RX through U603
+Pi 4B J8,29,BCM5,RXD3 ALT4,PI_RX3,MCU TX through U603
+Pi 4B J8,32,BCM12,TXD5 ALT4,PI_TO_A1,A1 RX via verified interface
+Pi 4B J8,33,BCM13,RXD5 ALT4,A1_TO_PI,A1 TX via verified interface

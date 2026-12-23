@@ -1,0 +1,63 @@
+AMIR A.2 energy return sensitivity, isolated precharged rail
+* One 400 us test pulse. A switch models comparator, logic and FET as a
+* single delayed action. No claim of closed-loop buck or motor fidelity.
+* R325 / R326 + R323 positive feedback, Vref + comparator allowance.
+.subckt brake vm params: top=43k bot=10k fb=1meg ref=1.24 delay=1u lead=1u dump=1 gate=3.3
+.param hi='ref*(1+top/bot+top/fb)' lo='hi-gate*top/fb'
+Ecopy src 0 vm 0 1
+* Initialize the delay line and off-state drain at the starting VM.
+Tdelay src 0 delayed 0 Z0=100 TD={delay} IC=5.898,0.05898,5.898,-0.05898
+Rend delayed 0 100
+Sdump drain 0 delayed 0 guard
+.model guard sw(ron=0.025 roff=1e10 vt='(hi+lo)/2' vh='(hi-lo)/2')
+Lloop vm hot {lead}
+Rdump hot drain {dump}
+Dfly drain vm catch
+.model catch D(Is=1u N=1.3 Rs=.035 Cjo=200p)
+Cfet drain 0 500p ic=5.898
+.ends brake
+* Half nameplate capacitance plus ESR. Bounds are assumptions to validate.
+.subckt bus vm params: cap=110.7u esr=.020
+Cstore store 0 {cap} ic=5.898
+Rseries store vm {esr}
+.ends bus
+Xnom nom bus cap=221.4u esr=.010
+Xfast fast bus
+Xlate late bus
+Xlong long bus
+Xboth both bus
+Xslow slow bus
+Xopen missing bus
+Xn nom brake
+* Stack 60 C TCR and initial tolerances. Vref upper + 10 mV allowance.
+Xf fast brake top=43688 bot=9975 fb=984k ref=1.269 delay=3u lead=2u dump=1.1 gate=3.2
+Xl late brake top=43688 bot=9975 fb=984k ref=1.269 delay=10u lead=2u dump=1.1 gate=3.2
+Xw long brake top=43688 bot=9975 fb=984k ref=1.269 delay=3u lead=15u dump=1.1 gate=3.2
+Xb both brake top=43688 bot=9975 fb=984k ref=1.269 delay=10u lead=15u dump=1.1 gate=3.2
+Xs slow brake top=43688 bot=9975 fb=984k ref=1.269 delay=30u lead=15u dump=1.1 gate=3.2
+Vsense dummy 0 0
+Icopy 0 dummy pulse(0 1 50u 1u 1u 400u 2m)
+Fnom 0 nom Vsense 3
+Ffast 0 fast Vsense 4.6
+Flate 0 late Vsense 4.6
+Flong 0 long Vsense 4.6
+Fboth 0 both Vsense 4.6
+Fslow 0 slow Vsense 4.6
+Fopen 0 missing Vsense 1
+.options method=gear
+.tran 10n 500u 0 10n uic
+.control
+run
+meas tran nominal max v(nom)
+meas tran adverse max v(fast)
+meas tran delayed max v(late)
+meas tran inductive max v(long)
+meas tran combined max v(both)
+meas tran slow_case max v(slow)
+meas tran disconnected max v(missing)
+meas tran drain_peak max v(xf.drain)
+meas tran peak_amps max i(l.xf.lloop)
+let watts=1.1*i(l.xf.lloop)^2
+meas tran joules integ watts from=1u to=500u
+.endc
+.end

@@ -1,0 +1,46 @@
+AMIR A.1 hypothetical 1 A regeneration pulse into an isolated motor bus
+* Illustrative response only. No buck, wheel, wiring, parasitics or real transistor models.
+* Five independent buses, all initially 6.054 V. First is missing the external load.
+* The next two use ideal hysteretic switches and a lumped 10 us control delay.
+* Third bus assumes half the capacitance. Fourth also triples current and delay.
+.param buscap=221.4u
+.subckt dump vm params: lag=10u
+* R322, R323, R320, assumed 3.3 V output swing and 1.242 V reference
+.param onv='1.242*(1+43k/10k+43k/1meg)' offv='onv-3.3*43k/1meg'
+* Unity-gain transport delay, terminated lossless line
+Ecopy src 0 vm 0 1
+Tdelay src 0 delayed 0 Z0=100 TD={lag}
+Rend delayed 0 100
+Sdump vm load delayed 0 guard
+.model guard sw(ron=0.01 roff=1e10 vt='(onv+offv)/2' vh='(onv-offv)/2')
+Rpulse load 0 1
+.ends dump
+Copen openbus 0 {buscap} ic=6.054
+Cnom nominal 0 {buscap} ic=6.054
+Chalf derated 0 {buscap/2} ic=6.054
+* Compare the first seven-ceramic trial under the same stress.
+Ctrial trial 0 77.7u ic=6.054
+Ftrial 0 trial Vsense 3
+Xtrial trial dump lag=30u
+Cstress stress 0 {buscap/2} ic=6.054
+Fopen 0 openbus Vsense 1
+Fnom 0 nominal Vsense 1
+Vsense dummy 0 0
+Icopy 0 dummy pulse(0 1 50u 1u 1u 400u 2m)
+Fhalf 0 derated Vsense 1
+Fstress 0 stress Vsense 3
+Xstress stress dump lag=30u
+Xnom nominal dump
+Xhalf derated dump
+.tran 0.1u 550u 0 0.1u uic
+.control
+run
+meas tran unloaded max v(openbus)
+meas tran guarded max v(nominal)
+meas tran halfcap max v(derated)
+meas tran slow_high_current max v(stress)
+meas tran seven_caps max v(trial)
+meas tran low_nom min v(nominal)
+meas tran low_half min v(derated)
+.endc
+.end
