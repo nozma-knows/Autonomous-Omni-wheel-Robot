@@ -1,6 +1,6 @@
 # AMIR Rev A | Electrical design review
 
-> **A.0 baseline.** Use the [A.1 engineering notes](kicad/rev-a1.md), [current population list](rev-a1-pcba.csv) and [current pin plan](rev-a1-pins.csv) for the revised circuit.
+> **A.0 baseline.** The [Rev A.3 battery specification](battery-and-charging.md) supersedes the charge voltage and pack choices below. See also the [A.1 engineering notes](kicad/rev-a1.md) and [pin plan](rev-a1-pins.csv).
 
 [76-line placement estimate](rev-a-pcba.csv) · [Signal assignments](rev-a-pins.csv) · [Offline calculator](check_rev_a.py) · [Verification record](phase-7-checks.csv)
 

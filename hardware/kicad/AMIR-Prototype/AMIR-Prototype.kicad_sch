@@ -1,0 +1,960 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348")
+	(paper "A3")
+	(title_block
+		(title "AMIR    /    Motion controller")
+		(rev "P0.5")
+		(company "PHASE 7   /   PROTOTYPE")
+		(comment 1 "DRAFT   /   NO FABRICATION OR POWER")
+	)
+	(lib_symbols)
+	(text "Switched 2S distribution"
+		(exclude_from_sim no)
+		(at 311.15 67.31 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0fedd823-a4f9-53b5-ad9b-b60d6dc9f096")
+	)
+	(text "Eight encoder inputs and six-axis IMU"
+		(exclude_from_sim no)
+		(at 113.03 102.87 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "26a7f29e-c605-53f8-895b-ae1af2138f0f")
+	)
+	(text "Wheel speed and yaw"
+		(exclude_from_sim no)
+		(at 113.03 93.98 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "2e660bb1-73c4-55f9-8801-ec5196fc6ac0")
+	)
+	(text "Four motor channels"
+		(exclude_from_sim no)
+		(at 113.03 147.32 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "387c2894-881b-50cf-9086-4a441ba84c37")
+	)
+	(text "A1M8 harness, serial link and spin latch"
+		(exclude_from_sim no)
+		(at 113.03 209.55 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "3e419516-f1b9-5f8a-827c-fcd35dcfc22d")
+	)
+	(text "Master, propulsion cutoff and telemetry"
+		(exclude_from_sim no)
+		(at 311.15 76.2 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "3fc9c56a-1162-59b9-8b38-4b08bc02fb04")
+	)
+	(text "Hardware stop"
+		(exclude_from_sim no)
+		(at 113.03 120.65 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4339e8e2-1d1c-5b79-8531-53f4d71424b3")
+	)
+	(text "PHASE 7      /      P0.5      •      Motion, navigation and regulated power      /      Unpowered engineering draft"
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "4f444bbf-6570-54c0-85b9-1d16dcb0f535")
+	)
+	(text "SAFE_OK, SCAN_OK, SPIN_OK and WH_EN are held low."
+		(exclude_from_sim no)
+		(at 20.32 245.11 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+			)
+			(justify left)
+		)
+		(uuid "5179ee79-568d-5e42-baca-c97c38d5ec5e")
+	)
+	(text "5.208 V    /    A1M8"
+		(exclude_from_sim no)
+		(at 311.15 120.65 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "56aaef7d-f991-52fc-b619-fbe52ce80f94")
+	)
+	(text "02     /     Power"
+		(exclude_from_sim no)
+		(at 218.44 50.8 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5b8e41d9-958d-506a-9735-b6eb0a530217")
+	)
+	(text "PACK_PROT is an open boundary. No raw cell connection or USB charging."
+		(exclude_from_sim no)
+		(at 20.32 234.95 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+			)
+			(justify left)
+		)
+		(uuid "602ad763-88ca-5259-bc70-d313886c579a")
+	)
+	(text "Motion controller"
+		(exclude_from_sim no)
+		(at 113.03 67.31 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "60cc7a92-b305-539f-9d8d-26aef888c450")
+	)
+	(text "5.898 V    /    Wheels"
+		(exclude_from_sim no)
+		(at 311.15 147.32 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6c56ce56-5c26-5340-842a-6f916e415ccd")
+	)
+	(text "04     /     Unresolved safeguards"
+		(exclude_from_sim no)
+		(at 218.44 226.06 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6c9f6342-1470-51a3-979c-5ef0cbe341f5")
+	)
+	(text "Damped storage and disabled startup"
+		(exclude_from_sim no)
+		(at 311.15 156.21 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "6d162567-16bf-5d15-bd35-20a0673672ad")
+	)
+	(text "Shared eFuse, LDO input and encoders"
+		(exclude_from_sim no)
+		(at 311.15 102.87 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "71aba6df-71c1-560c-b4f0-8caa2c34da6c")
+	)
+	(text "HOLD    /    Do not power, order or fabricate."
+		(exclude_from_sim no)
+		(at 20.32 257.81 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7ca72603-f5ed-57ad-a6d7-7080ea00d0e1")
+	)
+	(text "Shared reference and dual comparator"
+		(exclude_from_sim no)
+		(at 311.15 182.88 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "8262b659-d77c-5573-aac2-db7c7bb199f4")
+	)
+	(text "Verify rail limits, inrush, return energy and protection timing."
+		(exclude_from_sim no)
+		(at 218.44 234.95 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+			)
+			(justify left)
+		)
+		(uuid "8b65d4f5-7814-5e37-bb15-34f80c23d210")
+	)
+	(text "01     /     Motion and navigation"
+		(exclude_from_sim no)
+		(at 20.32 50.8 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "8e47aed4-411a-519e-aeba-4799c13e5e44")
+	)
+	(text "5.109 V    /    Pi and controller"
+		(exclude_from_sim no)
+		(at 311.15 93.98 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "90fda54b-2234-5ae9-8f98-ec6ed7dc3efb")
+	)
+	(text "Complete pack protection, cutoff feedback, USB veto and watchdog."
+		(exclude_from_sim no)
+		(at 218.44 245.11 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+			)
+			(justify left)
+		)
+		(uuid "a2ca42ee-78ab-5d4c-ac2b-fe90bb0dd90b")
+	)
+	(text "Open a sheet to trace the circuit. Bare pads are for probing only."
+		(exclude_from_sim no)
+		(at 218.44 257.81 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+			)
+			(justify left)
+		)
+		(uuid "bbe73ee8-214e-59d8-8be5-8f6ff8fef0da")
+	)
+	(text "Two dual bridges and current feedback"
+		(exclude_from_sim no)
+		(at 113.03 156.21 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "c043d37e-d215-503d-987a-ccea5c40574f")
+	)
+	(text "J8, UART3, UART5 and PI_READY"
+		(exclude_from_sim no)
+		(at 113.03 182.88 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "c28beeba-9fe1-5350-8c24-e0c8224fa15a")
+	)
+	(text "Separate eFuse, core filter on sheet 06"
+		(exclude_from_sim no)
+		(at 311.15 129.54 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "ca76e49f-7562-584e-b6b6-65df652e3165")
+	)
+	(text "Direct scanner interface"
+		(exclude_from_sim no)
+		(at 113.03 200.66 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cbe55c13-3066-5bce-9aac-27591aecdccf")
+	)
+	(text "STM32F411, 3.3 V, SWD and ADC"
+		(exclude_from_sim no)
+		(at 113.03 76.2 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "d828efee-896d-5a19-99a1-1644f7851504")
+	)
+	(text "Two rail limits"
+		(exclude_from_sim no)
+		(at 311.15 173.99 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "de17cab0-15ec-534f-bcd9-bba32e8edb32")
+	)
+	(text "03     /     Input boundary"
+		(exclude_from_sim no)
+		(at 20.32 226.06 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e6ae75aa-1573-59fa-ad94-aafff27391df")
+	)
+	(text "Pair faults, arm edge and command gate"
+		(exclude_from_sim no)
+		(at 113.03 129.54 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "e8e0da0f-cee0-5294-97bf-46b0cd4236af")
+	)
+	(text "AMIR    /    Prototype controller"
+		(exclude_from_sim no)
+		(at 20.32 21.59 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f6f48484-e08b-587d-9093-066fb68fcc49")
+	)
+	(text "Navigation computer"
+		(exclude_from_sim no)
+		(at 113.03 173.99 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f92a4acd-29ed-5eec-b64a-349f809a0a6c")
+	)
+	(polyline
+		(pts
+			(xy 20.32 54.61) (xy 200.66 54.61)
+		)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 53 102 119 1)
+		)
+		(uuid "75bf3cda-41d9-574c-a070-06722138a0e6")
+	)
+	(polyline
+		(pts
+			(xy 20.32 36.83) (xy 397.51 36.83)
+		)
+		(stroke
+			(width 0.55)
+			(type default)
+			(color 53 102 119 1)
+		)
+		(uuid "a5badcff-4b1a-5f57-b249-a391cdbea8cc")
+	)
+	(polyline
+		(pts
+			(xy 218.44 54.61) (xy 397.51 54.61)
+		)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 53 102 119 1)
+		)
+		(uuid "dcf9dad9-241f-5aa0-bdf1-afb8ce787204")
+	)
+	(polyline
+		(pts
+			(xy 20.32 229.87) (xy 200.66 229.87)
+		)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 53 102 119 1)
+		)
+		(uuid "f0757fc6-418f-5915-9495-5e85f8f18173")
+	)
+	(polyline
+		(pts
+			(xy 218.44 229.87) (xy 397.51 229.87)
+		)
+		(stroke
+			(width 0.25)
+			(type default)
+			(color 53 102 119 1)
+		)
+		(uuid "fa7d11b8-9ad6-5348-9b17-6bb7b5bc8e75")
+	)
+	(sheet
+		(at 21.59 86.36)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "23094a9d-da37-53b7-80a6-1cc666f0c482")
+		(property "Sheetname" "02   Encoders and IMU"
+			(at 26.67 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 26.67 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.71 166.37)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "306f4291-5369-586a-9481-ae60feeebd6e")
+		(property "Sheetname" "11   Voltage limits"
+			(at 224.79 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "rail-limits.kicad_sch"
+			(at 224.79 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 113.03)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "394f81bd-4d8f-561b-8ae2-03cc69d95473")
+		(property "Sheetname" "03   Drive permission"
+			(at 26.67 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "interlock.kicad_sch"
+			(at 26.67 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.71 113.03)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4fbd9757-ae5c-58d4-9c3a-8a527a91e099")
+		(property "Sheetname" "09   Scanner supply"
+			(at 224.79 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "scanner-power.kicad_sch"
+			(at 224.79 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 139.7)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5753a4cb-5b5c-5e5e-8511-a7c3139d39c8")
+		(property "Sheetname" "04   Dual motor drivers"
+			(at 26.67 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "wheels.kicad_sch"
+			(at 26.67 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 59.69)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "576c7342-1a24-5f0d-9e95-0f8de157be04")
+		(property "Sheetname" "01   Controller and debug"
+			(at 26.67 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "controller.kicad_sch"
+			(at 26.67 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.71 86.36)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "98c06c8b-e27a-5c61-87ea-1d57be39bd07")
+		(property "Sheetname" "08   Pi and logic supply"
+			(at 224.79 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "logic-power.kicad_sch"
+			(at 224.79 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.71 59.69)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9bc57236-b0c4-5d8b-be03-ac3752fd193d")
+		(property "Sheetname" "07   Power distribution"
+			(at 224.79 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "distribution.kicad_sch"
+			(at 224.79 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 166.37)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a35371e1-3f08-53dc-acf1-4f0545428841")
+		(property "Sheetname" "05   Raspberry Pi 4B"
+			(at 26.67 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "pi.kicad_sch"
+			(at 26.67 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.71 139.7)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a4a530cb-dfbe-5a38-aadf-257b21a05ab1")
+		(property "Sheetname" "10   Wheel supply"
+			(at 224.79 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "wheel-power.kicad_sch"
+			(at 224.79 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 193.04)
+		(size 82.55 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c545b54c-3e23-50b9-ac90-fb18406563d2")
+		(property "Sheetname" "06   RPLIDAR A1M8"
+			(at 26.67 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.7 1.7)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "lidar.kicad_sch"
+			(at 26.67 209.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.18 1.18)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Prototype"
+				(path "/9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

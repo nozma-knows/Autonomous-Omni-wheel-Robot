@@ -1,0 +1,41 @@
+P0.4 single-channel rising fault, supplies settled before t=0
+* TI SBOM859C TLV170x typical model. Run with ngbehavior=ps.
+.include tlv1701.lib
+* Parameters injected by run.py for a Pi or A1 rail.
+.param upper=3480 lower=75k trim=1500 start=5.109 slope=1000
+.param ref=5 dly=17u load=100 ron=0.0122 primary=1 cout=23u
+Vsys sys 0 7.4
+Vref ref 0 {ref}
+R1101 ref trip 1k
+* Slope in V/s. Stop after the first trip. No retry or startup model.
+Vraw raw 0 PWL(0 {start} 5u {start} {5u+(5.9-start)/slope} 5.9)
+R1102 raw sense {upper}
+R1103 sense 0 {lower}
+Xcmp trip sense sys 0 en TLV1701
+R808 raw en 10k
+R809 en 0 10k
+Cpin en 0 10p
+R810 raw ov 75k
+R811 ov a 10k
+R812 a b 10k
+R813 b 0 {trim}
+* Matched delay lines model independent responses from EN and OVLO.
+* OVLO at its late threshold. Setting primary to zero disconnects EN veto for comparison.
+Ben en_cmd 0 V={2*((v(en)>1.1) || (primary<0.5))}
+Bov ov_cmd 0 V={2*(v(ov)<1.23)}
+Ren en_cmd te 50
+Rov ov_cmd to1 50
+Ten te 0 en_ok 0 z0=50 td={dly}
+Tov to1 0 ov_ok 0 z0=50 td=1u
+Rte en_ok 0 50
+Rto ov_ok 0 50
+Bpermit permit 0 V={min(v(en_ok),v(ov_ok))}
+Sfuse raw out permit 0 fuse
+.model fuse sw(ron={ron} roff=1e9 vt=0.5)
+Cout out 0 {cout}
+Rload out 0 {load}
+.tran 50n {5u+((primary>0.5 ? 5.49 : 5.75)-start)/slope+35u} 0 50n
+.meas tran en_v find v(raw) when v(en)=1.1 fall=1
+.meas tran opened find v(raw) when v(permit)=0.5 fall=1
+.meas tran peak max v(out)
+.end

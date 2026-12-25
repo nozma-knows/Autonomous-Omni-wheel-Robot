@@ -1,0 +1,6 @@
+(version 1)
+# For the first placement study, use 0.15 mm only between the fine-pitch
+# lands in each named package. All external copper keeps the default rule.
+(rule "TSOT-23, NexFET and IMU internal lands"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U101') && B.memberOfFootprint('U101')) || (A.memberOfFootprint('Q301') && B.memberOfFootprint('Q301')) || (A.memberOfFootprint('U602') && B.memberOfFootprint('U602')))")
+  (constraint clearance (min 0.15mm)))

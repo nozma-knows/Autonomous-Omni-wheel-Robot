@@ -1,0 +1,518 @@
+Reference,Sheet,Value,A2_code,Population,Review_group,Trial_action,A2_pin_nets
+C101,01  Battery protection,100n,C14663,Fitted,Battery and cutoffs,Preserve,1=PACK_IN 2=GND
+C102,01  Battery protection,100n,C14663,Fitted,Battery and cutoffs,Preserve,1=BAT_BUS 2=GND
+C103,01  Battery protection,10n,C57112,Fitted,Battery and cutoffs,Preserve,1=VBAT_SENSE 2=GND
+C104,01  Battery protection,100n,C14663,Fitted,Battery and cutoffs,Preserve,1=3V3 2=GND
+C105,01  Battery protection,100n,C14663,Fitted,Robot monitors,Regroup,1=3V3 2=GND
+C201,02  USB-C charging,1u,C15849,Fitted,USB source and charging,Preserve,1=VBUS 2=GND
+C202,02  USB-C charging,4u7,C19666,Fitted,USB source and charging,Preserve,1=USB_3V3 2=GND
+C203,02  USB-C charging,100n,C14663,Fitted,USB source and charging,Preserve,1=USB_3V3 2=GND
+C204,02  USB-C charging,100n,C14663,Fitted,USB source and charging,Preserve,1=USB_3V3 2=GND
+C205,02  USB-C charging,100n,C14663,Fitted,USB inverters,Regroup,1=USB_3V3 2=GND
+C206,02  USB-C charging,10n,C57112,Fitted,USB source and charging,Preserve,1=USB_SLEW 2=GND
+C207,02  USB-C charging,47n,C1622,Fitted,USB source and charging,Preserve,1=BTST 2=CHG_SW
+C208,02  USB-C charging,4u7,C19666,Fitted,USB source and charging,Preserve,1=REGN 2=GND
+C209,02  USB-C charging,4u7,C19666,Fitted,USB source and charging,Preserve,1=CHG_IN 2=GND
+C210,02  USB-C charging,100n,C14663,Fitted,USB source and charging,Preserve,1=CHG_IN 2=GND
+C211,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=PMID 2=GND
+C212,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=PMID 2=GND
+C213,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_SYS 2=GND
+C214,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_SYS 2=GND
+C215,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_SYS 2=GND
+C216,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_SYS 2=GND
+C217,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_SYS 2=GND
+C218,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_BAT 2=GND
+C219,02  USB-C charging,22u / 25V,C21397,Fitted,USB source and charging,Preserve,1=CHG_BAT 2=GND
+C220,02  USB-C charging,100n,C14663,Fitted,USB source and charging,Preserve,1=REGN 2=GND
+C301,03  Power conversion,100n,C14663,Fitted,Power or brake protection,Preserve,1=LOG_BOOT 2=LOG_SW
+C302,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=V5 2=GND
+C303,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=V5 2=GND
+C304,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=SYS_IN 2=GND
+C305,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=SYS_IN 2=GND
+C306,03  Power conversion,100n,C14663,Fitted,Power or brake protection,Preserve,1=SYS_IN 2=GND
+C307,03  Power conversion,150p,C107038,Fitted,Power or brake protection,Preserve,1=V5 2=LOG_FB
+C308,03  Power conversion,47n,C1622,Fitted,Power or brake protection,Preserve,1=LOG_SS 2=GND
+C309,03  Power conversion,100n,C14663,Fitted,Power or brake protection,Preserve,1=DRV_BOOT 2=DRV_SW
+C310,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C311,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C312,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=MOT_IN 2=GND
+C313,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=MOT_IN 2=GND
+C314,03  Power conversion,100n,C14663,Fitted,Power or brake protection,Preserve,1=MOT_IN 2=GND
+C315,03  Power conversion,100p,C14858,Fitted,Power or brake protection,Preserve,1=VM 2=DRV_FB
+C316,03  Power conversion,47n,C1622,Fitted,Power or brake protection,Preserve,1=DRV_SS 2=GND
+C317,03  Power conversion,4u7,C19666,Fitted,Power or brake protection,Preserve,1=V5 2=GND
+C318,03  Power conversion,4u7,C19666,Fitted,Power or brake protection,Preserve,1=3V3 2=GND
+C319,03  Power conversion,10n,C57112,Fitted,Power or brake protection,Preserve,1=PI_SLEW 2=GND
+C320,03  Power conversion,1u,C15849,Fitted,Power or brake protection,Preserve,1=PI_5V 2=GND
+C321,03  Power conversion,1u,C15849,Fitted,Power or brake protection,Preserve,1=V5 2=GND
+C322,03  Power conversion,1u,C15849,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C323,03  Power conversion,4u7,C19666,Fitted,Power or brake protection,Preserve,1=BR_3V3 2=GND
+C324,03  Power conversion,100n,C14663,Fitted,Power or brake protection,Preserve,1=BR_3V3 2=GND
+C325,03  Power conversion,100n,C14663,Fitted,Power or brake protection,Preserve,1=BR_3V3 2=GND
+C326,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C327,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C328,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C329,03  Power conversion,22u / 25V,C21397,Fitted,Power or brake protection,Preserve,1=VM 2=GND
+C330,03  Power conversion,100n,C14663,Fitted,Robot monitors,Regroup,1=3V3 2=GND
+C401,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C402,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C403,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C404,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C405,04  Motion controller,4u7,C19666,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C406,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C407,04  Motion controller,1u,C15849,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C408,04  Motion controller,4u7,C19666,Fitted,"MCU, startup and debug",Preserve,1=VCAP1 2=GND
+C409,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=GND
+C410,04  Motion controller,100n,C14663,Fitted,"MCU, startup and debug",Preserve,1=NRST 2=GND
+C501,05  Wheel interfaces,22u / 25V,C21397,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C502,05  Wheel interfaces,100n,C14663,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C503,05  Wheel interfaces,100n,C14663,Fitted,Encoder interface,Preserve,1=V5 2=GND
+C504,05  Wheel interfaces,22u / 25V,C21397,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C505,05  Wheel interfaces,100n,C14663,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C506,05  Wheel interfaces,100n,C14663,Fitted,Encoder interface,Preserve,1=V5 2=GND
+C507,05  Wheel interfaces,22u / 25V,C21397,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C508,05  Wheel interfaces,100n,C14663,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C509,05  Wheel interfaces,100n,C14663,Fitted,Encoder interface,Preserve,1=V5 2=GND
+C510,05  Wheel interfaces,22u / 25V,C21397,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C511,05  Wheel interfaces,100n,C14663,Fitted,Independent bridges,Preserve,1=VM 2=GND
+C512,05  Wheel interfaces,100n,C14663,Fitted,Encoder interface,Preserve,1=V5 2=GND
+C513,05  Wheel interfaces,100n,C14663,Fitted,Encoder interface,Preserve,1=3V3 2=GND
+C601,06  Pi and sensors,100n,C14663,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=GND
+C602,06  Pi and sensors,100n,C14663,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=GND
+C603,06  Pi and sensors,100n,C14663,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=GND
+C604,06  Pi and sensors,4u7,C19666,Fitted,"Pi, IMU or scanner interface",Preserve,1=A1_CORE 2=GND
+C605,06  Pi and sensors,100n,C14663,Fitted,"Pi, IMU or scanner interface",Preserve,1=A1_CORE 2=GND
+C606,06  Pi and sensors,100n,C14663,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=GND
+C607,06  Pi and sensors,10n,C57112,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_SLEW 2=GND
+C608,06  Pi and sensors,1u,C15849,Fitted,"Pi, IMU or scanner interface",Preserve,1=A1_V 2=GND
+C609,06  Pi and sensors,1u,C15849,Fitted,"Pi, IMU or scanner interface",Preserve,1=SCAN_RAW 2=GND
+C701,07  Drive interlocks,100n,C14663,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=GND
+C702,07  Drive interlocks,100n,C14663,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=GND
+C703,07  Drive interlocks,100n,C14663,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=GND
+C704,07  Drive interlocks,100n,C14663,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=GND
+C705,07  Drive interlocks,100n,C14663,Fitted,AND gates,Regroup,1=3V3 2=GND
+C706,07  Drive interlocks,100n,C14663,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=GND
+C801,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=CC_CT 2=GND
+C802,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C803,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C804,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C805,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C806,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C807,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C808,08  Charge interlocks,100n,C14663,Fitted,USB inverters,Regroup,1=USB_3V3 2=GND
+C809,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C810,08  Charge interlocks,1u,C15849,Fitted,Off-state interlock or status,Preserve,1=DONE_CT 2=GND
+C811,08  Charge interlocks,100n,C14663,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GND
+C901,09  Development and scanner,100n,C14663,Fitted,Scanner or service access,Preserve,1=SCAN_BOOT 2=SCAN_SW
+C902,09  Development and scanner,22u / 25V,C21397,Fitted,Scanner or service access,Preserve,1=SCAN_RAW 2=GND
+C903,09  Development and scanner,22u / 25V,C21397,Fitted,Scanner or service access,Preserve,1=SCAN_RAW 2=GND
+C904,09  Development and scanner,22u / 25V,C21397,Fitted,Scanner or service access,Preserve,1=SYS_IN 2=GND
+C905,09  Development and scanner,22u / 25V,C21397,Fitted,Scanner or service access,Preserve,1=SYS_IN 2=GND
+C906,09  Development and scanner,100n,C14663,Fitted,Scanner or service access,Preserve,1=SYS_IN 2=GND
+C907,09  Development and scanner,100p,C14858,Fitted,Scanner or service access,Preserve,1=SCAN_RAW 2=SCAN_FB
+C908,09  Development and scanner,47n,C1622,Fitted,Scanner or service access,Preserve,1=SCAN_SS 2=GND
+C909,09  Development and scanner,100n,C14663,Fitted,Robot monitors,Regroup,1=3V3 2=GND
+C910,09  Development and scanner,100n,C14663,Fitted,Logic inverters,Regroup,1=3V3 2=GND
+C911,09  Development and scanner,100n,C14663,Fitted,Scanner or service access,Preserve,1=3V3 2=GND
+C912,09  Development and scanner,100n,C14663,Fitted,Scanner or service access,Preserve,1=3V3 2=GND
+D101,01  Battery protection,SMBJ9.0A,C353325,Fitted,Battery and cutoffs,Preserve,1=BAT_BUS 2=GND
+D201,02  USB-C charging,AMBER,C2287,Fitted,USB source and charging,Preserve,1=STAT 2=LED_A
+D301,03  Power conversion,SS54,C22452,Fitted,Power or brake protection,Preserve,1=VM 2=BR_LOAD
+D401,04  Motion controller,RED,C2286,Fitted,"MCU, startup and debug",Preserve,1=GND 2=STATUS_A
+D801,08  Charge interlocks,1N4148WS,C2128,Fitted,Off-state interlock or status,Preserve,1=PACK_POS 2=PACK_IN
+D802,08  Charge interlocks,1N4148WS,C2128,Fitted,Off-state interlock or status,Preserve,1=CE_BIAS 2=USB_3V3
+D803,08  Charge interlocks,1N4148WS,C2128,Fitted,Off-state interlock or status,Preserve,1=CE_BIAS 2=REGN
+D804,08  Charge interlocks,GREEN,C2986059,Fitted,Off-state interlock or status,Preserve,1=GREEN_K 2=GREEN_A
+FB601,06  Pi and sensors,220R@100MHz,C85840,Fitted,"Pi, IMU or scanner interface",Preserve,1=A1_V 2=A1_CORE
+J101,01  Battery protection,XT30PW,C431092,Fitted,Battery and cutoffs,Preserve,1=PACK_IN 2=GND
+J102,01  Battery protection,MASTER,C8465,Fitted,Battery and cutoffs,Preserve,1=BAT_BUS 2=SYS_IN
+J103,01  Battery protection,CUTOFF,C8465,Fitted,Battery and cutoffs,Preserve,1=SYS_IN 2=MOT_IN
+J201,02  USB-C charging,USB4105-GF-A,C3020560,Fitted,USB source and charging,Preserve,A1=GND A12=GND A4=VBUS A5=CC1 A6=DP A7=DM A9=VBUS B1=GND B12=GND B4=VBUS B5=CC2 B6=DP B7=DM B9=VBUS SH=GND
+J202,02  USB-C charging,B2B-PH,C131337,Fitted,USB source and charging,Preserve,1=TS 2=GND
+J301,03  Power conversion,PULSE_1R,C8465,Fitted,Power or brake protection,Preserve,1=VM 2=BR_LOAD
+J501,05  Wheel interfaces,B2B-XH,C158012,Fitted,Independent bridges,Preserve,1=FL_M1 2=FL_M2
+J502,05  Wheel interfaces,B4B-XH,C144395,Fitted,Encoder interface,Preserve,1=V5 2=GND 3=FL_A_RAW 4=FL_B_RAW
+J503,05  Wheel interfaces,B2B-XH,C158012,Fitted,Independent bridges,Preserve,1=FR_M1 2=FR_M2
+J504,05  Wheel interfaces,B4B-XH,C144395,Fitted,Encoder interface,Preserve,1=V5 2=GND 3=FR_A_RAW 4=FR_B_RAW
+J505,05  Wheel interfaces,B2B-XH,C158012,Fitted,Independent bridges,Preserve,1=RL_M1 2=RL_M2
+J506,05  Wheel interfaces,B4B-XH,C144395,Fitted,Encoder interface,Preserve,1=V5 2=GND 3=RL_A_RAW 4=RL_B_RAW
+J507,05  Wheel interfaces,B2B-XH,C158012,Fitted,Independent bridges,Preserve,1=RR_M1 2=RR_M2
+J508,05  Wheel interfaces,B4B-XH,C144395,Fitted,Encoder interface,Preserve,1=V5 2=GND 3=RR_A_RAW 4=RR_B_RAW
+J601,06  Pi and sensors,Pi_J8_2x20,C7500803,Fitted,"Pi, IMU or scanner interface",Preserve,1=PI_REF 14=GND 2=PI_5V 20=GND 25=GND 29=PI_RX3 30=GND 32=PI_TO_A1 33=A1_TO_PI 34=GND 39=GND 4=PI_5V 6=GND 7=PI_TX3 9=GND
+J801,08  Charge interlocks,DRY_LOOP,C8465,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=KEY_RETURN
+J901,09  Development and scanner,LOGIC,C124375,Fitted,Scanner or service access,Preserve,1=LOG_BIAS 2=LOG_EN
+J902,09  Development and scanner,PI,C124375,Fitted,Scanner or service access,Preserve,1=V5 2=PI_LINK
+J903,09  Development and scanner,DRIVE,C124375,Fitted,Scanner or service access,Preserve,1=DRV_BIAS 2=DRV_EN
+J904,09  Development and scanner,SCAN,C124375,Fitted,Scanner or service access,Preserve,1=SCAN_BIAS 2=A1_EN
+J905,09  Development and scanner,ARM,C124375,Fitted,Scanner or service access,Preserve,1=ARM_BIAS 2=ARM_KEY
+J906,09  Development and scanner,A1_HARNESS,C157981,Fitted,Scanner or service access,Preserve,1=A1_V 2=A1_CTRL 3=GND 4=A1_CORE 5=A1_TX 6=A1_RX 7=GND
+J907,09  Development and scanner,SWD_REF,C124378,Fitted,Scanner or service access,Preserve,1=3V3 2=SWDIO 3=SWCLK 4=GND
+J908,09  Development and scanner,UART_3V3,C124376,Fitted,Scanner or service access,Preserve,1=MCU_TO_PI 2=PI_TO_MCU 3=GND
+L201,02  USB-C charging,1u,C285734,Fitted,USB source and charging,Preserve,1=PMID 2=CHG_SW
+L301,03  Power conversion,3u3,C408483,Fitted,Power or brake protection,Preserve,1=LOG_SW 2=V5
+L302,03  Power conversion,4u7,C408484,Fitted,Power or brake protection,Preserve,1=DRV_SW 2=VM
+L901,09  Development and scanner,4u7,C408484,Fitted,Scanner or service access,Preserve,1=SCAN_SW 2=SCAN_RAW
+Q101,01  Battery protection,CSD17576Q5B,C157569,Fitted,Battery and cutoffs,Preserve,1=FET_S 2=FET_S 3=FET_S 4=PASS_GATE 5=PACK_IN 6=PACK_IN 7=PACK_IN 8=PACK_IN
+Q102,01  Battery protection,CSD17576Q5B,C157569,Fitted,Battery and cutoffs,Preserve,1=FET_S 2=FET_S 3=FET_S 4=PASS_GATE 5=BAT_BUS 6=BAT_BUS 7=BAT_BUS 8=BAT_BUS
+Q103,01  Battery protection,SI2301CDS-T1-GE3,C10487,Fitted,Battery and cutoffs,Preserve,1=ADC_GATE 2=SYS_IN 3=ADC_FEED
+Q104,01  Battery protection,2N7002,C8545,Fitted,Battery and cutoffs,Preserve,1=NRST 2=GND 3=ADC_LOW
+Q301,03  Power conversion,CSD17308Q3,C294987,Fitted,Power or brake protection,Preserve,1=GND 2=GND 3=GND 4=BR_GATE 5=BR_LOAD 6=BR_LOAD 7=BR_LOAD 8=BR_LOAD
+Q601,06  Pi and sensors,2N7002,C8545,Fitted,"Pi, IMU or scanner interface",Preserve,1=PI_REF 2=GND 3=LINK_OFF
+Q701,07  Drive interlocks,2N7002,C8545,Fitted,Drive inhibit and rearm,Preserve,1=VBUS 2=GND 3=USB_ABSENT
+Q702,07  Drive interlocks,2N7002,C8545,Fitted,Drive inhibit and rearm,Preserve,1=DRIVE_ENABLED 2=GND 3=DRVOFF
+Q801,08  Charge interlocks,2N7002,C8545,Fitted,Off-state interlock or status,Preserve,1=SYS_IN 2=GND 3=MASTER_OFF
+Q802,08  Charge interlocks,2N7002,C8545,Fitted,Off-state interlock or status,Preserve,1=CHG_GATE 2=GND 3=CHG_nCE
+Q803,08  Charge interlocks,2N7002,C8545,Fitted,Off-state interlock or status,Preserve,1=DONE_OK 2=GND 3=GREEN_K
+Q901,09  Development and scanner,2N7002,C8545,Fitted,Scanner or service access,Preserve,1=COMM_OK 2=GND 3=A1_OFF
+R101,01  Battery protection,100k,C25803,Fitted,Battery and cutoffs,Preserve,1=PACK_IN 2=UV_DIV
+R102,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=UV_DIV 2=GND
+R103,01  Battery protection,100k,C25803,Fitted,Battery and cutoffs,Preserve,1=PACK_IN 2=OV_MID
+R104,01  Battery protection,73k2,C14890,Fitted,Battery and cutoffs,Preserve,1=OV_MID 2=OV_DIV
+R105,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=OV_DIV 2=GND
+R106,01  Battery protection,100k,C25803,Fitted,Battery and cutoffs,Preserve,1=PACK_IN 2=SHDN
+R107,01  Battery protection,100k,C25803,Fitted,Battery and cutoffs,Preserve,1=SYS_IN 2=GND
+R108,01  Battery protection,100k,C25803,Fitted,Battery and cutoffs,Preserve,1=MOT_IN 2=GND
+R109,01  Battery protection,20k,C4184,Fitted,Battery and cutoffs,Preserve,1=ADC_FEED 2=VBAT_SENSE
+R110,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=VBAT_SENSE 2=GND
+R111,01  Battery protection,100k,C25803,Fitted,Robot monitors,Regroup,1=SYS_IN 2=LOW_MID
+R112,01  Battery protection,47k,C25819,Fitted,Robot monitors,Regroup,1=LOW_MID 2=LOW_TAP
+R113,01  Battery protection,10k,C25804,Fitted,Robot monitors,Regroup,1=LOW_TAP 2=LOW_DIV
+R114,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=LOW_DIV 2=GND
+R115,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=3V3 2=BAT_OK
+R116,01  Battery protection,100k,C25803,Fitted,Battery and cutoffs,Preserve,1=MOT_IN 2=CUT_DIV
+R117,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=CUT_DIV 2=GND
+R118,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=3V3 2=CUTOFF_OK
+R119,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=SYS_IN 2=ADC_GATE
+R120,01  Battery protection,10k,C25804,Fitted,Battery and cutoffs,Preserve,1=ADC_GATE 2=ADC_LOW
+R201,02  USB-C charging,470k,C23178,Fitted,USB source and charging,Preserve,1=VBUS 2=DET_MID
+R202,02  USB-C charging,430k,C25969,Fitted,USB source and charging,Preserve,1=DET_MID 2=VDET
+R203,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_3V3 2=CC_OUT1
+R204,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_3V3 2=CC_OUT2
+R205,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_EN 2=GND
+R206,02  USB-C charging,1k30,C22767,Fitted,USB source and charging,Preserve,1=USB_ILM 2=GND
+R207,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_3V3 2=USB_PG
+R208,02  USB-C charging,22k,C31850,Fitted,USB source and charging,Preserve,1=CHG_IN 2=PG_TH
+R209,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=PG_TH 2=GND
+R210,02  USB-C charging,499,C23065,Fitted,USB source and charging,Preserve,1=ILIM 2=GND
+R211,02  USB-C charging,3k90,C23018,Fitted,USB source and charging,Preserve,1=ISET 2=GND
+R212,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=CE_BIAS 2=CHG_nCE
+R213,02  USB-C charging,5k23,C23068,Fitted,USB source and charging,Preserve,1=REGN 2=TS
+R214,02  USB-C charging,30k1,C23000,Fitted,USB source and charging,Preserve,1=TS 2=GND
+R215,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=REGN 2=TS_MIN
+R216,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=TS_MIN 2=GND
+R217,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=REGN 2=TS_MAX
+R218,02  USB-C charging,20k,C4184,Fitted,USB source and charging,Preserve,1=TS_MAX 2=GND
+R219,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_3V3 2=TEMP_OK
+R220,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_3V3 2=STAT
+R221,02  USB-C charging,1k,C21190,Fitted,USB source and charging,Preserve,1=USB_3V3 2=LED_A
+R222,02  USB-C charging,10k,C25804,Fitted,USB source and charging,Preserve,1=USB_3V3 2=CHG_nPG
+R223,02  USB-C charging,10m,C844901,Fitted,USB source and charging,Preserve,1=CHG_BAT 2=BAT_BUS
+R301,03  Power conversion,75k 0.1%,C723587,Fitted,Power or brake protection,Preserve,1=V5 2=FB_TRIM
+R302,03  Power conversion,150,C22808,Fitted,Power or brake protection,Preserve,1=FB_TRIM 2=LOG_FB
+R303,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=LOG_FB 2=GND
+R304,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=LOG_MODE 2=GND
+R305,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=3V3 2=LOG_PG
+R306,03  Power conversion,75k 0.1%,C723587,Fitted,Power or brake protection,Preserve,1=VM 2=DRV_TRIM
+R307,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=DRV_TRIM 2=DRV_TAP
+R308,03  Power conversion,3k3,C22978,Fitted,Power or brake protection,Preserve,1=DRV_TAP 2=DRV_FB
+R309,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=DRV_FB 2=GND
+R310,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=DRV_MODE 2=GND
+R311,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=3V3 2=DRV_PG
+R312,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=3V3 2=PI_nGOOD
+R313,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=V5 2=OV_1
+R314,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=OV_1 2=OV_2
+R315,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=OV_2 2=OV_3
+R316,03  Power conversion,4k7,C23162,Fitted,Power or brake protection,Preserve,1=OV_3 2=PI_OV
+R317,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=PI_OV 2=GND
+R318,03  Power conversion,1k,C21190,Fitted,Current limits,Regroup,1=PI_ILM 2=ILM_MID
+R319,03  Power conversion,100,C22775,Fitted,Current limits,Regroup,1=ILM_MID 2=GND
+R320,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=PI_LINK 2=PI_EN
+R321,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=PI_EN 2=GND
+R322,03  Power conversion,270,C22966,Fitted,Power or brake protection,Preserve,1=BR_3V3 2=BR_REF
+R323,03  Power conversion,1M,C22935,Fitted,Power or brake protection,Preserve,1=BR_CMD 2=BR_DIV
+R324,03  Power conversion,150,C22808,Fitted,Power or brake protection,Preserve,1=BR_CMD 2=BR_GATE
+R325,03  Power conversion,43k,C23172,Fitted,Power or brake protection,Preserve,1=VM 2=BR_DIV
+R326,03  Power conversion,10k 0.1%,C328421,Fitted,Power or brake protection,Preserve,1=BR_DIV 2=GND
+R327,03  Power conversion,47k,C25819,Fitted,Power or brake protection,Preserve,1=BR_GATE 2=GND
+R328,03  Power conversion,1k,C21190,Fitted,Power or brake protection,Preserve,1=BR_LOAD 2=LOAD_DIV
+R329,03  Power conversion,100,C22775,Fitted,Power or brake protection,Preserve,1=LOAD_DIV 2=GND
+R330,03  Power conversion,10k,C25804,Fitted,Power or brake protection,Preserve,1=3V3 2=LOAD_SENSE
+R331,03  Power conversion,1k,C21190,Fitted,Power or brake protection,Preserve,1=BR_LOAD 2=GND
+R332,03  Power conversion,1k,C21190,Fitted,Power or brake protection,Preserve,1=BR_LOAD 2=GND
+R333,03  Power conversion,1k,C21190,Fitted,Power or brake protection,Preserve,1=BR_LOAD 2=GND
+R401,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=3V3 2=NRST
+R402,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=BOOT0 2=GND
+R403,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=ARM_REQUEST 2=GND
+R404,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=BRIDGE_nSLEEP 2=GND
+R405,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=ENC_ENABLE_N 2=3V3
+R406,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=A1_SPIN 2=GND
+R407,04  Motion controller,10k,C25804,Fitted,"MCU, startup and debug",Preserve,1=WDI 2=GND
+R408,04  Motion controller,1k,C21190,Fitted,"MCU, startup and debug",Preserve,1=STATUS_LED 2=STATUS_A
+R501,05  Wheel interfaces,100k,C25803,Fitted,Independent bridges,Preserve,1=FL_DIAG 2=GND
+R502,05  Wheel interfaces,22k,C31850,Fitted,Independent bridges,Preserve,1=FL_SR 2=GND
+R503,05  Wheel interfaces,8k2,C25981,Fitted,Independent bridges,Preserve,1=FL_TRIP 2=GND
+R504,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=FL_EN 2=GND
+R505,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=FL_PH 2=GND
+R506,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=FL_nFAULT 2=3V3
+R507,05  Wheel interfaces,3k90,C23018,Fitted,Independent bridges,Preserve,1=FL_IS 2=GND
+R508,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=FL_IS 2=FL_IPROPI
+R509,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=FL_IPROPI 2=GND
+R510,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=FL_A_RAW 2=FL_A_IN
+R511,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=FL_B_RAW 2=FL_B_IN
+R512,05  Wheel interfaces,100k,C25803,Fitted,Independent bridges,Preserve,1=FR_DIAG 2=GND
+R513,05  Wheel interfaces,22k,C31850,Fitted,Independent bridges,Preserve,1=FR_SR 2=GND
+R514,05  Wheel interfaces,8k2,C25981,Fitted,Independent bridges,Preserve,1=FR_TRIP 2=GND
+R515,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=FR_EN 2=GND
+R516,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=FR_PH 2=GND
+R517,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=FR_nFAULT 2=3V3
+R518,05  Wheel interfaces,3k90,C23018,Fitted,Independent bridges,Preserve,1=FR_IS 2=GND
+R519,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=FR_IS 2=FR_IPROPI
+R520,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=FR_IPROPI 2=GND
+R521,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=FR_A_RAW 2=FR_A_IN
+R522,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=FR_B_RAW 2=FR_B_IN
+R523,05  Wheel interfaces,100k,C25803,Fitted,Independent bridges,Preserve,1=RL_DIAG 2=GND
+R524,05  Wheel interfaces,22k,C31850,Fitted,Independent bridges,Preserve,1=RL_SR 2=GND
+R525,05  Wheel interfaces,8k2,C25981,Fitted,Independent bridges,Preserve,1=RL_TRIP 2=GND
+R526,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=RL_EN 2=GND
+R527,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=RL_PH 2=GND
+R528,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=RL_nFAULT 2=3V3
+R529,05  Wheel interfaces,3k90,C23018,Fitted,Independent bridges,Preserve,1=RL_IS 2=GND
+R530,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=RL_IS 2=RL_IPROPI
+R531,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=RL_IPROPI 2=GND
+R532,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=RL_A_RAW 2=RL_A_IN
+R533,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=RL_B_RAW 2=RL_B_IN
+R534,05  Wheel interfaces,100k,C25803,Fitted,Independent bridges,Preserve,1=RR_DIAG 2=GND
+R535,05  Wheel interfaces,22k,C31850,Fitted,Independent bridges,Preserve,1=RR_SR 2=GND
+R536,05  Wheel interfaces,8k2,C25981,Fitted,Independent bridges,Preserve,1=RR_TRIP 2=GND
+R537,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=RR_EN 2=GND
+R538,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=RR_PH 2=GND
+R539,05  Wheel interfaces,10k,C25804,Fitted,Independent bridges,Preserve,1=RR_nFAULT 2=3V3
+R540,05  Wheel interfaces,3k90,C23018,Fitted,Independent bridges,Preserve,1=RR_IS 2=GND
+R541,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=RR_IS 2=RR_IPROPI
+R542,05  Wheel interfaces,47k,C25819,Fitted,Independent bridges,Preserve,1=RR_IPROPI 2=GND
+R543,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=RR_A_RAW 2=RR_A_IN
+R544,05  Wheel interfaces,100,C22775,Fitted,Encoder series,Regroup,1=RR_B_RAW 2=RR_B_IN
+R601,06  Pi and sensors,47k,C25819,Fitted,"Pi, IMU or scanner interface",Preserve,1=A1_TX 2=GND
+R602,06  Pi and sensors,4k7,C23162,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=IMU_SCL
+R603,06  Pi and sensors,4k7,C23162,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=IMU_SDA
+R604,06  Pi and sensors,10k,C25804,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=LINK_OFF
+R605,06  Pi and sensors,47k,C25819,Fitted,"Pi, IMU or scanner interface",Preserve,1=PI_REF 2=GND
+R606,06  Pi and sensors,10k,C25804,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=PI_TO_MCU
+R607,06  Pi and sensors,10k,C25804,Fitted,"Pi, IMU or scanner interface",Preserve,1=3V3 2=L_nFLT
+R608,06  Pi and sensors,10k,C25804,Fitted,"Pi, IMU or scanner interface",Preserve,1=SCAN_RAW 2=L_EN
+R609,06  Pi and sensors,10k,C25804,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_EN 2=GND
+R610,06  Pi and sensors,1k5,C22843,Fitted,Current limits,Regroup,1=L_ILM 2=L_ILM_MID
+R611,06  Pi and sensors,150,C22808,Fitted,Current limits,Regroup,1=L_ILM_MID 2=GND
+R612,06  Pi and sensors,10k 0.1%,C328421,Fitted,"Pi, IMU or scanner interface",Preserve,1=SCAN_RAW 2=L_OV1
+R613,06  Pi and sensors,10k 0.1%,C328421,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_OV1 2=L_OV2
+R614,06  Pi and sensors,10k 0.1%,C328421,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_OV2 2=L_OV3
+R615,06  Pi and sensors,3k3,C22978,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_OV3 2=L_OV4
+R616,06  Pi and sensors,3k3,C22978,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_OV4 2=L_OV
+R617,06  Pi and sensors,10k 0.1%,C328421,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_OV 2=GND
+R701,07  Drive interlocks,10k,C25804,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=WD_OK
+R702,07  Drive interlocks,10k,C25804,Fitted,Drive inhibit and rearm,Preserve,1=3V3 2=USB_ABSENT
+R703,07  Drive interlocks,10k,C25804,Fitted,Drive inhibit and rearm,Preserve,1=BR_3V3 2=DRVOFF
+R704,07  Drive interlocks,47k,C25819,Fitted,Drive inhibit and rearm,Preserve,1=DRIVE_ENABLED 2=GND
+R801,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=CC_READY
+R802,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=MASTER_OFF
+R803,08  Charge interlocks,1k,C21190,DNP,Keep DNP,Preserve,1=KEY_RETURN 2=KEY_OK
+R804,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=KEY_OK 2=GND
+R805,08  Charge interlocks,100k,C25803,Fitted,Off-state interlock or status,Preserve,1=PACK_POS 2=PACK_DIV
+R806,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=PACK_DIV 2=GND
+R807,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=PATH_nFAULT
+R808,08  Charge interlocks,90k9,C23129,Fitted,Off-state interlock or status,Preserve,1=REGN 2=BIAS_DIV
+R809,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=BIAS_DIV 2=GND
+R810,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=REGN_OK
+R811,08  Charge interlocks,47k,C25819,Fitted,Off-state interlock or status,Preserve,1=CHG_GATE 2=GND
+R812,08  Charge interlocks,10k,C25804,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=DONE_OK
+R813,08  Charge interlocks,1k,C21190,Fitted,Off-state interlock or status,Preserve,1=USB_3V3 2=GREEN_A
+R814,08  Charge interlocks,100,C22775,DNP,Keep DNP,Preserve,1=CHG_ALLOWED 2=CHG_GATE
+R901,09  Development and scanner,20k,C4184,Fitted,Scanner or service access,Preserve,1=SYS_IN 2=LOG_BIAS
+R902,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=LOG_EN 2=GND
+R903,09  Development and scanner,4k7,C23162,Fitted,Scanner or service access,Preserve,1=3V3 2=DRV_BIAS
+R904,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=DRV_EN 2=GND
+R905,09  Development and scanner,4k7,C23162,Fitted,Scanner or service access,Preserve,1=3V3 2=SCAN_BIAS
+R906,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=A1_EN 2=GND
+R907,09  Development and scanner,1k,C21190,Fitted,Scanner or service access,Preserve,1=3V3 2=ARM_BIAS
+R908,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=ARM_KEY 2=GND
+R909,09  Development and scanner,75k 0.1%,C723587,Fitted,Scanner or service access,Preserve,1=SCAN_RAW 2=SCAN_TAP
+R910,09  Development and scanner,3k3,C22978,Fitted,Scanner or service access,Preserve,1=SCAN_TAP 2=SCAN_FB
+R911,09  Development and scanner,10k 0.1%,C328421,Fitted,Scanner or service access,Preserve,1=SCAN_FB 2=GND
+R912,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=SCAN_MODE 2=GND
+R913,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=3V3 2=SCAN_PG
+R914,09  Development and scanner,100k,C25803,Fitted,Robot monitors,Regroup,1=A1_CORE 2=MON_MID
+R915,09  Development and scanner,10k,C25804,Fitted,Robot monitors,Regroup,1=MON_MID 2=SCAN_DIV
+R916,09  Development and scanner,10k,C25804,Fitted,Robot monitors,Regroup,1=SCAN_DIV 2=GND
+R917,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=3V3 2=CORE_OK
+R918,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=3V3 2=A1_OFF
+R919,09  Development and scanner,150,C22808,Fitted,Scanner or service access,Preserve,1=SPIN_OUT 2=A1_CTRL
+R920,09  Development and scanner,10k,C25804,Fitted,Scanner or service access,Preserve,1=A1_CTRL 2=GND
+TP101,01  Battery protection,PAD,,Pad,Retain pad,Preserve,1=PASS_GATE
+TP102,01  Battery protection,PAD,,Pad,Retain pad,Preserve,1=BAT_BUS
+TP103,01  Battery protection,PAD,,Pad,Retain pad,Preserve,1=PATH_nFAULT
+TP104,01  Battery protection,PAD,,Pad,Retain pad,Preserve,1=SYS_IN
+TP105,01  Battery protection,PAD,,Pad,Retain pad,Preserve,1=MOT_IN
+TP106,01  Battery protection,PAD,,Pad,Retain pad,Preserve,1=VBAT_SENSE
+TP201,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=CC_3A
+TP202,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=USB_EN
+TP203,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=USB_PG
+TP204,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=CHG_nCE
+TP205,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=REGN
+TP206,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=CHG_nPG
+TP207,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=STAT
+TP208,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=TEMP_OK
+TP209,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=CHG_BAT
+TP210,02  USB-C charging,PAD,,Pad,Retain pad,Preserve,1=BAT_BUS
+TP301,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=LOG_PG
+TP302,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=DRV_PG
+TP303,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=V5
+TP304,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=3V3
+TP305,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=PI_nGOOD
+TP306,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=BR_LOAD
+TP307,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=VM
+TP308,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=BR_REF
+TP309,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=BR_DIV
+TP310,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=BR_N
+TP311,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=BR_GATE
+TP312,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=LOAD_SENSE
+TP313,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=GND
+TP314,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=BR_3V3
+TP315,03  Power conversion,PAD,,Pad,Retain pad,Preserve,1=GND
+TP401,04  Motion controller,PAD,,Pad,Retain pad,Preserve,1=SWDIO
+TP402,04  Motion controller,PAD,,Pad,Retain pad,Preserve,1=SWCLK
+TP403,04  Motion controller,PAD,,Pad,Retain pad,Preserve,1=NRST
+TP404,04  Motion controller,PAD,,Pad,Retain pad,Preserve,1=3V3
+TP405,04  Motion controller,PAD,,Pad,Retain pad,Preserve,1=GND
+TP501,05  Wheel interfaces,PAD,,Pad,Retain pad,Preserve,1=FL_nFAULT
+TP502,05  Wheel interfaces,PAD,,Pad,Retain pad,Preserve,1=FR_nFAULT
+TP503,05  Wheel interfaces,PAD,,Pad,Retain pad,Preserve,1=RL_nFAULT
+TP504,05  Wheel interfaces,PAD,,Pad,Retain pad,Preserve,1=RR_nFAULT
+TP505,05  Wheel interfaces,PAD,,Pad,Retain pad,Preserve,1=ENC_ENABLE_N
+TP601,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=PI_5V
+TP602,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=GND
+TP603,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=PI_TO_MCU
+TP604,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=MCU_TO_PI
+TP605,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=A1_TX
+TP606,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=A1_RX
+TP607,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=A1_SPIN
+TP608,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=A1_V
+TP609,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=GND
+TP610,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=A1_CORE
+TP611,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=L_nFLT
+TP612,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FL_A
+TP613,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FL_B
+TP614,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FL_EN
+TP615,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FL_PH
+TP616,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FL_IPROPI
+TP617,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FR_A
+TP618,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FR_B
+TP619,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FR_EN
+TP620,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FR_PH
+TP621,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=FR_IPROPI
+TP622,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RL_A
+TP623,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RL_B
+TP624,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RL_EN
+TP625,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RL_PH
+TP626,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RL_IPROPI
+TP627,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RR_A
+TP628,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RR_B
+TP629,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RR_EN
+TP630,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RR_PH
+TP631,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=RR_IPROPI
+TP632,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=WDI
+TP633,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=ARM_REQUEST
+TP634,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=DRIVE_ENABLED
+TP635,06  Pi and sensors,PAD,,Pad,Retain pad,Preserve,1=GND
+TP701,07  Drive interlocks,PAD,,Pad,Retain pad,Preserve,1=DRIVE_N
+TP702,07  Drive interlocks,PAD,,Pad,Retain pad,Preserve,1=CLEAR_N
+TP703,07  Drive interlocks,PAD,,Pad,Retain pad,Preserve,1=DRVOFF
+TP704,07  Drive interlocks,PAD,,Pad,Retain pad,Preserve,1=BRIDGE_nSLEEP
+TP801,08  Charge interlocks,PAD,,Pad,Retain pad,Preserve,1=CC_READY
+TP802,08  Charge interlocks,PAD,,Pad,Retain pad,Preserve,1=KEY_OK
+TP803,08  Charge interlocks,PAD,,Pad,Retain pad,Preserve,1=MASTER_OFF
+TP804,08  Charge interlocks,PAD,,Pad,Retain pad,Preserve,1=CHG_ALLOWED
+TP805,08  Charge interlocks,PAD,,Pad,Retain pad,Preserve,1=SEEN_LOW
+TP806,08  Charge interlocks,PAD,,Pad,Retain pad,Preserve,1=CHG_GATE
+TP901,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=LOG_EN
+TP902,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=PI_LINK
+TP903,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=DRV_EN
+TP904,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=A1_EN
+TP905,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=ARM_KEY
+TP906,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=SCAN_RAW
+TP907,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP908,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=A1_CTRL
+TP909,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=A1_OFF
+TP910,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=CORE_OK
+TP911,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=SCAN_PG
+TP912,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP913,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=VBUS
+TP914,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=CHG_IN
+TP915,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=TS
+TP916,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP917,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=USB_3V3
+TP918,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=USB_PG
+TP919,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=CHG_GATE
+TP920,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP921,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=CHG_BAT
+TP922,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=BAT_BUS
+TP923,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=CHG_nCE
+TP924,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP925,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=VM
+TP926,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP927,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=PI_5V
+TP928,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP929,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=V5
+TP930,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+TP931,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=3V3
+TP932,09  Development and scanner,PAD,,Pad,Retain pad,Preserve,1=GND
+U101,01  Battery protection,LTC4365ITS8#TRMPBF,C580883,Fitted,Battery and cutoffs,Preserve,1=PACK_IN 2=UV_DIV 3=OV_DIV 4=GND 5=SHDN 6=PATH_nFAULT 7=BAT_BUS 8=PASS_GATE
+U102,01  Battery protection,TPS3808G01DBVR,C19653,Fitted,Robot monitors,Regroup,1=BAT_OK 2=GND 3=3V3 5=LOW_DIV 6=3V3
+U103,01  Battery protection,TPS3808G01DBVR,C19653,Fitted,Robot monitors,Regroup,1=CUTOFF_OK 2=GND 3=3V3 5=CUT_DIV 6=3V3
+U201,02  USB-C charging,TPD4E05U06DQAR,C138714,Fitted,USB source and charging,Preserve,1=DP 2=DM 3=GND 4=CC1 5=CC2 8=GND
+U202,02  USB-C charging,TPS70933DBVR,C89347,Fitted,USB source and charging,Preserve,1=VBUS 2=GND 5=USB_3V3
+U203,02  USB-C charging,TUSB320LAIRWBR,C132554,Fitted,USB source and charging,Preserve,1=CC1 10=GND 11=GND 12=USB_3V3 2=CC2 3=GND 4=VDET 7=CC_OUT1 8=CC_OUT2
+U204,02  USB-C charging,SN74LVC1G14DBVR,C7835,Fitted,USB inverters,Regroup,2=CC_OUT1 3=GND 4=CC1_LOW 5=USB_3V3
+U205,02  USB-C charging,TPS259472LRPWR,C2870148,Fitted,USB source and charging,Preserve,1=USB_EN 3=USB_PG 4=PG_TH 5=VBUS 6=CHG_IN 7=USB_SLEW 8=GND 9=USB_ILM
+U206,02  USB-C charging,BQ25886RGER,C2765094,Fitted,USB source and charging,Preserve,1=DM 10=ISET 11=REGN 12=BTST 13=CHG_BAT 14=CHG_BAT 15=CHG_SYS 16=CHG_SYS 17=CHG_SW 18=CHG_SW 19=GND 2=STAT 20=GND 21=PMID 22=PMID 23=CHG_IN 24=DP 25=GND 3=CHG_nCE 4=GND 5=GND 6=GND 7=TS 8=ILIM 9=CHG_nPG
+U207,02  USB-C charging,LM393LVDR,C2866330,Fitted,USB source and charging,Preserve,1=TEMP_OK 2=TS_MIN 3=TS 4=GND 5=TS_MAX 6=TS 7=TEMP_OK 8=REGN
+U208,02  USB-C charging,SN74LVC1G14DBVR,C7835,Fitted,USB inverters,Regroup,2=CC_OUT2 3=GND 4=CC2_LOW 5=USB_3V3
+U301,03  Power conversion,TPS56837RPAR,C22428366,Fitted,Power or brake protection,Preserve,1=LOG_EN 10=LOG_MODE 2=LOG_FB 3=GND 4=LOG_PG 5=LOG_SS 6=LOG_SW 7=LOG_BOOT 8=SYS_IN 9=GND
+U302,03  Power conversion,TPS56837RPAR,C22428366,Fitted,Power or brake protection,Preserve,1=DRV_EN 10=DRV_MODE 2=DRV_FB 3=GND 4=DRV_PG 5=DRV_SS 6=DRV_SW 7=DRV_BOOT 8=MOT_IN 9=GND
+U303,03  Power conversion,TLV75533PDBVR,C404027,Fitted,Power or brake protection,Preserve,1=V5 2=GND 3=V5 5=3V3
+U304,03  Power conversion,TPS259481AYWPR,C35020830,Fitted,Power or brake protection,Preserve,1=PI_EN 11=PI_5V 12=V5 2=PI_OV 3=PI_nGOOD 5=V5 6=PI_5V 7=PI_SLEW 8=GND 9=PI_ILM
+U305,03  Power conversion,TPS70933DBVR,C89347,Fitted,Power or brake protection,Preserve,1=VM 2=GND 5=BR_3V3
+U306,03  Power conversion,TLV3201AIDBVR,C105188,Fitted,Power or brake protection,Preserve,1=BR_N 2=GND 3=BR_REF 4=BR_DIV 5=BR_3V3
+U307,03  Power conversion,TLV431BIDBZR,C398375,Fitted,Power or brake protection,Preserve,1=BR_REF 2=BR_REF 3=GND
+U308,03  Power conversion,SN74LVC1G14DBVR,C7835,Fitted,Power or brake protection,Preserve,2=BR_N 3=GND 4=BR_CMD 5=BR_3V3
+U309,03  Power conversion,TPS3808G01DBVR,C19653,Fitted,Robot monitors,Regroup,1=LOAD_SENSE 2=GND 3=3V3 5=LOAD_DIV 6=3V3
+U401,04  Motion controller,STM32F411RET6,C94355,Fitted,"MCU, startup and debug",Preserve,1=3V3 10=RL_IPROPI 11=RR_IPROPI 12=GND 13=3V3 14=RR_A 15=RR_B 16=A1_SPIN 17=DRIVE_ENABLED 18=GND 19=3V3 20=IMU_INT 21=FL_A 22=FR_A 23=FR_B 24=VBAT_SENSE 25=BRIDGE_nSLEEP 26=WDI 27=USB_PRESENT 29=CUTOFF_OK 30=VCAP1 31=GND 32=3V3 33=FL_PH 34=FR_PH 35=RL_PH 36=RR_PH 37=MCU_TO_PI 38=PI_TO_MCU 39=FL_nFAULT 40=FR_nFAULT 41=FL_EN 42=FR_EN 43=RL_EN 44=RR_EN 46=SWDIO 47=GND 48=3V3 49=SWCLK 51=RL_nFAULT 52=RR_nFAULT 53=ARM_REQUEST 54=STATUS_LED 55=FL_B 57=ENC_ENABLE_N 58=RL_A 59=RL_B 60=BOOT0 61=IMU_SCL 62=IMU_SDA 63=GND 64=3V3 7=NRST 8=FL_IPROPI 9=FR_IPROPI
+U402,04  Motion controller,TPS3808G33DBVR,C43698,Fitted,"MCU, startup and debug",Preserve,1=NRST 2=GND 3=3V3 5=3V3 6=3V3
+U501,05  Wheel interfaces,DRV8243HQRXYRQ1,C3040833,Fitted,Independent bridges,Preserve,1=FL_nFAULT 10=FL_PH 11=FL_DIAG 12=FL_SR 13=FL_TRIP 14=GND 2=FL_IS 3=BRIDGE_nSLEEP 4=VM 5=FL_M2 6=GND 7=FL_M1 8=DRVOFF 9=FL_EN
+U502,05  Wheel interfaces,DRV8243HQRXYRQ1,C3040833,Fitted,Independent bridges,Preserve,1=FR_nFAULT 10=FR_PH 11=FR_DIAG 12=FR_SR 13=FR_TRIP 14=GND 2=FR_IS 3=BRIDGE_nSLEEP 4=VM 5=FR_M2 6=GND 7=FR_M1 8=DRVOFF 9=FR_EN
+U503,05  Wheel interfaces,DRV8243HQRXYRQ1,C3040833,Fitted,Independent bridges,Preserve,1=RL_nFAULT 10=RL_PH 11=RL_DIAG 12=RL_SR 13=RL_TRIP 14=GND 2=RL_IS 3=BRIDGE_nSLEEP 4=VM 5=RL_M2 6=GND 7=RL_M1 8=DRVOFF 9=RL_EN
+U504,05  Wheel interfaces,DRV8243HQRXYRQ1,C3040833,Fitted,Independent bridges,Preserve,1=RR_nFAULT 10=RR_PH 11=RR_DIAG 12=RR_SR 13=RR_TRIP 14=GND 2=RR_IS 3=BRIDGE_nSLEEP 4=VM 5=RR_M2 6=GND 7=RR_M1 8=DRVOFF 9=RR_EN
+U505,05  Wheel interfaces,74LVC541APW,C6093,Fitted,Encoder interface,Preserve,1=ENC_ENABLE_N 10=GND 11=RR_B 12=RR_A 13=RL_B 14=RL_A 15=FR_B 16=FR_A 17=FL_B 18=FL_A 19=ENC_ENABLE_N 2=FL_A_IN 20=3V3 3=FL_B_IN 4=FR_A_IN 5=FR_B_IN 6=RL_A_IN 7=RL_B_IN 8=RR_A_IN 9=RR_B_IN
+U601,06  Pi and sensors,SN74LVC2G125DCUR,C21404,Fitted,"Pi, IMU or scanner interface",Preserve,1=A1_OFF 2=PI_TO_A1 3=A1_TO_PI 4=GND 5=A1_TX 6=A1_RX 7=A1_OFF 8=3V3
+U602,06  Pi and sensors,LSM6DSOTR,C2655100,Fitted,"Pi, IMU or scanner interface",Preserve,1=GND 12=3V3 13=IMU_SCL 14=IMU_SDA 2=GND 3=GND 4=IMU_INT 5=3V3 6=GND 7=GND 8=3V3
+U603,06  Pi and sensors,SN74LVC2G125DCUR,C21404,Fitted,"Pi, IMU or scanner interface",Preserve,1=LINK_OFF 2=PI_TX3 3=PI_RX3 4=GND 5=MCU_TO_PI 6=PI_TO_MCU 7=LINK_OFF 8=3V3
+U604,06  Pi and sensors,TPS259470ARPWR,C3662799,Fitted,"Pi, IMU or scanner interface",Preserve,1=L_EN 2=L_OV 4=L_nFLT 5=SCAN_RAW 6=A1_V 7=L_SLEW 8=GND 9=L_ILM
+U701,07  Drive interlocks,STWD100NXWY3F,C1852782,Fitted,Drive inhibit and rearm,Preserve,1=WD_OK 2=GND 3=GND 4=WDI 5=3V3
+U702,07  Drive interlocks,SN74LVC1G14DBVR,C7835,Fitted,Logic inverters,Regroup,2=USB_ABSENT 3=GND 4=USB_PRESENT 5=3V3
+U703,07  Drive interlocks,SN74HCS08PWR,C2868022,Fitted,AND gates,Regroup,1=FL_nFAULT 10=WD_OK 11=SUPPLY_OK 12=BAT_OK 13=CUTOFF_OK 14=3V3 2=FR_nFAULT 3=FRONT_OK 4=RL_nFAULT 5=RR_nFAULT 6=REAR_OK 7=GND 8=CPU_OK 9=NRST
+U704,07  Drive interlocks,SN74HCS08PWR,C2868022,Fitted,AND gates,Regroup,1=FRONT_OK 10=LOG_PG 11=MODE_OK 12=USB_ABSENT 13=BRIDGE_nSLEEP 14=3V3 2=REAR_OK 3=FAULTS_OK 4=CPU_OK 5=SUPPLY_OK 6=BASE_OK 7=GND 8=RAILS_OK 9=DRV_PG
+U705,07  Drive interlocks,SN74HCS08PWR,C2868022,Fitted,AND gates,Regroup,1=FAULTS_OK 10=PERMIT_B 11=CLEAR_N 12=VETO_OK 13=ARM_KEY 14=3V3 2=BASE_OK 3=PERMIT_A 4=RAILS_OK 5=MODE_OK 6=PERMIT_B 7=GND 8=VETO_OK 9=PERMIT_A
+U706,07  Drive interlocks,SN74LVC1G74DCTR,C840104,Fitted,Drive inhibit and rearm,Preserve,1=ARM_REQUEST 2=LOAD_OK 3=DRIVE_N 4=GND 5=DRIVE_ENABLED 6=CLEAR_N 7=3V3 8=3V3
+U801,08  Charge interlocks,TPS3808G33DBVR,C43698,Fitted,Off-state interlock or status,Preserve,1=CC_READY 2=GND 3=CC_3A 4=CC_CT 5=USB_3V3 6=USB_3V3
+U802,08  Charge interlocks,TPS3808G01DBVR,C19653,Fitted,Off-state interlock or status,Preserve,1=PATH_nFAULT 2=GND 3=USB_3V3 5=PACK_DIV 6=USB_3V3
+U803,08  Charge interlocks,SN74HCS08PWR,C2868022,Fitted,Off-state interlock or status,Preserve,1=CC1_LOW 10=CC_READY 11=USB_EN 12=KEY_SAFE 13=SOURCE_OK 14=USB_3V3 2=CC2_LOW 3=CC_3A 4=KEY_OK 5=MASTER_OFF 6=KEY_SAFE 7=GND 8=SOURCE_OK 9=PATH_nFAULT
+U804,08  Charge interlocks,TPS3808G01DBVR,C19653,Fitted,Off-state interlock or status,Preserve,1=REGN_OK 2=GND 3=USB_3V3 5=BIAS_DIV 6=USB_3V3
+U805,08  Charge interlocks,SN74LVC1G14DBVR,C7835,Fitted,USB inverters,Regroup,2=CHG_nPG 3=GND 4=INPUT_OK 5=USB_3V3
+U806,08  Charge interlocks,SN74HCS08PWR,C2868022,Fitted,Off-state interlock or status,Preserve,1=REGN_OK 10=CELL_OK 11=CHG_ALLOWED 12=WINDOW_OK 13=USB_EN 14=USB_3V3 2=USB_PG 3=BIAS_OK 4=TEMP_OK 5=INPUT_OK 6=CELL_OK 7=GND 8=WINDOW_OK 9=BIAS_OK
+U807,08  Charge interlocks,SN74LVC1G14DBVR,C7835,Fitted,USB inverters,Regroup,2=STAT 3=GND 4=CHARGING 5=USB_3V3
+U808,08  Charge interlocks,SN74LVC1G74DCTR,C840104,Fitted,Off-state interlock or status,Preserve,1=CHARGING 2=USB_3V3 4=GND 5=SEEN_LOW 6=CHG_GATE 7=USB_3V3 8=USB_3V3
+U809,08  Charge interlocks,TPS3808G33DBVR,C43698,Fitted,Off-state interlock or status,Preserve,1=DONE_OK 2=GND 3=SEEN_LOW 4=DONE_CT 5=STAT 6=USB_3V3
+U901,09  Development and scanner,TPS56837RPAR,C22428366,Fitted,Scanner or service access,Preserve,1=A1_EN 10=SCAN_MODE 2=SCAN_FB 3=GND 4=SCAN_PG 5=SCAN_SS 6=SCAN_SW 7=SCAN_BOOT 8=SYS_IN 9=GND
+U902,09  Development and scanner,TPS3808G01DBVR,C19653,Fitted,Robot monitors,Regroup,1=CORE_OK 2=GND 3=3V3 5=SCAN_DIV 6=3V3
+U903,09  Development and scanner,SN74LVC1G14DBVR,C7835,Fitted,Logic inverters,Regroup,2=LINK_OFF 3=GND 4=PI_ALIVE 5=3V3
+U904,09  Development and scanner,SN74HCS08PWR,C2868022,Fitted,AND gates,Regroup,1=PI_ALIVE 10=ARM_KEY 11=SPIN_PWM 12=CPU_OK 13=A1_SPIN 14=3V3 2=CORE_OK 3=SCAN_LIVE 4=SCAN_PG 5=SCAN_LIVE 6=COMM_OK 7=GND 8=LOAD_OK 9=LOAD_SENSE
+U905,09  Development and scanner,SN74LVC2G125DCUR,C21404,Fitted,Scanner or service access,Preserve,1=A1_OFF 2=SPIN_PWM 4=GND 5=GND 6=SPIN_OUT 7=3V3 8=3V3

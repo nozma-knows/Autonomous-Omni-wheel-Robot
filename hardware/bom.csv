@@ -2,7 +2,7 @@ Item,Quantity,Status,Specification to confirm
 Raspberry Pi 4 Model B,1,Existing,Confirm cooling and protected power entry
 RPLIDAR A1,1,Existing,A1M8 marked STC-A0278-R05. Measure mounting pose and spin-up current
 A1 USB adapter,1,Bench only,Keep for standalone USB tests and troubleshooting
-Direct A1 interface,1,Required,Map split factory harness to seven-pin board-side J906 and verify power UART levels and motor control
+Direct A1 interface,1,Required,P0.2 J601 board-side crossover. Verify split harness order and loaded UART levels plus spin polarity. J906 is A.3 only
 DFRobot FIT0450 TT gearmotor,4,Existing,6 V rated 120:1 I shape with 160 rpm no-load speed at 6 V
 DFRobot Encoder V2.0,4,Included with motors,5 V bench signals on one unit. Confirm output type and counts per wheel turn
 Omni wheel,4,Existing,Measure loaded radius and verify roller angles and axle arrangement
@@ -10,27 +10,31 @@ L298N dual driver module,2,Bench only,Existing motor tests succeeded. Keep separ
 Six-AA holder,1,Legacy,Replaced by the 2S pack in the target assembly
 5 V 5 A UBEC,1,Bench fallback,Verify full-load regulation across the usable 2S input range
 Joystick,1,Optional,Check actual axes and deadman control before use
-Protected 2S Li-ion battery,1,Supplier hold,Tenergy 31005-06 flat 7 Ah 10 A reference. Require factory NTC and documented balancing and charge compatibility
-USB-C receptacle,1,Conditional,GCT USB4105-GF-A. Verify housing clearance and footprint
-USB-C current detection,1,Conditional,TUSB320LAIRWBR sink-only GPIO mode. Verify current limit selection without MCU
-USB input protection,1,Conditional,TPS259472LRPWR on VBUS only. Verify inrush reverse blocking and clamp behavior
-Onboard 2S Li-ion charger,1,Conditional,BQ25886RGER at provisional 8.2 V. R803 and R814 omitted pending pack and simulator verification
-Charge indicators and drive interlock,1 set,Required,Show charging full and fault states. Inhibit propulsion in hardware when USB power is present
-USB power supply and cable,1 set,External accessory,5 V 3 A Type-C wall supply target. Confirm charger signature and cable behavior
-Power protection and disconnects,1 set,Conditional,LTC4365ITS8#TRMPBF and paired CSD17576Q5B. Verify fault isolation and safe operating area
-Pack fuse and holder,1 set,Conditional,Littelfuse 0297010.WXNV and FHMS201. Check time-current curve and wire protection
-Master and propulsion switches,2,Conditional,Master needs isolated break-before-make auxiliary contact for J801. Confirm DC interruption and panel fit
-J301 brake load,1,Required,Guarded external 1 ohm heatsunk pulse resistor. Verify inductance heating and chassis fit
-Pi 4 feed,1,Conditional,TPS259481AYWPR via both header power contacts. Test voltage drop and reverse blocking
+2S LiPo battery,1,Study only,Gaoneng GNB50002S5A 7.4 V 5 Ah 5C. Hold purchase and charging per battery-options.md
+2S protection circuit,1 set,Study only,HY2120-CB with two CSD17576Q5B and proposed 10 milliohm resistor. See LiPo protection group in controller-candidates.csv
+Battery harness,1 set,Conditional,XT60PW-M and B3B-XH-A(LF)(SN). Verify fused main lead and isolated balance connection
+Battery temperature probe,1,Conditional,Match selected charger curve. Verify thermal contact and open and short fault behavior before charging
+USB-C receptacle,1,Required,Dedicated PCB charging port without cable swap. GCT USB4105-GF-A candidate. Verify housing clearance and footprint
+USB-C current detection,1,Conditional,TUSB320LIRWBR under review for 5 V. Verify input limits with MCU off. Rev A.3 used TUSB320LAIRWBR
+USB input protection,1,Conditional,Recheck voltage ratings before PD. Legacy TPS259472LRPWR on VBUS only. Verify inrush reverse blocking and clamp behavior
+Onboard 2S Li-ion charger,1,Open,Reject direct MP2672GD-0000-Z MID tap across HY2120-CB cutoff. Installed charging unverified. Keep Rev A.3 on hold with R803 and R814 omitted
+Charge indicators and drive interlock,1 set,Required,Use charger activity output if available. VBUS must inhibit propulsion even during a charge fault. Require deliberate rearm
+USB power supply and cable,1 set,External accessory,Rev A uses 5 V Type-C advertising 3 A with DCP signature and data-capable 3 A C-to-C cable. Verify source compatibility with the selected IC
+Power protection and disconnects,1 set,Rev A reference,LTC4365ITS8#TRMPBF and paired CSD17576Q5B. Verify fault isolation and safe operating area
+Pack fuse and holder,1 set,Conditional,Size for actual connector and wiring after load checks. Littelfuse 0297010.WXNV and FHMS201 are Rev A references only
+Master and propulsion switches,2,Conditional,Verify DC interruption and panel fit. Verify master-off for charging and direct cutoff feedback. J801 loop is A.3 only
+J301 brake load,1,Required on A.3,Guarded external 1 ohm heatsunk pulse resistor. Determine prototype absorption from measured braking energy
+Pi 4 feed,1,Conditional,Single protected feed. Verify contact drop inrush fault recovery and reverse blocking. A.3 used TPS259481AYWPR
 Motor supply stage,1,Conditional,TPS56837RPAR for 5.898 V nominal. Verify simultaneous current limits dropout and braking energy
-Logic supply stage,1,Conditional,TPS56837RPAR for 5.109 V nominal. Verify Pi supply path
-Scanner supply stage,1,Conditional,TPS56837RPAR and TPS259470ARPWR for 5.298 V nominal. Verify core ripple and spin-up
-Removable jumper caps,5,Service accessory,2.54 mm for J901 through J905. Ship disconnected
-Local MCU supply,1,Conditional,TLV75533PDBVR from regulated 5 V. Check temperature and current
-Motion controller PCB,1,Proposed,Pi stacking board with logic regulation sensing and service points
+Logic supply stage,1,Conditional,TPS56837RPAR near 5.1 V. Protect Pi encoders and LDO and check 4.7 uH trial
+Scanner supply stage,1,Conditional,Budget separate TPS56837RPAR near 5.3 V. Check ripple spin-up recovery and operation through wheel cutoff before combining rails
+Removable jumper caps,5,A.3 service only,2.54 mm for J901 through J905. Ship disconnected
+Local MCU supply,1,Conditional,TLV75533PDBVR from protected logic. IN and EN maximum 5.5 V operating and 6 V absolute. Check heat
+Motion controller PCB,1,Proposed,One JLCPCB assembled board including all plugs. Stack or cable after fit check. Top-side debug access
 Motion MCU,1,Preferred,STM32F411RET6 LQFP64. Verify rev-a1-pins.csv and boot states
-External watchdog,1,Preferred,STWD100NXWY3F. Confirm WNX timing and latched drive inhibit
-Motor H-bridge,4,Preferred,DRV8243HQRXYRQ1 one per wheel. Validate wake and current limits under load
-Encoder input translation,1,Preferred,Nexperia 74LVC541APW for eight signals. Confirm pull-ups transient protection and enable sequencing
+External watchdog,1,Conditional,STWD100NXWY3F periodically releases on stall. Verify MCU reset and no automatic wheel or scanner restart
+Dual motor H-bridge,2,Preferred trial,DRV8411APWPR with pair faults. Verify 0.599 A nominal setting and latched all-wheel disable through retry
+Motor H-bridge,4,Fallback only,DRV8243HQRXYRQ1 one per wheel. Recalculate current setting and verify wake and DRVOFF
+Encoder input translation,1,Preferred,TI SN74LVC541APWR for eight signals. Verify idle bias and PB3 release before enable
 Motor and encoder connectors,4 pairs,Required,JST XH candidates. Match existing two-pin and four-pin harnesses before layout
-Six-axis IMU,1,Fitted in A.2,LSM6DSOTR on MCU I2C1. Confirm placement and vibration
+Six-axis IMU,1,Fit on prototype,LSM6DSOTR on MCU I2C1. Confirm placement and vibration

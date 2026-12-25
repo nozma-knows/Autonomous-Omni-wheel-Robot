@@ -1,0 +1,28 @@
+IC part number,Rev A.2 quantity,Rev A.3 proposed quantity,A.2 references and functions,Proposed change,JLCPCB
+"74LVC541APW,118",1,1,U505 — Translates the eight 5 V encoder signals to 3.3 V logic.,Retain,https://jlcpcb.com/partdetail/C6093
+BQ25886RGER,1,1,U206 — Boosts the USB input and manages charging of the two-cell pack.,Retain,https://jlcpcb.com/partdetail/C2765094
+DRV8243HQRXYRQ1,4,4,U501 U502 U503 U504 — One H-bridge per wheel drives the motor and reports current and faults.,Retain,https://jlcpcb.com/partdetail/C3040833
+LM393LVDR,1,1,U207 — Checks that the battery temperature signal is within the allowed window.,Retain,https://jlcpcb.com/partdetail/C2866330
+LSM6DSOTR,1,1,U602 — Measures acceleration and rotation on three axes each.,Retain,https://jlcpcb.com/partdetail/C2655100
+LTC4365ITS8#TRMPBF,1,1,U101 — Controls two transistors to block reverse polarity and out-of-range battery voltage.,Retain,https://jlcpcb.com/partdetail/C580883
+SN74HCS08PWR,6,2,"U703 U704 U705 — Combine fault, supply, reset, watchdog, USB and arming conditions. U803 U806 — Combine source, pack, temperature and switch conditions. U904 — Checks scanner communication, spin permission and the brake-load arm condition.",Regroup U703 U704 U705 U904,https://jlcpcb.com/partdetail/C2868022
+SN74HCS11PWR,0,3,,Regroups U703–U705 and U904 into three triple-input AND packages.,https://jlcpcb.com/partdetail/C4471174
+SN74LVC1G14DBVR,7,1,U204 U208 — Condition the two USB current indicators for the interlocks. U308 — Drives the brake transistor through a resistor. U702 — Converts the USB detection signal for the STM32. U805 U807 — Condition power-good and charging status signals. U903 — Conditions the Pi power indication.,Regroup U204 U208 U702 U805 U807 U903,https://jlcpcb.com/partdetail/C7835
+SN74LVC1G74DCTR,2,2,U706 — Remembers whether the robot is armed until a fault clears the latch. U808 — Records whether charging has actually started.,Retain,https://jlcpcb.com/partdetail/C840104
+SN74LVC2G125DCUR,3,3,U601 U603 — Buffer the Pi’s LiDAR and motion-controller serial links. U905 — Buffers the spin command and defaults to off when disabled.,Retain,https://jlcpcb.com/partdetail/C21404
+SN74LVC2G14DCKR,0,3,,"Pairs U204/U208, U805/U807 and U702/U903 in three dual inverters.",https://jlcpcb.com/partdetail/C37361
+STM32F411RET6,1,1,"U401 — Runs the wheel control loops, measures motor current and commands LiDAR spin.",Retain,https://jlcpcb.com/partdetail/C94355
+STWD100NXWY3F,1,1,U701 — Monitors the controller heartbeat independently of software.,Retain,https://jlcpcb.com/partdetail/C1852782
+TLV3201AIDBVR,1,1,U306 — Detects a rise in motor supply voltage.,Retain,https://jlcpcb.com/partdetail/C105188
+TLV431BIDBZR,1,1,U307 — Sets the voltage reference for that comparison.,Retain,https://jlcpcb.com/partdetail/C398375
+TLV75533PDBVR,1,1,U303 — Supplies 3.3 V to the microcontroller and logic.,Retain,https://jlcpcb.com/partdetail/C404027
+TPD4E05U06DQAR,1,1,U201 — Protects USB signal pins against static discharge.,Retain,https://jlcpcb.com/partdetail/C138714
+TPS259470ARPWR,1,1,U604 — Protects and switches the LiDAR supply generated on sheet 09.,Retain,https://jlcpcb.com/partdetail/C3662799
+TPS259472LRPWR,1,1,U205 — Limits input current and disconnects the charger on fault.,Retain,https://jlcpcb.com/partdetail/C2870148
+TPS259481AYWPR,1,1,U304 — Limits current and blocks reverse flow on the Pi feed.,Retain,https://jlcpcb.com/partdetail/C35020830
+TPS3808G01DBVR,6,2,U102 U103 — Check low battery voltage and the motor cutoff separately. U309 — Checks for the external brake load when arming. U802 U804 — Monitor pack voltage and the charger’s internal supply. U902 — Checks voltage after the scanner power switch and filter.,Regroup U102 U103 U309 U902,https://jlcpcb.com/partdetail/C19653
+TPS3808G33DBVR,3,3,U402 — Holds the controller in reset when its 3.3 V supply is too low. U801 U809 — Time the USB qualification and green indicator separately.,Retain,https://jlcpcb.com/partdetail/C43698
+TPS386000RGPR,0,1,,"Combines U102, U103, U309 and U902 on one four-channel monitor.",https://jlcpcb.com/partdetail/C702221
+TPS56837RPAR,3,3,U301 U302 — Produce the roughly 5.1 V logic and 5.9 V motor supplies. U901 — Converts switched battery power into a dedicated LiDAR supply.,Retain,https://jlcpcb.com/partdetail/C22428366
+TPS70933DBVR,2,2,U202 — Supplies 3.3 V to the charge logic with the robot off. U305 — Powers the brake circuit from the motor rail.,Retain,https://jlcpcb.com/partdetail/C89347
+TUSB320LAIRWBR,1,1,U203 — Detects the current advertised by the USB-C source.,Retain,https://jlcpcb.com/partdetail/C132554

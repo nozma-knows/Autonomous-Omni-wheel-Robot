@@ -1,6 +1,20 @@
 # AMIR controller schematics
 
-Each project carries its own `AMIR.kicad_sym` and `sym-lib-table`. Keep both files beside the sheets. The local `PWR_FLAG` comes from the [KiCad power library](https://gitlab.com/kicad/libraries/kicad-symbols) under the [KiCad libraries license](https://www.kicad.org/libraries/license/). This lets the same electrical checks run with an empty global symbol table.
+The prototype uses `Motion.kicad_sym` and Rev A uses `AMIR.kicad_sym`. Each has a local `sym-lib-table`. Keep both files beside the sheets. The local `PWR_FLAG` comes from the [KiCad power library](https://gitlab.com/kicad/libraries/kicad-symbols) under the [KiCad libraries license](https://www.kicad.org/libraries/license/). This lets the same electrical checks run with an empty global symbol table.
+
+## P0.5 · Simplified controller prototype
+
+[Project and sheet guide](AMIR-Prototype/README.md) · [Open in KiCad](AMIR-Prototype/AMIR-Prototype.kicad_pro) · [Review PDF](AMIR-Prototype/AMIR-Prototype.pdf)
+
+This separate draft covers motion, feedback, drive inhibit, the Pi 4B, direct RPLIDAR A1 and three regulated supplies. The battery and charger are disconnected. WH_EN, SAFE_OK, SCAN_OK and SPIN_OK are held low pending the external interlocks. Keep it unpowered. Run `python3 -B hardware/kicad/check_prototype.py` from the repository root.
+
+## Rev A.3 · simplified power draft
+
+Open the [KiCad 10 project](AMIR-Rev-A3/AMIR-Rev-A3.kicad_pro) and [review the power changes](rev-a3.md). See the [architecture review](reviews/power-architecture/README.md) for module alternatives, voltage margins and the optional motion-only assembly. Use the [A.3 population](../rev-a3-pcba.csv) and [probe map](../rev-a3-probes.csv). Run `python3 -B hardware/kicad/check_rev_a3.py` from the repository root. Charging stays disabled. Hold layout, purchasing and power-up.
+
+## Rev A.2 · preliminary placement P1
+
+Use the [separate layout project](AMIR-Rev-A2-Layout/README.md) for the 136 × 96 mm fit study. It contains the assigned schematic, an unrouted PCB and a footprint review list. The original schematic below remains the electrical baseline. The study carries open USB-C clearance errors and all A.2 engineering holds.
 
 ## Rev A.2 · development controller
 

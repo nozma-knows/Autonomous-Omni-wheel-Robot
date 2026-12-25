@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "filename": "AMIR-Prototype.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "9ec8dbe3-d899-5ea6-9cb2-043ab6cc6348",
+      "Root"
+    ],
+    [
+      "576c7342-1a24-5f0d-9e95-0f8de157be04",
+      "01   Controller and debug"
+    ],
+    [
+      "23094a9d-da37-53b7-80a6-1cc666f0c482",
+      "02   Encoders and IMU"
+    ],
+    [
+      "394f81bd-4d8f-561b-8ae2-03cc69d95473",
+      "03   Drive permission"
+    ],
+    [
+      "5753a4cb-5b5c-5e5e-8511-a7c3139d39c8",
+      "04   Dual motor drivers"
+    ],
+    [
+      "a35371e1-3f08-53dc-acf1-4f0545428841",
+      "05   Raspberry Pi 4B"
+    ],
+    [
+      "c545b54c-3e23-50b9-ac90-fb18406563d2",
+      "06   RPLIDAR A1M8"
+    ],
+    [
+      "9bc57236-b0c4-5d8b-be03-ac3752fd193d",
+      "07   Power distribution"
+    ],
+    [
+      "98c06c8b-e27a-5c61-87ea-1d57be39bd07",
+      "08   Pi and logic supply"
+    ],
+    [
+      "4fbd9757-ae5c-58d4-9c3a-8a527a91e099",
+      "09   Scanner supply"
+    ],
+    [
+      "a4a530cb-dfbe-5a38-aadf-257b21a05ab1",
+      "10   Wheel supply"
+    ],
+    [
+      "306f4291-5369-586a-9481-ae60feeebd6e",
+      "11   Voltage limits"
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+# AMIR electrical review · power sheets
+
+**Hold power-up and layout.** [Rev A.3](AMIR-Rev-A3/AMIR-Rev-A3.kicad_sch) is the last wired reference. The [P0.5 rail study](AMIR-Prototype/README.md#switched-power-and-voltage-margins) adds converters and eFuses downstream of an open input. The [retail LiPo study](../battery-options.md) still lacks an approved protection and charging path. Do not connect the GNB pack to A.3. Keep R803 and R814 absent and J901–J905 open.
+
+This review follows power through sheets 01, 02, 08 and 03, including connections to the other sheets. The [checklist](../phase-7-checks.csv) records what still needs proof. No change to the circuit or parts selection is implied.
+
+## 01 · Battery protection and cutoff
+
+- **P1 · Pack mismatch.** J101 supplies only PACK_IN and GND. The [LTC4365](https://www.analog.com/media/en/technical-documentation/data-sheets/4365fa.pdf#page=7) drives Q101/Q102 and sees total voltage. R101–105 set nominal disconnect levels of 5.50 and 9.16 V. A 4.30 V cell paired with a 3.80 V cell looks like a valid 8.10 V pack to U101. The pass stage cannot detect that imbalance or protect the pack leads against a short. A.3 assumes protection inside the pack and a fuse near pack positive. The proposed bare LiPo lacks verified protection. No cell tap enters A.3.
+- **P2 · Opening J103 breaks battery feed to U302.** U102 channel 2 senses remaining MOT_IN voltage through R116/R117. Neither this input nor DRV_PG reads switch position. With 44.1 µF nominal at C312–314, a hypothetical 50 mA total draw for 0.5 ms takes 7.4 V to 6.83 V by ΔV = IΔt/C. That stays above the [monitor](https://www.ti.com/lit/ds/symlink/tps386000.pdf#page=7) falling range of 4.229–4.578 V. A brief open can go unseen if VM also stays up. Actual capacitance, load and motor energy change this time. This does not predict the stopping time for a sustained open.
+- **Check before relying on rearm.** With a dummy load and no motors, capture TP105, TP302, TP702 and TP634 through opening, contact bounce and reclosure, first at light load. Confirm CLEAR_N goes low and DRIVE_ENABLED stays low on reclosure until a new arm edge. Verify DRVOFF at TP703. [TI §6.3.10](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=15) requires VIN for PG to stay low. R311 pulls DRV_PG up from surviving logic power. If a real switch operation can leave the latch set, use direct contact feedback into its clear path before drive tests.
+
+## 02 and 08 · USB-C and charge permission
+
+- **C1 · Static checks agree.** J201 → U205 → U206 supplies the charger. U203 is in sink GPIO mode with 900 kΩ to VBUS_DET. Both outputs low mean 3 A per [TUSB320LAI Table 3](https://www.ti.com/lit/ds/symlink/tusb320lai.pdf#page=12). U204 inverts the two signals. U801 delays permission. R803 absent leaves KEY_OK pulled low by R804, blocking U205. R814 absent leaves Q802 off through R811. Keep both omissions. The battery still reaches U206 through R223 with the master off.
+- **C1/C2 · The source can limit charging.** [BQ25886 pins 5–10 and Table 3](https://www.ti.com/lit/ds/symlink/bq25886.pdf#page=15) give OTG off, 8.20 V, 1.024 A charge and 2.22 A input limit nominal. U206 can independently classify an unknown adapter as 500 mA. Even ideal conversion from 5 V then gives only 0.305 A at 8.2 V. A 3 A CC result alone cannot establish the intended charge rate. U206 has no cell balancing. The [rejected MP2672 connection](../battery-options.md#balance-connection) belongs to a different proposal.
+- **C3/C4 · Permission still needs hardware evidence.** J801 expects a pack-seated and master-off contact loop. J202 expects a cell temperature sensor. Neither function is supplied by the proposed XT60 and balance plugs. The existing logic check assumes these signals are truthful. With a sink-capable simulator on a qualified fixture, check TP201/202, TP204, TP208 and current across TP921/922 through attach, weak input, invalid temperature and disconnect. Confirm powered VBUS clears drive independently via Q701 even when charging is disabled. Do not use a source-only supply as a battery sink.
+
+## 03 · Regulators and protected branches
+
+**P4 · V5 fault reaches logic directly.** U303 pins 1 and 3 and the four encoder sockets are upstream of U304. A failing V5 rail can reach them even if the Pi branch disconnects. For an output excursion with intact feedback the [TPS56837 §6.3.6](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=15) typical 125% response corresponds to 6.386 V at the 5.109 V setpoint, with 32 µs deglitch. [TLV755P §5.1](https://www.ti.com/lit/ds/symlink/tlv755p.pdf#page=4) rates IN and EN at 6.0 V absolute maximum, 5.5 V operating maximum. The internal response cannot guarantee U303 protection. A broken feedback path can defeat that comparison altogether. Review the fault exposure of all V5 consumers together before reusing this stage. Do not inject an overvoltage into an assembled logic rail.
+
+**P5/P7 · Recovery after an overvoltage event.** These nominal thresholds are measured at the switch input. The existing tolerance screen estimates rising trips as high as 5.531 V and 5.736 V respectively. Neither guarantees the downstream operating ceiling.
+
+| Branch | Nominal input | Typical rising trip | Typical recovery below | Probe pair |
+| --- | ---: | ---: | ---: | --- |
+| [U304 Pi](https://www.ti.com/lit/ds/symlink/tps25948.pdf#page=25) | 5.109 V | 5.364 V | 4.917 V | TP303 / TP601 |
+| [U604 scanner](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=27) | 5.298 V | 5.592 V | 5.079 V | TP906 / TP608 |
+
+The falling thresholds use 1.10 × 4.47 and 1.09 × 4.66. A return to nominal can leave either load off. If input drops far enough, both devices can recover in current limit without the usual slew control. Test on isolated switch fixtures with dummy loads. Check for repeated starts and confirm motion stays disarmed. At 3 A the existing [Pi budget](rev-a2.md#pi-and-scanner-power) leaves about 5 mV above the 4.90 V design goal. An extra 2 mΩ of contact resistance consumes 6 mV.
+
+**P3/P4 · Check the converter operating points.** All three 10 kΩ MODE straps select the 500 kHz option. [TI Table 7-2, notes 1 and 3](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=19) directs unlisted voltages to the next higher row for L and C. U301 uses the 5 V row's 3.3 µH at 5.109 V. For strict reuse of the reference guidance, evaluate the 9 V row's 4.7 µH used by U302 and U901. This deviation alone does not demonstrate instability. VM includes ten 22 µF parts across sheets 03 and 05 plus 1.4 µF nominal bypass. The ten large parts already reach the table's maximum count. Check effective capacitance under bias and load steps before changing L, C or feedforward compensation.
+
+**P6/P8 · A passing brake check can hide a wrong load.** With Q301 off, R331–333 in parallel with R328 + R329 give about 256 Ω to ground. A hypothetical 47 Ω load at J301 gives 4.98 V at BR_LOAD with VM at 5.898 V, above even the 4.689 V estimated maximum release level. At 6.6 V that load sinks only 0.14 A versus 6.6 A for 1 Ω. U706 samples LOAD_OK only on arm. Verify the external resistor, connections and pulse rating independently. Use the [existing brake tests](rev-a2.md) before wheel operation. Never disconnect a live brake load.
+
+## Reproduce
+
+From the repository root run `python3 -B hardware/kicad/check_rev_a3.py` with KiCad 10 and `python3 -B hardware/check_power.py` for the separate LiPo study. The first script also prints inherited A.2 results before the A.3 section. These are netlist checks and arithmetic examples. The physical response, fault transients and thermal limits remain unmeasured.

@@ -10,7 +10,7 @@ The joystick commands forward motion and turning. Other publishers can also comm
 
 **Physical robot** — The encoder node publishes stationary odometry at 10 Hz. The robot description defines only `base_link`. Hardware navigation still needs measured odometry, a complete transform tree and a configured navigation stack.
 
-**Phase 7 controller** — [Rev A.2 hardware](hardware/README.md) includes the [schematic PDF](hardware/kicad/reviews/AMIR-Rev-A2-review.pdf), KiCad projects and [bench plan](hardware/kicad/rev-a2.md). This engineering prototype is on hold for layout, fabrication and power-up. Keep the legacy GPIO motor node disconnected from this board.
+**Phase 7 controller** — Start with the [P0.5 schematic PDF](hardware/kicad/AMIR-Prototype/AMIR-Prototype.pdf), [prototype architecture](hardware/controller-scope.md), [Phase 7 requirements](hardware/phase-7-requirements.md) and [verification checklist](hardware/phase-7-checks.csv). **Layout, fabrication and power-up remain on hold.** [Rev A.3](hardware/kicad/rev-a3.md) is the last wired reference. Keep the legacy GPIO motor node disconnected from this board.
 
 ## Explore an unknown course autonomously
 

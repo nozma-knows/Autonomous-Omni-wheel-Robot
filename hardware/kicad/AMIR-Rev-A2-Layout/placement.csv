@@ -1,0 +1,522 @@
+Reference,Value,MPN,Footprint,Side,Anchor_X_mm,Anchor_Y_mm,Angle_deg,Population,Probe_net,Review
+C101,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,24.5,10.5,0.0,Fit,,KiCad library
+C102,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,34.3,25.0,0.0,Fit,,KiCad library
+C103,10n,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,Top,18.5,68.0,0.0,Fit,,KiCad library
+C104,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,12.0,61.75,0.0,Fit,,KiCad library
+C105,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,17.5,61.75,0.0,Fit,,KiCad library
+C201,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,61.0,81.85,0.0,Fit,,KiCad library
+C202,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,66.5,81.75,0.0,Fit,,KiCad library
+C203,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,65.0,79.75,0.0,Fit,,KiCad library
+C204,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,75.0,81.75,0.0,Fit,,KiCad library
+C205,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,78.5,81.75,0.0,Fit,,KiCad library
+C206,10n,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,Top,58.5,79.75,0.0,Fit,,KiCad library
+C207,47n,CL10B473KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,44.6,74.6,0.0,Fit,,KiCad library
+C208,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,46.8,76.5,0.0,Fit,,KiCad library
+C209,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,55.0,76.7,0.0,Fit,,KiCad library
+C210,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,51.4,81.4,0.0,Fit,,KiCad library
+C211,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,44.0,85.15,0.0,Fit,,KiCad library
+C212,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,50.8,74.5,0.0,Fit,,KiCad library
+C213,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,44.8,70.7,0.0,Fit,,KiCad library
+C214,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,50.0,70.7,0.0,Fit,,KiCad library
+C215,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,55.2,69.5,0.0,Fit,,KiCad library
+C216,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,37.7,85.1,0.0,Fit,,KiCad library
+C217,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,49.4,85.15,0.0,Fit,,KiCad library
+C218,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,40.75,66.8,0.0,Fit,,KiCad library
+C219,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,40.75,62.8,0.0,Fit,,KiCad library
+C220,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,60.9,70.25,0.0,Fit,,KiCad library
+C301,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,14.5,35.15,0.0,Fit,,KiCad library
+C302,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,33.5,36.6,0.0,Fit,,KiCad library
+C303,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,33.5,40.45,0.0,Fit,,KiCad library
+C304,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,12.0,32.2,0.0,Fit,,KiCad library
+C305,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,17.4,31.2,0.0,Fit,,KiCad library
+C306,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,11.0,35.15,0.0,Fit,,KiCad library
+C307,150p,CC0603JRNPO9BN151,Capacitor_SMD:C_0603_1608Metric,Top,4.2,37.8,0.0,Fit,,KiCad library
+C308,47n,CL10B473KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,8.0,37.8,0.0,Fit,,KiCad library
+C309,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,14.5,50.55,0.0,Fit,,KiCad library
+C310,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,33.5,52.0,0.0,Fit,,KiCad library
+C311,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,33.5,55.85,0.0,Fit,,KiCad library
+C312,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,12.0,47.6,0.0,Fit,,KiCad library
+C313,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,17.4,46.6,0.0,Fit,,KiCad library
+C314,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,11.0,50.55,0.0,Fit,,KiCad library
+C315,100p,CL10C101JB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,4.2,53.2,0.0,Fit,,KiCad library
+C316,47n,CL10B473KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,8.0,53.2,0.0,Fit,,KiCad library
+C317,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,43.0,31.75,0.0,Fit,,KiCad library
+C318,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,43.0,29.75,0.0,Fit,,KiCad library
+C319,10n,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,Top,43.9,14.15,0.0,Fit,,KiCad library
+C320,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,49.9,15.65,0.0,Fit,,KiCad library
+C321,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,49.9,17.65,0.0,Fit,,KiCad library
+C322,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,89.5,8.75,0.0,Fit,,KiCad library
+C323,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,97.0,11.25,0.0,Fit,,KiCad library
+C324,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,85.5,2.75,0.0,Fit,,KiCad library
+C325,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,69.5,13.75,0.0,Fit,,KiCad library
+C326,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,39.0,54.0,0.0,Fit,,KiCad library
+C327,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,44.25,55.0,0.0,Fit,,KiCad library
+C328,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,40.5,59.0,0.0,Fit,,KiCad library
+C329,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,45.75,59.0,0.0,Fit,,KiCad library
+C330,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,66.0,13.45,0.0,Fit,,KiCad library
+C401,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,56.0,45.8,90.0,Fit,,KiCad library
+C402,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,61.5,50.5,0.0,Fit,,KiCad library
+C403,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,68.0,50.5,0.0,Fit,,KiCad library
+C404,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,72.1,38.5,90.0,Fit,,KiCad library
+C405,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,60.0,34.0,0.0,Fit,,KiCad library
+C406,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,56.0,42.0,90.0,Fit,,KiCad library
+C407,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,60.5,52.7,0.0,Fit,,KiCad library
+C408,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,66.5,52.7,0.0,Fit,,KiCad library
+C409,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,53.0,32.8,0.0,Fit,,KiCad library
+C410,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,54.0,39.0,0.0,Fit,,KiCad library
+C501,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,12.5,17.9,0.0,Fit,,KiCad library
+C502,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,11.55,14.9,0.0,Fit,,KiCad library
+C503,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,16.1,12.4,0.0,Fit,,KiCad library
+C504,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,123.5,17.9,0.0,Fit,,KiCad library
+C505,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,124.45,14.9,0.0,Fit,,KiCad library
+C506,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,119.9,12.4,0.0,Fit,,KiCad library
+C507,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,12.5,78.1,0.0,Fit,,KiCad library
+C508,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,11.55,81.1,0.0,Fit,,KiCad library
+C509,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,16.1,83.6,0.0,Fit,,KiCad library
+C510,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,123.5,78.1,0.0,Fit,,KiCad library
+C511,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,124.45,81.1,0.0,Fit,,KiCad library
+C512,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,119.9,83.6,0.0,Fit,,KiCad library
+C513,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,45.0,38.0,0.0,Fit,,KiCad library
+C601,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,100.5,27.75,0.0,Fit,,KiCad library
+C602,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,77.0,43.0,0.0,Fit,,KiCad library
+C603,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,77.0,49.0,0.0,Fit,,KiCad library
+C604,4u7,CL10A475KO8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,107.0,14.1,0.0,Fit,,KiCad library
+C605,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,107.8,16.1,0.0,Fit,,KiCad library
+C606,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,89.5,28.25,0.0,Fit,,KiCad library
+C607,10n,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,Top,123.0,44.75,0.0,Fit,,KiCad library
+C608,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,126.5,44.75,0.0,Fit,,KiCad library
+C609,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,126.0,42.75,0.0,Fit,,KiCad library
+C701,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,79.5,36.75,0.0,Fit,,KiCad library
+C702,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,85.0,39.75,0.0,Fit,,KiCad library
+C703,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,89.5,30.75,0.0,Fit,,KiCad library
+C704,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,100.5,30.75,0.0,Fit,,KiCad library
+C705,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,104.0,30.75,0.0,Fit,,KiCad library
+C706,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,89.0,45.75,0.0,Fit,,KiCad library
+C801,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,111.0,60.75,0.0,Fit,,KiCad library
+C802,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,111.0,62.75,0.0,Fit,,KiCad library
+C803,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,22.0,67.75,0.0,Fit,,KiCad library
+C804,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,71.0,72.75,0.0,Fit,,KiCad library
+C805,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,68.5,66.25,0.0,Fit,,KiCad library
+C806,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,94.0,59.75,0.0,Fit,,KiCad library
+C807,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,81.0,72.75,0.0,Fit,,KiCad library
+C808,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,108.0,71.75,0.0,Fit,,KiCad library
+C809,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,105.5,63.75,0.0,Fit,,KiCad library
+C810,1u,CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,119.0,62.75,0.0,Fit,,KiCad library
+C811,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,119.0,60.75,0.0,Fit,,KiCad library
+C901,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,113.0,31.55,0.0,Fit,,KiCad library
+C902,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,131.5,32.35,90.0,Fit,,KiCad library
+C903,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,131.5,37.65,90.0,Fit,,KiCad library
+C904,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,110.5,27.6,0.0,Fit,,KiCad library
+C905,22u / 25V,GRM32ER71E226KE15L,Capacitor_SMD:C_1210_3225Metric,Top,115.9,27.6,0.0,Fit,,KiCad library
+C906,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,109.5,30.55,0.0,Fit,,KiCad library
+C907,100p,CL10C101JB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,110.5,41.0,0.0,Fit,,KiCad library
+C908,47n,CL10B473KB8NNNC,Capacitor_SMD:C_0603_1608Metric,Top,114.3,41.5,0.0,Fit,,KiCad library
+C909,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,128.0,51.75,0.0,Fit,,KiCad library
+C910,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,105.0,48.25,0.0,Fit,,KiCad library
+C911,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,116.5,51.25,0.0,Fit,,KiCad library
+C912,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Top,113.0,38.75,0.0,Fit,,KiCad library
+D101,SMBJ9.0A,SMBJ9.0A,Diode_SMD:D_SMB,Top,37.0225,30.0,0.0,Fit,,KiCad library
+D201,AMBER,KT-0603Y,LED_SMD:LED_0603_1608Metric,Top,53.02,90.5,0.0,Fit,,KiCad library
+D301,SS54,SS54,Diode_SMD:D_SMA,Top,86.0225,17.5,0.0,Fit,,KiCad library
+D401,RED,KT-0603R,LED_SMD:LED_0603_1608Metric,Top,48.02,52.0,0.0,Fit,,KiCad library
+D801,1N4148WS,1N4148WS,Diode_SMD:D_SOD-323,Top,31.0225,78.0,0.0,Fit,,KiCad library
+D802,1N4148WS,1N4148WS,Diode_SMD:D_SOD-323,Top,74.0225,68.5,0.0,Fit,,KiCad library
+D803,1N4148WS,1N4148WS,Diode_SMD:D_SOD-323,Top,78.4725,70.5,0.0,Fit,,KiCad library
+D804,GREEN,19-217/GHC-YR1S2/6T,LED_SMD:LED_0603_1608Metric,Top,74.52,93.0,0.0,Fit,,KiCad library
+FB601,220R@100MHz,BLM21PG221SN1D,Inductor_SMD:L_0805_2012Metric,Top,107.8,12.0,0.0,Fit,,KiCad library
+H1,M2.5 NPTH,,MountingHole:MountingHole_2.7mm_M2.5,Top,39.0,23.5,0.0,Hole,,Check spacer and tool access
+H2,M2.5 NPTH,,MountingHole:MountingHole_2.7mm_M2.5,Top,97.0,23.5,0.0,Hole,,Check spacer and tool access
+H3,M2.5 NPTH,,MountingHole:MountingHole_2.7mm_M2.5,Top,39.0,72.5,0.0,Hole,,Check spacer and tool access
+H4,M2.5 NPTH,,MountingHole:MountingHole_2.7mm_M2.5,Top,97.0,72.5,0.0,Hole,,Check spacer and tool access
+J101,XT30PW,XT30PW-M30.G.Y,AMIR_Study:XT30PW_M_BAT1,Top,36.5,13.55,0.0,Fit,,Local polarity - verify mate
+J102,MASTER,WJ500V-5.08-2P,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Top,51.045,6.1775,180.0,Fit,,Proxy terminal block
+J103,CUTOFF,WJ500V-5.08-2P,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Top,64.145,6.1775,180.0,Fit,,Proxy terminal block
+J201,USB4105-GF-A,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Top,61.0,92.325,0.0,Fit,,Hold - NPTH clearance
+J202,B2B-PH,B2B-PH-K-S(LF)(SN),Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,Top,31.0,90.95,0.0,Fit,,KiCad library
+J301,PULSE_1R,WJ500V-5.08-2P,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Top,77.245,6.1775,180.0,Fit,,Proxy terminal block
+J501,B2B-XH,B2B-XH-A(LF)(SN),Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,Top,7.1,5.525,180.0,Fit,,KiCad library
+J502,B4B-XH,B4B-XH-A(LF)(SN),Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,Top,22.2,5.525,180.0,Fit,,KiCad library
+J503,B2B-XH,B2B-XH-A(LF)(SN),Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,Top,131.4,5.525,180.0,Fit,,KiCad library
+J504,B4B-XH,B4B-XH-A(LF)(SN),Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,Top,121.3,5.525,180.0,Fit,,KiCad library
+J505,B2B-XH,B2B-XH-A(LF)(SN),Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,Top,4.6,90.475,0.0,Fit,,KiCad library
+J506,B4B-XH,B4B-XH-A(LF)(SN),Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,Top,14.7,90.475,0.0,Fit,,KiCad library
+J507,B2B-XH,B2B-XH-A(LF)(SN),Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,Top,128.9,90.475,0.0,Fit,,KiCad library
+J508,B4B-XH,B4B-XH-A(LF)(SN),Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,Top,113.8,90.475,0.0,Fit,,KiCad library
+J601,Pi_J8_2x20,FH2.54-09-20PZS,Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical,Bottom,43.87,24.77,-90.0,Fit,,Proxy socket - check stack height
+J801,DRY_LOOP,WJ500V-5.08-2P,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Top,81.455,89.8725,0.0,Fit,,Proxy terminal block
+J901,LOGIC,B-2100S02P-A110,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Top,51.0,59.725,0.0,Fit,,KiCad library
+J902,PI,B-2100S02P-A110,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Top,58.0,59.725,0.0,Fit,,KiCad library
+J903,DRIVE,B-2100S02P-A110,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Top,65.0,59.725,0.0,Fit,,KiCad library
+J904,SCAN,B-2100S02P-A110,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Top,72.0,59.725,0.0,Fit,,KiCad library
+J905,ARM,B-2100S02P-A110,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Top,79.0,59.725,0.0,Fit,,KiCad library
+J906,A1_HARNESS,B7B-PH-K-S(LF)(SN),Connector_JST:JST_PH_B7B-PH-K_1x07_P2.00mm_Vertical,Top,102.0,4.85,180.0,Fit,,Custom cable - verify pinout
+J907,SWD_REF,B-2100S04P-A110,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Top,95.19,92.4,90.0,Fit,,KiCad library
+J908,UART_3V3,B-2100S03P-A110,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Top,96.46,86.5,90.0,Fit,,KiCad library
+L201,1u,MHCI05020-1R0M-R8,AMIR_Study:MHCI05020,Top,40.5,80.0,0.0,Fit,,Proxy inductor
+L301,3u3,MWSA1004S-3R3MT,Inductor_SMD:L_Sunlord_MWSA1004S,Top,23.5,38.6,0.0,Fit,,KiCad library
+L302,4u7,MWSA1004S-4R7MT,Inductor_SMD:L_Sunlord_MWSA1004S,Top,23.5,54.0,0.0,Fit,,KiCad library
+L901,4u7,MWSA1004S-4R7MT,Inductor_SMD:L_Sunlord_MWSA1004S,Top,122.0,35.0,0.0,Fit,,KiCad library
+Q101,CSD17576Q5B,CSD17576Q5B,AMIR_Study:Q5B,Top,29.5,20.6,90.0,Fit,,Draft lands
+Q102,CSD17576Q5B,CSD17576Q5B,AMIR_Study:Q5B,Top,29.5,28.8,-90.0,Fit,,Draft lands
+Q103,SI2301CDS-T1-GE3,SI2301CDS-T1-GE3,Package_TO_SOT_SMD:SOT-23,Top,27.0,69.0,0.0,Fit,,KiCad library
+Q104,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,27.5,74.0,0.0,Fit,,KiCad library
+Q301,CSD17308Q3,CSD17308Q3,AMIR_Study:Q3,Top,78.0,17.75,0.0,Fit,,Draft lands
+Q601,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,77.0,29.0,0.0,Fit,,KiCad library
+Q701,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,86.0,55.0,0.0,Fit,,KiCad library
+Q702,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,91.0,55.0,0.0,Fit,,KiCad library
+Q801,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,93.0,81.0,0.0,Fit,,KiCad library
+Q802,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,86.0,70.0,0.0,Fit,,KiCad library
+Q803,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,70.5,82.0,0.0,Fit,,KiCad library
+Q901,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,Top,108.0,45.0,0.0,Fit,,KiCad library
+R101,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,17.5,23.0,0.0,Fit,,KiCad library
+R102,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,17.8,21.0,0.0,Fit,,KiCad library
+R103,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,16.5,25.6,0.0,Fit,,KiCad library
+R104,73k2,0603WAF7322T5E,Resistor_SMD:R_0603_1608Metric,Top,14.8,27.6,0.0,Fit,,KiCad library
+R105,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,13.0,25.7,0.0,Fit,,KiCad library
+R106,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,13.8,23.7,0.0,Fit,,KiCad library
+R107,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,9.0,69.0,0.0,Fit,,KiCad library
+R108,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,12.8,69.0,0.0,Fit,,KiCad library
+R109,20k,0603WAF2002T5E,Resistor_SMD:R_0603_1608Metric,Top,25.8,66.0,0.0,Fit,,KiCad library
+R110,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,17.0,71.1,0.0,Fit,,KiCad library
+R111,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,13.6,71.0,0.0,Fit,,KiCad library
+R112,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,9.0,71.1,0.0,Fit,,KiCad library
+R113,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,12.8,73.1,0.0,Fit,,KiCad library
+R114,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,14.1,75.1,0.0,Fit,,KiCad library
+R115,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,9.0,73.2,0.0,Fit,,KiCad library
+R116,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,17.8,76.2,0.0,Fit,,KiCad library
+R117,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,10.6,75.2,0.0,Fit,,KiCad library
+R118,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,5.5,73.8,0.0,Fit,,KiCad library
+R119,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,22.3,65.6,0.0,Fit,,KiCad library
+R120,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,17.5,74.2,0.0,Fit,,KiCad library
+R201,470k,0603WAF4703T5E,Resistor_SMD:R_0603_1608Metric,Top,67.0,73.0,0.0,Fit,,KiCad library
+R202,430k,0603WAF4303T5E,Resistor_SMD:R_0603_1608Metric,Top,74.8,73.0,0.0,Fit,,KiCad library
+R203,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,70.0,70.6,0.0,Fit,,KiCad library
+R204,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,74.8,71.1,0.0,Fit,,KiCad library
+R205,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,48.5,88.0,0.0,Fit,,KiCad library
+R206,1k30,0603WAF1301T5E,Resistor_SMD:R_0603_1608Metric,Top,49.3,90.5,0.0,Fit,,KiCad library
+R207,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,45.5,90.1,0.0,Fit,,KiCad library
+R208,22k,0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric,Top,46.8,92.6,0.0,Fit,,KiCad library
+R209,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,45.0,88.2,0.0,Fit,,KiCad library
+R210,499,0603WAF4990T5E,Resistor_SMD:R_0603_1608Metric,Top,41.5,88.0,0.0,Fit,,KiCad library
+R211,3k90,0603WAF3901T5E,Resistor_SMD:R_0603_1608Metric,Top,43.3,92.0,0.0,Fit,,KiCad library
+R212,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,42.0,90.1,0.0,Fit,,KiCad library
+R213,5k23,0603WAF5231T5E,Resistor_SMD:R_0603_1608Metric,Top,55.0,66.5,0.0,Fit,,KiCad library
+R214,30k1,0603WAF3012T5E,Resistor_SMD:R_0603_1608Metric,Top,59.8,68.0,0.0,Fit,,KiCad library
+R215,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,61.6,66.0,0.0,Fit,,KiCad library
+R216,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,70.4,68.5,0.0,Fit,,KiCad library
+R217,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,47.5,67.6,0.0,Fit,,KiCad library
+R218,20k,0603WAF2002T5E,Resistor_SMD:R_0603_1608Metric,Top,59.8,56.6,0.0,Fit,,KiCad library
+R219,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,55.1,72.6,0.0,Fit,,KiCad library
+R220,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,43.0,94.0,0.0,Fit,,KiCad library
+R221,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,39.8,92.0,0.0,Fit,,KiCad library
+R222,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,39.5,94.1,0.0,Fit,,KiCad library
+R223,10m,WSL2512R0100FEA,Resistor_SMD:R_2512_6332Metric,Top,34.0,66.0,0.0,Fit,,KiCad library
+R301,75k 0.1%,RT0603BRD0775KL,Resistor_SMD:R_0603_1608Metric,Top,4.2,39.9,0.0,Fit,,KiCad library
+R302,150,0603WAF1500T5E,Resistor_SMD:R_0603_1608Metric,Top,8.0,39.9,0.0,Fit,,KiCad library
+R303,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,4.2,42.0,0.0,Fit,,KiCad library
+R304,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,8.0,42.0,0.0,Fit,,KiCad library
+R305,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,4.2,44.1,0.0,Fit,,KiCad library
+R306,75k 0.1%,RT0603BRD0775KL,Resistor_SMD:R_0603_1608Metric,Top,4.2,55.3,0.0,Fit,,KiCad library
+R307,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,8.0,55.3,0.0,Fit,,KiCad library
+R308,3k3,0603WAF3301T5E,Resistor_SMD:R_0603_1608Metric,Top,4.2,57.4,0.0,Fit,,KiCad library
+R309,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,8.0,57.4,0.0,Fit,,KiCad library
+R310,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,4.2,59.5,0.0,Fit,,KiCad library
+R311,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,8.0,59.5,0.0,Fit,,KiCad library
+R312,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,53.0,13.5,0.0,Fit,,KiCad library
+R313,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,53.3,16.0,0.0,Fit,,KiCad library
+R314,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,53.6,18.0,0.0,Fit,,KiCad library
+R315,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,56.9,16.0,0.0,Fit,,KiCad library
+R316,4k7,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,Top,56.5,14.1,0.0,Fit,,KiCad library
+R317,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,47.8,31.6,0.0,Fit,,KiCad library
+R318,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,59.6,28.1,0.0,Fit,,KiCad library
+R319,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,59.4,30.1,0.0,Fit,,KiCad library
+R320,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,46.0,33.7,0.0,Fit,,KiCad library
+R321,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,47.8,35.7,0.0,Fit,,KiCad library
+R322,270,0603WAF2700T5E,Resistor_SMD:R_0603_1608Metric,Top,93.0,15.5,0.0,Fit,,KiCad library
+R323,1M,0603WAF1004T5E,Resistor_SMD:R_0603_1608Metric,Top,96.8,15.5,0.0,Fit,,KiCad library
+R324,150,0603WAF1500T5E,Resistor_SMD:R_0603_1608Metric,Top,100.6,15.0,0.0,Fit,,KiCad library
+R325,43k,0603WAF4302T5E,Resistor_SMD:R_0603_1608Metric,Top,93.0,17.6,0.0,Fit,,KiCad library
+R326,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,96.8,17.6,0.0,Fit,,KiCad library
+R327,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,100.6,17.1,0.0,Fit,,KiCad library
+R328,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,66.5,16.0,0.0,Fit,,KiCad library
+R329,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,80.3,14.0,0.0,Fit,,KiCad library
+R330,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,82.6,9.0,0.0,Fit,,KiCad library
+R331,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,58.5,18.1,0.0,Fit,,KiCad library
+R332,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,69.8,28.1,0.0,Fit,,KiCad library
+R333,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,73.1,30.1,0.0,Fit,,KiCad library
+R401,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,56.5,34.5,0.0,Fit,,KiCad library
+R402,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,63.8,34.5,0.0,Fit,,KiCad library
+R403,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,55.0,48.6,0.0,Fit,,KiCad library
+R404,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,57.8,50.6,0.0,Fit,,KiCad library
+R405,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,51.5,47.7,0.0,Fit,,KiCad library
+R406,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,54.3,50.7,0.0,Fit,,KiCad library
+R407,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,56.0,52.8,0.0,Fit,,KiCad library
+R408,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,44.5,50.5,0.0,Fit,,KiCad library
+R501,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,12.4,0.0,Fit,,KiCad library
+R502,22k,0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric,Top,7.0,11.95,0.0,Fit,,KiCad library
+R503,8k2,0603WAF8201T5E,Resistor_SMD:R_0603_1608Metric,Top,11.0,12.4,0.0,Fit,,KiCad library
+R504,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,16.8,15.0,0.0,Fit,,KiCad library
+R505,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,16.8,17.2,0.0,Fit,,KiCad library
+R506,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,20.1,0.0,Fit,,KiCad library
+R507,3k90,0603WAF3901T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,17.4,0.0,Fit,,KiCad library
+R508,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,15.0,0.0,Fit,,KiCad library
+R509,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,7.0,20.1,0.0,Fit,,KiCad library
+R510,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,20.3,12.4,0.0,Fit,,KiCad library
+R511,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,24.0,12.4,0.0,Fit,,KiCad library
+R512,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,12.4,0.0,Fit,,KiCad library
+R513,22k,0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric,Top,129.0,11.95,0.0,Fit,,KiCad library
+R514,8k2,0603WAF8201T5E,Resistor_SMD:R_0603_1608Metric,Top,125.0,12.4,0.0,Fit,,KiCad library
+R515,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,119.2,15.0,0.0,Fit,,KiCad library
+R516,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,119.2,17.2,0.0,Fit,,KiCad library
+R517,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,20.1,0.0,Fit,,KiCad library
+R518,3k90,0603WAF3901T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,17.4,0.0,Fit,,KiCad library
+R519,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,15.0,0.0,Fit,,KiCad library
+R520,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,129.0,20.1,0.0,Fit,,KiCad library
+R521,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,115.7,12.4,0.0,Fit,,KiCad library
+R522,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,112.0,12.4,0.0,Fit,,KiCad library
+R523,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,83.6,0.0,Fit,,KiCad library
+R524,22k,0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric,Top,7.0,84.05,0.0,Fit,,KiCad library
+R525,8k2,0603WAF8201T5E,Resistor_SMD:R_0603_1608Metric,Top,11.0,83.6,0.0,Fit,,KiCad library
+R526,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,16.8,81.0,0.0,Fit,,KiCad library
+R527,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,16.8,78.8,0.0,Fit,,KiCad library
+R528,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,75.9,0.0,Fit,,KiCad library
+R529,3k90,0603WAF3901T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,78.6,0.0,Fit,,KiCad library
+R530,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,3.0,81.0,0.0,Fit,,KiCad library
+R531,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,7.0,75.9,0.0,Fit,,KiCad library
+R532,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,20.3,83.6,0.0,Fit,,KiCad library
+R533,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,24.0,83.6,0.0,Fit,,KiCad library
+R534,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,83.6,0.0,Fit,,KiCad library
+R535,22k,0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric,Top,129.0,84.05,0.0,Fit,,KiCad library
+R536,8k2,0603WAF8201T5E,Resistor_SMD:R_0603_1608Metric,Top,125.0,83.6,0.0,Fit,,KiCad library
+R537,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,119.2,81.0,0.0,Fit,,KiCad library
+R538,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,119.2,78.8,0.0,Fit,,KiCad library
+R539,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,75.9,0.0,Fit,,KiCad library
+R540,3k90,0603WAF3901T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,78.6,0.0,Fit,,KiCad library
+R541,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,133.0,81.0,0.0,Fit,,KiCad library
+R542,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,129.0,75.9,0.0,Fit,,KiCad library
+R543,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,115.7,83.6,0.0,Fit,,KiCad library
+R544,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,112.0,83.6,0.0,Fit,,KiCad library
+R601,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,104.0,11.5,0.0,Fit,,KiCad library
+R602,4k7,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,Top,74.0,52.0,0.0,Fit,,KiCad library
+R603,4k7,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,Top,77.8,52.0,0.0,Fit,,KiCad library
+R604,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,80.0,32.0,0.0,Fit,,KiCad library
+R605,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,79.8,34.0,0.0,Fit,,KiCad library
+R606,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,76.0,35.1,0.0,Fit,,KiCad library
+R607,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,121.0,51.0,0.0,Fit,,KiCad library
+R608,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,123.8,53.0,0.0,Fit,,KiCad library
+R609,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,128.6,49.5,0.0,Fit,,KiCad library
+R610,1k5,0603WAF1501T5E,Resistor_SMD:R_0603_1608Metric,Top,121.0,55.1,0.0,Fit,,KiCad library
+R611,150,0603WAF1500T5E,Resistor_SMD:R_0603_1608Metric,Top,123.8,57.1,0.0,Fit,,KiCad library
+R612,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,131.6,51.6,0.0,Fit,,KiCad library
+R613,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,122.5,59.2,0.0,Fit,,KiCad library
+R614,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,127.3,58.2,0.0,Fit,,KiCad library
+R615,3k3,0603WAF3301T5E,Resistor_SMD:R_0603_1608Metric,Top,132.1,55.2,0.0,Fit,,KiCad library
+R616,3k3,0603WAF3301T5E,Resistor_SMD:R_0603_1608Metric,Top,122.5,61.3,0.0,Fit,,KiCad library
+R617,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,126.3,60.3,0.0,Fit,,KiCad library
+R701,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,91.0,50.5,0.0,Fit,,KiCad library
+R702,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,100.3,50.5,0.0,Fit,,KiCad library
+R703,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,87.5,52.1,0.0,Fit,,KiCad library
+R704,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,97.8,56.1,0.0,Fit,,KiCad library
+R801,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,100.0,79.0,0.0,Fit,,KiCad library
+R802,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,103.8,79.0,0.0,Fit,,KiCad library
+R803,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,100.0,81.1,0.0,DNP,,KiCad library
+R804,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,103.8,81.1,0.0,Fit,,KiCad library
+R805,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,33.9,75.5,0.0,Fit,,KiCad library
+R806,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,29.5,80.4,0.0,Fit,,KiCad library
+R807,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,29.4,82.4,0.0,Fit,,KiCad library
+R808,90k9,0603WAF9092T5E,Resistor_SMD:R_0603_1608Metric,Top,75.0,65.9,0.0,Fit,,KiCad library
+R809,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,57.45,85.9,0.0,Fit,,KiCad library
+R810,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,54.0,85.8,0.0,Fit,,KiCad library
+R811,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Top,91.0,69.0,0.0,Fit,,KiCad library
+R812,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,94.8,68.0,0.0,Fit,,KiCad library
+R813,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,91.0,71.1,0.0,Fit,,KiCad library
+R814,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Top,91.8,73.1,0.0,DNP,,KiCad library
+R901,20k,0603WAF2002T5E,Resistor_SMD:R_0603_1608Metric,Top,51.0,56.0,0.0,Fit,,KiCad library
+R902,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,51.0,54.0,0.0,Fit,,KiCad library
+R903,4k7,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,Top,65.0,56.0,0.0,Fit,,KiCad library
+R904,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,68.5,55.0,0.0,Fit,,KiCad library
+R905,4k7,0603WAF4701T5E,Resistor_SMD:R_0603_1608Metric,Top,72.0,56.0,0.0,Fit,,KiCad library
+R906,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,72.0,54.0,0.0,Fit,,KiCad library
+R907,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Top,79.0,56.0,0.0,Fit,,KiCad library
+R908,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,79.0,54.0,0.0,Fit,,KiCad library
+R909,75k 0.1%,RT0603BRD0775KL,Resistor_SMD:R_0603_1608Metric,Top,107.0,42.1,0.0,Fit,,KiCad library
+R910,3k3,0603WAF3301T5E,Resistor_SMD:R_0603_1608Metric,Top,117.8,43.1,0.0,Fit,,KiCad library
+R911,10k 0.1%,PTFR0603B10K0P9,Resistor_SMD:R_0603_1608Metric,Top,113.0,48.7,0.0,Fit,,KiCad library
+R912,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,118.3,45.2,0.0,Fit,,KiCad library
+R913,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,113.0,50.8,0.0,Fit,,KiCad library
+R914,100k,0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric,Top,126.0,62.5,0.0,Fit,,KiCad library
+R915,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,130.8,59.0,0.0,Fit,,KiCad library
+R916,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,129.5,62.6,0.0,Fit,,KiCad library
+R917,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,133.3,61.1,0.0,Fit,,KiCad library
+R918,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,116.5,49.0,0.0,Fit,,KiCad library
+R919,150,0603WAF1500T5E,Resistor_SMD:R_0603_1608Metric,Top,126.8,47.5,0.0,Fit,,KiCad library
+R920,10k,0603WAF1002T5E,Resistor_SMD:R_0603_1608Metric,Top,118.5,47.1,0.0,Fit,,KiCad library
+TP101,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,18.0,28.0,0.0,Pad,PASS_GATE,Check probe access
+TP102,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,21.25,28.5,0.0,Pad,BAT_BUS,Check probe access
+TP103,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.0,28.5,0.0,Pad,PATH_nFAULT,Check probe access
+TP104,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,21.5,31.25,0.0,Pad,SYS_IN,Check probe access
+TP105,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.25,31.25,0.0,Pad,MOT_IN,Check probe access
+TP106,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,19.5,25.25,0.0,Pad,VBAT_SENSE,Check probe access
+TP201,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,38.5,89.5,0.0,Pad,CC_3A,Check probe access
+TP202,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,33.75,84.5,0.0,Pad,USB_EN,Check probe access
+TP203,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,35.0,82.0,0.0,Pad,USB_PG,Check probe access
+TP204,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,35.25,79.5,0.0,Pad,CHG_nCE,Check probe access
+TP205,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,27.0,93.75,0.0,Pad,REGN,Check probe access
+TP206,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,28.75,87.25,0.0,Pad,CHG_nPG,Check probe access
+TP207,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,32.5,81.75,0.0,Pad,STAT,Check probe access
+TP208,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,26.75,91.25,0.0,Pad,TEMP_OK,Check probe access
+TP209,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,31.0,72.0,0.0,Pad,CHG_BAT,Check probe access
+TP210,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,33.75,72.0,0.0,Pad,BAT_BUS,Check probe access
+TP301,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,37.5,43.7,0.0,Pad,LOG_PG,Check probe access
+TP302,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,40.25,43.7,0.0,Pad,DRV_PG,Check probe access
+TP303,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,45.5,48.2,0.0,Pad,V5,Check probe access
+TP304,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,37.5,46.45,0.0,Pad,3V3,Check probe access
+TP305,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,40.25,49.45,0.0,Pad,PI_nGOOD,Check probe access
+TP306,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,89.5,14.0,0.0,Pad,BR_LOAD,Check probe access
+TP307,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,100.25,12.5,0.0,Pad,VM,Check probe access
+TP308,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,101.5,19.5,0.0,Pad,BR_REF,Check probe access
+TP309,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,103.75,16.5,0.0,Pad,BR_DIV,Check probe access
+TP310,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,104.0,14.0,0.0,Pad,BR_N,Check probe access
+TP311,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,89.5,11.25,0.0,Pad,BR_GATE,Check probe access
+TP312,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,101.75,22.25,0.0,Pad,LOAD_SENSE,Check probe access
+TP313,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,101.5,24.75,0.0,Pad,GND,Check probe access
+TP314,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,104.25,19.25,0.0,Pad,BR_3V3,Check probe access
+TP315,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,104.5,21.75,0.0,Pad,GND,Check probe access
+TP401,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,63.0,30.5,0.0,Pad,SWDIO,Check probe access
+TP402,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,65.75,30.5,0.0,Pad,SWCLK,Check probe access
+TP403,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,68.5,30.5,0.0,Pad,NRST,Check probe access
+TP404,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,71.25,32.5,0.0,Pad,3V3,Check probe access
+TP405,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,74.0,32.5,0.0,Pad,GND,Check probe access
+TP501,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,20.9,15.3,0.0,Pad,FL_nFAULT,Check probe access
+TP502,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,115.1,15.3,0.0,Pad,FR_nFAULT,Check probe access
+TP503,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,20.9,80.7,0.0,Pad,RL_nFAULT,Check probe access
+TP504,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,115.1,80.7,0.0,Pad,RR_nFAULT,Check probe access
+TP505,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,48.0,48.5,0.0,Pad,ENC_ENABLE_N,Check probe access
+TP601,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,48.0,29.0,0.0,Pad,PI_5V,Check probe access
+TP602,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,50.75,29.0,0.0,Pad,GND,Check probe access
+TP603,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,53.5,29.0,0.0,Pad,PI_TO_MCU,Check probe access
+TP604,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,56.25,29.0,0.0,Pad,MCU_TO_PI,Check probe access
+TP605,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,104.0,25.0,0.0,Pad,A1_TX,Check probe access
+TP606,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,107.25,21.5,0.0,Pad,A1_RX,Check probe access
+TP607,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,107.0,19.0,0.0,Pad,A1_SPIN,Check probe access
+TP608,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,108.75,24.0,0.0,Pad,A1_V,Check probe access
+TP609,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,103.5,27.75,0.0,Pad,GND,Check probe access
+TP610,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,106.75,26.75,0.0,Pad,A1_CORE,Check probe access
+TP611,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.5,24.25,0.0,Pad,L_nFLT,Check probe access
+TP612,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.05,15.3,0.0,Pad,FL_A,Check probe access
+TP613,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,20.9,18.3,0.0,Pad,FL_B,Check probe access
+TP614,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.05,18.3,0.0,Pad,FL_EN,Check probe access
+TP615,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,20.9,21.3,0.0,Pad,FL_PH,Check probe access
+TP616,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.05,21.3,0.0,Pad,FL_IPROPI,Check probe access
+TP617,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.95,15.3,0.0,Pad,FR_A,Check probe access
+TP618,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,115.1,18.3,0.0,Pad,FR_B,Check probe access
+TP619,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.95,18.3,0.0,Pad,FR_EN,Check probe access
+TP620,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,115.1,21.3,0.0,Pad,FR_PH,Check probe access
+TP621,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.95,21.3,0.0,Pad,FR_IPROPI,Check probe access
+TP622,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.05,80.7,0.0,Pad,RL_A,Check probe access
+TP623,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,20.9,77.7,0.0,Pad,RL_B,Check probe access
+TP624,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.05,77.7,0.0,Pad,RL_EN,Check probe access
+TP625,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,20.9,74.7,0.0,Pad,RL_PH,Check probe access
+TP626,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,24.05,74.7,0.0,Pad,RL_IPROPI,Check probe access
+TP627,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.95,80.7,0.0,Pad,RR_A,Check probe access
+TP628,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,115.1,77.7,0.0,Pad,RR_B,Check probe access
+TP629,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.95,77.7,0.0,Pad,RR_EN,Check probe access
+TP630,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,115.1,74.7,0.0,Pad,RR_PH,Check probe access
+TP631,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,111.95,74.7,0.0,Pad,RR_IPROPI,Check probe access
+TP632,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,85.0,60.0,0.0,Pad,WDI,Check probe access
+TP633,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,87.75,60.0,0.0,Pad,ARM_REQUEST,Check probe access
+TP634,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,90.5,60.0,0.0,Pad,DRIVE_ENABLED,Check probe access
+TP635,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,94.75,57.5,0.0,Pad,GND,Check probe access
+TP701,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,96.5,53.8,0.0,Pad,DRIVE_N,Check probe access
+TP702,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,99.25,53.8,0.0,Pad,CLEAR_N,Check probe access
+TP703,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,102.0,53.8,0.0,Pad,DRVOFF,Check probe access
+TP704,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,104.75,53.8,0.0,Pad,BRIDGE_nSLEEP,Check probe access
+TP801,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,100.0,64.0,0.0,Pad,CC_READY,Check probe access
+TP802,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,102.75,61.5,0.0,Pad,KEY_OK,Check probe access
+TP803,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,105.5,61.5,0.0,Pad,MASTER_OFF,Check probe access
+TP804,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,100.0,66.75,0.0,Pad,CHG_ALLOWED,Check probe access
+TP805,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,102.75,70.75,0.0,Pad,SEEN_LOW,Check probe access
+TP806,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,110.0,69.25,0.0,Pad,CHG_GATE,Check probe access
+TP901,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,47.5,64.95,0.0,Pad,LOG_EN,Check probe access
+TP902,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,54.5,63.95,0.0,Pad,PI_LINK,Check probe access
+TP903,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,68.5,63.95,0.0,Pad,DRV_EN,Check probe access
+TP904,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,75.5,63.45,0.0,Pad,A1_EN,Check probe access
+TP905,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,79.0,67.95,0.0,Pad,ARM_KEY,Check probe access
+TP906,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,130.0,43.0,0.0,Pad,SCAN_RAW,Check probe access
+TP907,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,132.8,43.0,0.0,Pad,GND,Check probe access
+TP908,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,124.0,65.0,0.0,Pad,A1_CTRL,Check probe access
+TP909,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,126.75,65.0,0.0,Pad,A1_OFF,Check probe access
+TP910,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,129.5,65.0,0.0,Pad,CORE_OK,Check probe access
+TP911,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,132.25,65.0,0.0,Pad,SCAN_PG,Check probe access
+TP912,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,124.0,67.75,0.0,Pad,GND,Check probe access
+TP913,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,51.6,88.0,0.0,Pad,VBUS,Check probe access
+TP914,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,54.4,88.0,0.0,Pad,CHG_IN,Check probe access
+TP915,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,26.7,84.7,0.0,Pad,TS,Check probe access
+TP916,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,29.5,84.7,0.0,Pad,GND,Check probe access
+TP917,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,68.7,85.75,0.0,Pad,USB_3V3,Check probe access
+TP918,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,71.5,85.75,0.0,Pad,USB_PG,Check probe access
+TP919,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,89.0,75.6,0.0,Pad,CHG_GATE,Check probe access
+TP920,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,91.8,75.6,0.0,Pad,GND,Check probe access
+TP921,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,32.0,69.4,0.0,Pad,CHG_BAT,Check probe access
+TP922,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,34.8,69.4,0.0,Pad,BAT_BUS,Check probe access
+TP923,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,52.3,78.8,0.0,Pad,CHG_nCE,Check probe access
+TP924,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,55.1,78.8,0.0,Pad,GND,Check probe access
+TP925,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,33.5,60.95,0.0,Pad,VM,Check probe access
+TP926,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,36.3,60.95,0.0,Pad,GND,Check probe access
+TP927,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,39.65,18.55,0.0,Pad,PI_5V,Check probe access
+TP928,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,42.45,18.55,0.0,Pad,GND,Check probe access
+TP929,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,37.5,39.0,0.0,Pad,V5,Check probe access
+TP930,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,40.3,39.0,0.0,Pad,GND,Check probe access
+TP931,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,40.0,47.0,0.0,Pad,3V3,Check probe access
+TP932,PAD,,TestPoint:TestPoint_Pad_D1.0mm,Top,42.8,47.0,0.0,Pad,GND,Check probe access
+U101,LTC4365ITS8#TRMPBF,LTC4365ITS8#TRMPBF,Package_TO_SOT_SMD:TSOT-23-8,Top,23.0,25.0775,0.0,Fit,,KiCad library
+U102,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,12.0,65.0875,0.0,Fit,,KiCad library
+U103,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,18.0,65.0875,0.0,Fit,,KiCad library
+U201,TPD4E05U06DQAR,TPD4E05U06DQAR,AMIR_Study:DQA0010A,Top,61.0,85.1,90.0,Fit,,Draft lands
+U202,TPS70933DBVR,TPS70933DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,70.0,89.0875,0.0,Fit,,KiCad library
+U203,TUSB320LAIRWBR,TUSB320LAIRWBR,AMIR_Study:RWB0012A,Top,65.5,84.5,0.0,Fit,,Draft lands
+U204,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,75.0,85.0875,0.0,Fit,,KiCad library
+U205,TPS259472LRPWR,TPS259472LRPWR,AMIR_Study:RPW0010A,Top,55.0,83.0,0.0,Fit,,Draft lands
+U206,BQ25886RGER,BQ25886RGER,Package_DFN_QFN:Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,Top,47.0,80.0,180.0,Fit,,KiCad library
+U207,LM393LVDR,LM393LVDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Top,60.9,74.5675,0.0,Fit,,KiCad library
+U208,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,75.0,90.0875,0.0,Fit,,KiCad library
+U301,TPS56837RPAR,TPS56837RPAR,AMIR_Study:RPA0010A,Top,13.0,38.6,90.0,Fit,,Draft lands
+U302,TPS56837RPAR,TPS56837RPAR,AMIR_Study:RPA0010A,Top,13.0,54.0,90.0,Fit,,Draft lands
+U303,TLV75533PDBVR,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,Top,42.0,35.0875,0.0,Fit,,KiCad library
+U304,TPS259481AYWPR,TPS259481AYWPR,AMIR_Study:YWP0012A,Top,45.9,17.4,0.0,Fit,,Draft lands
+U305,TPS70933DBVR,TPS70933DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,93.0,12.5875,0.0,Fit,,KiCad library
+U306,TLV3201AIDBVR,TLV3201AIDBVR,Package_TO_SOT_SMD:SOT-23-5,Top,86.0,12.0875,0.0,Fit,,KiCad library
+U307,TLV431BIDBZR,TLV431BIDBZR,Package_TO_SOT_SMD:SOT-23,Top,83.5,6.0,0.0,Fit,,KiCad library
+U308,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,73.0,17.0875,0.0,Fit,,KiCad library
+U309,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,62.5,16.7875,0.0,Fit,,KiCad library
+U401,STM32F411RET6,STM32F411RET6,Package_QFP:LQFP-64_10x10mm_P0.5mm,Top,64.0,42.5,0.0,Fit,,KiCad library
+U402,TPS3808G33DBVR,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,52.5,36.0875,0.0,Fit,,KiCad library
+U501,DRV8243HQRXYRQ1,DRV8243HQRXYRQ1,AMIR_Study:RXY0014A,Top,7.0,16.0,180.0,Fit,,Draft lands
+U502,DRV8243HQRXYRQ1,DRV8243HQRXYRQ1,AMIR_Study:RXY0014A,Top,129.0,16.0,180.0,Fit,,Draft lands
+U503,DRV8243HQRXYRQ1,DRV8243HQRXYRQ1,AMIR_Study:RXY0014A,Top,7.0,80.0,0.0,Fit,,Draft lands
+U504,DRV8243HQRXYRQ1,DRV8243HQRXYRQ1,AMIR_Study:RXY0014A,Top,129.0,80.0,0.0,Fit,,Draft lands
+U505,74LVC541APW,"74LVC541APW,118",Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,Top,48.1875,43.0,0.0,Fit,,KiCad library
+U601,SN74LVC2G125DCUR,SN74LVC2G125DCUR,AMIR_Study:DCU0008A,Top,96.0,29.0,0.0,Fit,,Draft lands
+U602,LSM6DSOTR,LSM6DSOTR,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,Top,77.0675,46.1125,0.0,Fit,,KiCad library
+U603,SN74LVC2G125DCUR,SN74LVC2G125DCUR,AMIR_Study:DCU0008A,Top,85.0,29.0,0.0,Fit,,Draft lands
+U604,TPS259470ARPWR,TPS259470ARPWR,AMIR_Study:RPW0010A,Top,123.0,48.0,0.0,Fit,,Draft lands
+U701,STWD100NXWY3F,STWD100NXWY3F,Package_TO_SOT_SMD:SOT-23-5,Top,79.5,40.0875,0.0,Fit,,KiCad library
+U702,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,85.0,43.0875,0.0,Fit,,KiCad library
+U703,SN74HCS08PWR,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Top,86.0,35.0825,0.0,Fit,,KiCad library
+U704,SN74HCS08PWR,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Top,95.0,35.0825,0.0,Fit,,KiCad library
+U705,SN74HCS08PWR,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Top,104.0,35.0825,0.0,Fit,,KiCad library
+U706,SN74LVC1G74DCTR,SN74LVC1G74DCTR,AMIR_Study:DCT0008A,Top,86.0,49.0,0.0,Fit,,Draft lands
+U801,TPS3808G33DBVR,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,111.0,66.0875,0.0,Fit,,KiCad library
+U802,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,21.0,71.0875,0.0,Fit,,KiCad library
+U803,SN74HCS08PWR,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Top,71.0,77.0825,0.0,Fit,,KiCad library
+U804,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,66.0,69.5875,0.0,Fit,,KiCad library
+U805,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,94.0,63.0875,0.0,Fit,,KiCad library
+U806,SN74HCS08PWR,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Top,81.0,77.0825,0.0,Fit,,KiCad library
+U807,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,108.0,75.0875,0.0,Fit,,KiCad library
+U808,SN74LVC1G74DCTR,SN74LVC1G74DCTR,AMIR_Study:DCT0008A,Top,105.5,67.0,0.0,Fit,,Draft lands
+U809,TPS3808G33DBVR,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,119.0,66.0875,0.0,Fit,,KiCad library
+U901,TPS56837RPAR,TPS56837RPAR,AMIR_Study:RPA0010A,Top,111.5,35.0,90.0,Fit,,Draft lands
+U902,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,128.0,55.0875,0.0,Fit,,KiCad library
+U903,SN74LVC1G14DBVR,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,Top,109.0,50.0875,0.0,Fit,,KiCad library
+U904,SN74HCS08PWR,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Top,115.0,55.5825,0.0,Fit,,KiCad library
+U905,SN74LVC2G125DCUR,SN74LVC2G125DCUR,AMIR_Study:DCU0008A,Top,114.0,46.0,0.0,Fit,,Draft lands

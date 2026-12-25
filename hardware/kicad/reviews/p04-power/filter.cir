@@ -1,0 +1,17 @@
+P0.4 passive switch-node to feedback response only, no controller
+.param local=44u rbank=64.65m cbank=2400u
+Vsw sw 0 AC 1
+Rdcr sw x 15m
+L1001 x vm 4.7u
+Clocal vm 0 {local}
+Rbank vm bank {rbank}
+Cbank bank 0 {cbank}
+R1009 vm 0 1k
+Rmotor vm 0 3
+Rtop vm fb 88.3k
+C1008 vm fb 100p
+R1007 fb 0 10k
+.ac dec 200 100 250k
+.meas ac gain find vdb(fb) at=10k
+.meas ac phase find vp(fb) at=10k
+.end

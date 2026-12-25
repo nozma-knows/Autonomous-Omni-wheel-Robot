@@ -1,0 +1,621 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6f1aab34-e855-4608-bbbc-1b1f76f27d3d")
+	(paper "A3")
+	(title_block
+		(title "AMIR   /   System overview")
+		(rev "A.3")
+		(company "PHASE 7     /     ENGINEERING DRAFT")
+		(comment 1 "UNRELEASED    -    NO POWER OR FABRICATION")
+	)
+	(lib_symbols)
+	(text "STM32F411, reset, local decoupling, SWD and heartbeat"
+		(exclude_from_sim no)
+		(at 127 123.19 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "02d9c3d8-d084-43a3-9269-3e4634b25c37")
+	)
+	(text "REV A.3     +     SIMPLIFIED POWER     /     PHASE 7"
+		(exclude_from_sim no)
+		(at 21.59 31.75 0)
+		(effects
+			(font
+				(size 1.67 1.67)
+			)
+			(justify left)
+		)
+		(uuid "19b9dddf-5425-44d6-b436-edc36cabd0ad")
+	)
+	(text "Fused 2S input, pass MOSFETs, switch loops and monitoring"
+		(exclude_from_sim no)
+		(at 127 66.04 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "30c1402b-c556-430b-a638-3c700579e588")
+	)
+	(text "Supply checks, independent watchdog, fault tree and arm latch"
+		(exclude_from_sim no)
+		(at 127 180.34 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "41bce307-7a3b-40af-a557-dbf49eb397ce")
+	)
+	(text "AMIR     /     MOTION & POWER"
+		(exclude_from_sim no)
+		(at 21.59 21.59 0)
+		(effects
+			(font
+				(size 3.05 3.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "45a645de-442c-4655-90c1-2c6a616be7cb")
+	)
+	(text "USB-powered source and pack checks, temperature limits and charge permission"
+		(exclude_from_sim no)
+		(at 127 199.39 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "7d7dfadb-8f4c-4e0c-ba69-e7a94c1754f2")
+	)
+	(text "Switchable bucks, protected Pi supply and active brake with load check"
+		(exclude_from_sim no)
+		(at 127 104.14 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "91461aee-8f8c-40c1-bdd4-84427943bfec")
+	)
+	(text "Leave J901 through J905 OPEN. R803 and R814 DNP. See 09 for service points. Verify pack, brake and A1 harness before release."
+		(exclude_from_sim no)
+		(at 21.59 242.57 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "922190fe-32ed-46b6-8439-0f7e47428590")
+	)
+	(text "01    Sheet index     /     open each block to inspect the circuit"
+		(exclude_from_sim no)
+		(at 21.59 46.99 0)
+		(effects
+			(font
+				(size 1.73 1.73)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "969e4a1d-77a6-4210-8768-c4d2829f9445")
+	)
+	(text "Type-C detection, input protection, boost charger and temperature limits"
+		(exclude_from_sim no)
+		(at 127 85.09 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "97b22922-61aa-4ac3-804a-53b1362ef0b7")
+	)
+	(text "Four independent PH/EN bridges, current taps and quadrature inputs"
+		(exclude_from_sim no)
+		(at 127 142.24 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "b65a4f3e-1338-4478-a616-fa5b78f05353")
+	)
+	(text "Raspberry Pi 4B, direct A1 serial boundary and onboard IMU"
+		(exclude_from_sim no)
+		(at 127 161.29 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "b7a4d5b9-f0d5-4828-ae08-91e62c2e16f3")
+	)
+	(text "Default-off supplies, service headers, scanner regulation, spin inhibit and probe map"
+		(exclude_from_sim no)
+		(at 127 218.44 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "ca04abdf-7c21-4f08-8b6a-e112858099b3")
+	)
+	(text "02    Review status     /     no fabrication or powered tests"
+		(exclude_from_sim no)
+		(at 21.59 228.6 0)
+		(effects
+			(font
+				(size 1.73 1.73)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d3f44399-264f-4698-a386-99bf6c6e3587")
+	)
+	(text "Global labels join sheets. Plain labels stay on their sheet. GND is common. Component fields carry candidate MPN and JLCPCB codes."
+		(exclude_from_sim no)
+		(at 21.59 252.73 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "dea93a1e-1844-42f8-a0eb-662296f05afe")
+	)
+	(polyline
+		(pts
+			(xy 21.59 50.8) (xy 392.43 50.8)
+		)
+		(stroke
+			(width 0.32)
+			(type default)
+		)
+		(uuid "8fbf1589-4c2e-4032-9728-4029a7a3101f")
+	)
+	(polyline
+		(pts
+			(xy 21.59 232.41) (xy 389.89 232.41)
+		)
+		(stroke
+			(width 0.32)
+			(type default)
+		)
+		(uuid "eb298d97-ef63-43a0-bf99-41ad67cf5040")
+	)
+	(sheet
+		(at 22.86 193.04)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0bf150c8-5c14-4845-ae9d-f6866af1e02b")
+		(property "Sheetname" "08  Charge interlocks"
+			(at 25.4 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "charge-enable.kicad_sch"
+			(at 25.4 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 135.89)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "643f6b0c-5fcb-45c3-a72d-de73c58c3270")
+		(property "Sheetname" "05  Wheel interfaces"
+			(at 25.4 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "wheels.kicad_sch"
+			(at 25.4 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 173.99)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6afaf399-5bc1-4aa5-8527-670b20dc5483")
+		(property "Sheetname" "07  Drive interlocks"
+			(at 25.4 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "safety.kicad_sch"
+			(at 25.4 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 97.79)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7b416914-3f3c-44a6-8c10-c1308b588dcc")
+		(property "Sheetname" "03  Power conversion"
+			(at 25.4 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "supplies.kicad_sch"
+			(at 25.4 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 59.69)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "80e8a9d2-055d-4ab4-9a7e-d6d1f88e8972")
+		(property "Sheetname" "01  Battery protection"
+			(at 25.4 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "battery.kicad_sch"
+			(at 25.4 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 116.84)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "964da98f-78a7-483d-9274-5d9936f262a8")
+		(property "Sheetname" "04  Motion controller"
+			(at 25.4 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "controller.kicad_sch"
+			(at 25.4 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 212.09)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9e04d170-3f45-451f-878f-a78c97264446")
+		(property "Sheetname" "09  Development and scanner"
+			(at 25.4 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "development.kicad_sch"
+			(at 25.4 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 154.94)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c995b966-d1fc-48d6-b341-31abc67294d3")
+		(property "Sheetname" "06  Pi and sensors"
+			(at 25.4 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "interfaces.kicad_sch"
+			(at 25.4 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 78.74)
+		(size 91.44 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f31b94b9-2580-40f9-92f6-e4f969d2ba1a")
+		(property "Sheetname" "02  USB-C charging"
+			(at 25.4 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.55 1.55)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "charging.kicad_sch"
+			(at 25.4 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "AMIR-Rev-A3"
+				(path "/6f1aab34-e855-4608-bbbc-1b1f76f27d3d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
