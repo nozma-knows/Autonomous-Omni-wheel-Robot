@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "filename": "AMIR-Rev-A2-Layout.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "6e3e4fe3-599c-486c-a4b4-d9c6a8fb941f",
+      "Root"
+    ],
+    [
+      "3ef8d663-d476-48f4-aa7f-46271d610694",
+      "01  Battery protection"
+    ],
+    [
+      "fd02291a-03f2-4e84-8005-6358da60bed1",
+      "02  USB-C charging"
+    ],
+    [
+      "db52cef2-ded2-48ab-8243-26cd55df2d12",
+      "03  Power conversion"
+    ],
+    [
+      "0ec8b96f-e701-491b-979d-a7624a6516bc",
+      "04  Motion controller"
+    ],
+    [
+      "02317169-2a8f-4764-9b75-30616bb20ffa",
+      "05  Wheel interfaces"
+    ],
+    [
+      "5abff2a6-9b45-4822-97c7-c0e197a1544f",
+      "06  Pi and sensors"
+    ],
+    [
+      "d8589553-6d61-4e52-a654-ddbca79a941f",
+      "07  Drive interlocks"
+    ],
+    [
+      "98ff10eb-d90e-4702-9916-8e4054f9f1bc",
+      "08  Charge interlocks"
+    ],
+    [
+      "051e0c9d-23e9-4f2c-9978-c30bd5dc1748",
+      "09  Development and scanner"
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+P0.4 forced net current into motor rail, independent of coast model
+.param amps=4.6 width=400u local=44u rbank=64.65m cbank=2400u
+Ireturn 0 vm PULSE(0 {amps} 10u 100n 100n {width} 5m)
+Clocal vm 0 {local} IC=6.0312
+Rbank vm bank {rbank}
+Cbank bank 0 {cbank} IC=6.0312
+R1009 vm 0 1k
+.tran 200n 1.2m 0 200n UIC
+.meas tran peak MAX v(vm)
+.end

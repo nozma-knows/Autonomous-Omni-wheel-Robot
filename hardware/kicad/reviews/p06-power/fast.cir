@@ -1,0 +1,39 @@
+P0.6 reference-biased OVLO, Pi defaults. Local TI SBOM859C model required.
+.include tlv1701.lib
+.param start=5.1045 slope=5000 top=3300 vos=0 cap=10p load=100 cout=23u delay=1u
+Vsys sys 0 7.4
+Vraw raw 0 PWL(0 {start} 5u {start} {5u+(5.9-start)/slope} 5.9)
+Vref ref 0 5
+Vpg pg_bad 0 0
+R1101 ref trip 1k
+R1102 raw sense {top}
+R1103 sense 0 75k
+Voffset threshold trip {vos}
+Xcmp sense threshold sys 0 sink TLV1701
+R808 ref en 10k
+R809 en 0 3300
+Sgood en 0 pg_bad 0 pg
+.model pg sw(ron=40 roff=1e10 vt=0.5)
+R810 ref ov 10k
+R811 ov 0 3600
+R812 ov sink 1650
+Cpin ov 0 {cap}
+Ctrace sink 0 {cap}
+* First opening only. EN allowed above 1.23 V. OVLO late 1.23 V.
+Bok in 0 V={2*(v(ov)<1.23)}
+Rin in t 50
+Tdelay t 0 permit 0 z0=50 td={delay}
+Rend permit 0 50
+Bgate gate 0 V={min(v(permit),v(en)>1.23)}
+Sfuse raw out gate 0 fuse
+.model fuse sw(ron=0.0122 roff=1e9 vt=0.5)
+Cout out 0 {cout}
+Rload out 0 {load}
+.tran 20n {10u+(5.51-start)/slope} 0 20n
+.meas tran inhibited find v(raw) when v(ov)=1.23 rise=1
+.meas tran opened find v(raw) when v(gate)=0.5 fall=1
+.meas tran at_ov find v(out) when v(ov)=1.23 rise=1
+.meas tran peak max v(out)
+.meas tran low min v(ov)
+.meas tran high max v(ov)
+.end

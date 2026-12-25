@@ -1,0 +1,26 @@
+P0.4 coincident coast and converter load release, single event
+* Aggregate four identical motors. EMF opposes positive winding current.
+* 00 coast. Two body diodes conduct until initial current decays.
+* Assume constant speed during decay, |EMF| below VM. No reverse drive.
+.param lm=200u rm=2.2 emf=0 current=0.709 local=44u
+.param rbank=64.65m cbank=2400u
+Vemf 0 m {emf}
+Lwind m w {lm/4} IC={4*current}
+Rwind w f {rm/4}
+Dpair f vm body
+.model body d(is=1n n=2.2 rs=0.06)
+* One final 2 us high-side interval at 8.4 V followed by freewheel.
+* One-way catch diode avoids taking any credit for converter sinking.
+Vsw sw 0 PWL(0 8.4 2u 8.4 2.01u 0)
+Dcatch sw c ideal
+.model ideal d(is=1n n=0.1 rs=0.001)
+L1001 c vm 4.7u IC={4*current}
+Clocal vm 0 {local} IC=6.0312
+Rbank vm bank {rbank}
+Cbank bank 0 {cbank} IC=6.0312
+R1009 vm 0 1k
+.options method=gear
+.tran 50n 600u 0 50n UIC
+.meas tran peak MAX v(vm)
+.meas tran tail FIND i(Lwind) at=590u
+.end

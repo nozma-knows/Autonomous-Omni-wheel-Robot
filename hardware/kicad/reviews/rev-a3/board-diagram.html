@@ -1,0 +1,150 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>AMIR · Controller block diagram</title><style>body{margin:0}#amir-map{max-width:940px;margin:auto}</style></head><body>
+<div id="amir-map">
+<style>
+#amir-map{--p:var(--viz-series-1,var(--chart-1,light-dark(#165cbe,#90bdff)));--s:var(--viz-series-2,var(--chart-2,light-dark(#007c70,#68d8ba)));--v:var(--viz-series-3,var(--chart-3,light-dark(#a35806,#ffbc62)));--fg:var(--foreground,CanvasText);--bg:var(--background,Canvas);--sub:var(--muted-foreground,GrayText);--line:var(--border,color-mix(in srgb,var(--fg) 18%,transparent));color:var(--fg);font:14px/1.4 var(--font-sans,system-ui);container-type:inline-size;font-variant-numeric:tabular-nums}
+#amir-map *{box-sizing:border-box}
+#amir-map h2,#amir-map h3{font-weight:600;line-height:1.3;margin:0}
+#amir-map h2{font-size:17px}
+#amir-map h3{font-size:15px}
+#amir-map .legend,#amir-map .top,#amir-map .pair{display:flex;flex-wrap:wrap;align-items:center;gap:5px 14px}
+#amir-map .top,#amir-map .pair{justify-content:space-between}
+#amir-map .legend{font-size:12px;margin:10px 0 0}
+#amir-map .legend span{display:inline-flex;align-items:center;gap:6px}
+#amir-map .legend i{width:21px;border-top:2px solid var(--p)}
+#amir-map .legend .signal{border-color:var(--s);border-top-style:dashed}
+#amir-map .legend .safe{border-color:var(--v);border-top-style:dotted}
+#amir-map select{font:inherit;background:var(--bg);color:inherit;border:1px solid var(--line);border-radius:7px;max-width:100%;padding:5px 6px;font-size:13px}
+#amir-map .circuit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(18px,6cqw,50px);row-gap:54px;position:relative;padding:48px 15px 48px 0}
+#amir-map .paths{position:absolute;width:100%;height:100%;left:0;top:0;pointer-events:none;overflow:visible}
+#amir-map .chip{--ink:var(--p);font:inherit;text-align:left;padding:10px 11px;position:relative;color:inherit;background:color-mix(in srgb,var(--ink) 5%,var(--bg));border:1px solid color-mix(in srgb,var(--ink) 42%,var(--bg));border-radius:var(--radius,9px);display:flex;flex-direction:column;justify-content:space-between;gap:4px;min-width:0;cursor:var(--cursor-interaction,pointer)}
+#amir-map .chip.signal{--ink:var(--s)}
+#amir-map .chip.safe{--ink:var(--v)}
+#amir-map .chip:hover{background:color-mix(in srgb,var(--ink) 10%,var(--bg))}
+#amir-map .chip[aria-pressed=true]{box-shadow:inset 0 0 0 1.5px var(--ink);border-color:var(--ink);background:color-mix(in srgb,var(--ink) 12%,var(--bg))}
+#amir-map .chip[aria-pressed=true] .ix:before{content:'✓ ';font-weight:700}
+#amir-map .chip strong{font-size:14px;line-height:1.2;font-weight:630}
+#amir-map .chip .key{font:12px/1.3 var(--font-mono,ui-monospace,monospace);overflow-wrap:anywhere}
+#amir-map .chip .index{display:flex;align-items:center;justify-content:space-between;gap:1px;font-size:12px;color:color-mix(in srgb,var(--ink) 75%,var(--fg));font-weight:600}
+#amir-map .chip .ix{font-size:11px;letter-spacing:.06em}
+#amir-map .chip em{font-style:normal}
+#amir-map .note,#amir-map .minor{font-size:12px;color:color-mix(in srgb,var(--fg) 34%,var(--sub))}
+#amir-map .focus{padding:14px 0 9px;border-block:1px solid var(--line)}
+#amir-map .explain{margin:6px 0 8px;font-size:13px;line-height:1.5}
+#amir-map .list{display:grid;gap:6px;margin:10px 0}
+#amir-map .ic{display:grid;grid-template-columns:1fr 1.55fr;gap:10px;font-size:13px;align-items:baseline}
+#amir-map .ic b{font:500 12px/1.5 var(--font-mono,ui-monospace,monospace);overflow-wrap:anywhere}
+#amir-map .ic small{display:block;font-size:11px;color:color-mix(in srgb,var(--fg) 34%,var(--sub))}
+#amir-map .links{font-size:12px;margin:7px 0}
+#amir-map .stat{font-size:12px;font-weight:550}
+#amir-map .summary{margin-top:12px;display:grid;grid-template-columns:minmax(92px,1fr) repeat(4,minmax(0,1fr));gap:6px;text-align:right;font-size:13px}
+#amir-map .summary span:nth-child(5n+1){text-align:left;font-weight:600}
+#amir-map .summary .label{font-size:12px;color:color-mix(in srgb,var(--fg) 34%,var(--sub))}
+#amir-map .note{margin-top:10px}
+@container(max-width:545px){
+#amir-map .circuit{column-gap:21px;row-gap:44px;padding:42px 10px 43px 0}
+#amir-map .chip{padding:8px 5px;gap:6px}
+#amir-map .chip .index{font-size:11px}
+#amir-map .chip strong{font-size:12px;overflow-wrap:anywhere}
+#amir-map .chip .key{font-size:11px}
+#amir-map .chip .ix{font-size:10px;letter-spacing:0}
+#amir-map .chip[aria-pressed=true] .ix:before{content:''}
+#amir-map .legend{gap:4px 11px}
+#amir-map .legend span{gap:4px}
+#amir-map .legend i{width:14px}
+#amir-map .summary{grid-template-columns:1.5fr .85fr .95fr 1.25fr .7fr;gap:5px;font-size:12px}
+#amir-map .summary .label{font-size:11px}
+#amir-map .ic{grid-template-columns:1fr 1.27fr;font-size:12px}
+}
+@container(max-width:370px){#amir-map .chip .ix{display:none}#amir-map .chip[aria-pressed=true] .index:after{content:'✓'}#amir-map .chip .key{font-size:11px;letter-spacing:-.3px}}
+@media print{#amir-map .circuit,#amir-map .focus{break-inside:avoid}#amir-map .top select{display:none}#amir-map .appendix{display:block!important}#amir-map .focus{display:none}#amir-map .appendix .focus{display:block}}
+</style>
+<div class="top"><h2>AMIR controller · Rev A.2</h2><select aria-label="Component count shown on each block"><option value="0">51 ICs</option><option value="1">95 parts excluding passives</option><option value="2">397 fitted parts</option></select></div>
+<div class="legend"><span><i></i>Power</span><span><i class="signal"></i>Data &amp; control</span><span><i class="safe"></i>Interlock</span><span class="minor">Select a block for its ICs</span></div>
+<div class="circuit" role="group" aria-label="Board signal and power paths. Select a subsystem to inspect its components."><svg class="paths" aria-hidden="true"></svg></div>
+<div class="focus" aria-live="polite"></div>
+<div class="summary"></div>
+<div class="note">ICs include protection arrays and voltage references. Discrete semiconductors include 12 transistors and 8 diodes or LEDs. The 24 connectors include service headers. Passive counts include resistors, capacitors, inductors and the ferrite bead.</div>
+<div class="note">Main paths only. Numbers 01–09 match the schematic sheets. The Pi, battery, LiDAR, brake resistor, motors and encoders are external. Charging remains disabled. Rev A.3 is a proposal.</div>
+<div class="appendix" hidden></div>
+<script type="application/json" id="amir-parts">{"1":{"name":"Battery path","key":"LTC4365","long":"Battery protection and switches","group":"power","count":[3,11,36],"purpose":"The protected pack feeds the robot through two power transistors. The master switch disconnects operating loads. The separate drive cutoff can stop propulsion while leaving the Pi on.","extra":"J101 accepts the fused pack. J102 and J103 connect to external switches. Q101 and Q102 switch battery current. Q103 and Q104 gate the voltage measurement.","ics":[["LTC4365ITS8#TRMPBF",["U101"],"Controls two transistors to block reverse polarity and out-of-range battery voltage."],["TPS3808G01DBVR",["U102","U103"],"Check low battery voltage and the motor cutoff separately."]],"pieces":"4 transistors · 1 diode or LED · 3 connectors · 20 resistors · 5 capacitors"},"2":{"name":"USB-C charger","key":"BQ25886","long":"USB-C input and two-cell charger","group":"power","count":[8,11,55],"purpose":"A 5 V USB-C supply cannot directly charge two lithium-ion cells in series. The charger raises the voltage and controls charge current. The interlocks on sheet 08 must first allow it.","extra":"J201 is the charging port. J202 takes the pack temperature sensor. D201 is the amber status light. Charging remains locked out.","ics":[["BQ25886RGER",["U206"],"Boosts the USB input and manages charging of the two-cell pack."],["TUSB320LAIRWBR",["U203"],"Detects the current advertised by the USB-C source."],["TPS259472LRPWR",["U205"],"Limits input current and disconnects the charger on fault."],["LM393LVDR",["U207"],"Checks that the battery temperature signal is within the allowed window."],["TPD4E05U06DQAR",["U201"],"Protects USB signal pins against static discharge."],["TPS70933DBVR",["U202"],"Supplies 3.3 V to the charge logic with the robot off."],["SN74LVC1G14DBVR",["U204","U208"],"Condition the two USB current indicators for the interlocks."]],"pieces":"1 diode or LED · 2 connectors · 23 resistors · 20 capacitors · 1 inductor"},"3":{"name":"Power & brake","key":"TPS56837","long":"Power conversion and braking energy","group":"power","count":[9,12,77],"purpose":"The Pi and motors need different voltages. When the wheels slow down, the motors can return energy to the supply. A separate circuit diverts excess energy into an external resistor.","extra":"Q301 switches the brake load at J301. D301 limits voltage spikes. The brake load and Pi power margins still need bench validation.","ics":[["TPS56837RPAR",["U301","U302"],"Produce the roughly 5.1 V logic and 5.9 V motor supplies."],["TLV75533PDBVR",["U303"],"Supplies 3.3 V to the microcontroller and logic."],["TPS259481AYWPR",["U304"],"Limits current and blocks reverse flow on the Pi feed."],["TPS70933DBVR",["U305"],"Powers the brake circuit from the motor rail."],["TLV3201AIDBVR",["U306"],"Detects a rise in motor supply voltage."],["TLV431BIDBZR",["U307"],"Sets the voltage reference for that comparison."],["SN74LVC1G14DBVR",["U308"],"Drives the brake transistor through a resistor."],["TPS3808G01DBVR",["U309"],"Checks for the external brake load when arming."]],"pieces":"1 transistor · 1 diode or LED · 1 connector · 33 resistors · 30 capacitors · 2 inductors"},"4":{"name":"Motion MCU","key":"STM32F411","long":"Real-time motion controller","group":"signal","count":[2,3,21],"purpose":"The Pi plans where to go. The STM32 turns that command into four wheel speeds, counts encoder pulses and reports motion and faults back to the Pi.","extra":"D401 indicates controller status. The programming header and serial debug port are on sheet 09.","ics":[["STM32F411RET6",["U401"],"Runs the wheel control loops, measures motor current and commands LiDAR spin."],["TPS3808G33DBVR",["U402"],"Holds the controller in reset when its 3.3 V supply is too low."]],"pieces":"1 diode or LED · 8 resistors · 10 capacitors"},"5":{"name":"Wheel drives","key":"DRV8243H ×4","long":"Four motors and four encoders","group":"signal","count":[5,13,70],"purpose":"Each wheel needs its own speed, direction, current limit and fault signal. Each encoder sends two pulse signals back to the STM32 so it can measure speed and direction.","extra":"J501–J508 connect four motors and four encoder harnesses. One buffer handles all eight encoder signals.","ics":[["DRV8243HQRXYRQ1",["U501","U502","U503","U504"],"Each H-bridge drives one motor in either direction and reports current and faults."],["74LVC541APW,118",["U505"],"Translates the eight 5 V encoder signals to 3.3 V logic."]],"pieces":"8 connectors · 44 resistors · 13 capacitors"},"6":{"name":"Pi & IMU","key":"LSM6DSO","long":"Pi interface, motion sensor and LiDAR link","group":"signal","count":[4,6,33],"purpose":"The Pi runs ROS 2 and SLAM. It talks to the motion controller and LiDAR on separate serial links. The onboard motion sensor sends acceleration and rotation measurements to the STM32.","extra":"J601 is the 40-pin Pi connection. Q601 checks for Pi power. FB601 filters the LiDAR core supply.","ics":[["LSM6DSOTR",["U602"],"Measures acceleration and rotation on three axes each."],["SN74LVC2G125DCUR",["U601","U603"],"Buffer the Pi’s LiDAR and motion-controller serial links."],["TPS259470ARPWR",["U604"],"Protects and switches the LiDAR supply generated on sheet 09."]],"pieces":"1 transistor · 1 connector · 17 resistors · 9 capacitors · 1 ferrite bead"},"7":{"name":"Drive safety","key":"STWD100","long":"Drive interlocks and watchdog","group":"safe","count":[6,8,18],"purpose":"If the STM32 stops sending its heartbeat, a motor faults or USB power appears, the logic clears drive permission. Clearing a fault still requires a fresh arm command.","extra":"Q701 detects USB power. Q702 controls the hardware disable line shared by the four motor drivers.","ics":[["STWD100NXWY3F",["U701"],"Monitors the controller heartbeat independently of software."],["SN74LVC1G14DBVR",["U702"],"Converts the USB detection signal for the STM32."],["SN74HCS08PWR",["U703","U704","U705"],"Combine fault, supply, reset, watchdog, USB and arming conditions."],["SN74LVC1G74DCTR",["U706"],"Remembers whether the robot is armed until a fault clears the latch."]],"pieces":"2 transistors · 4 resistors · 6 capacitors"},"8":{"name":"Charge safety","key":"TPS3808 ×4","long":"Charging interlocks and status","group":"safe","count":[9,17,40],"purpose":"These circuits run from USB with the Pi and motor controller switched off. They check the power source, pack contacts and charger conditions before allowing charge current.","extra":"J801 connects the master-off and pack-seated switches. Q802 controls charging. D804 is the green indicator. R803 and R814 stay unpopulated.","ics":[["TPS3808G33DBVR",["U801","U809"],"Time the USB qualification and green indicator separately."],["TPS3808G01DBVR",["U802","U804"],"Monitor pack voltage and the charger’s internal supply."],["SN74HCS08PWR",["U803","U806"],"Combine source, pack, temperature and switch conditions."],["SN74LVC1G14DBVR",["U805","U807"],"Condition power-good and charging status signals."],["SN74LVC1G74DCTR",["U808"],"Records whether charging has actually started."]],"pieces":"3 transistors · 4 diodes or LEDs · 1 connector · 12 resistors · 11 capacitors"},"9":{"name":"LiDAR & test","key":"TPS56837","long":"Scanner power, spin control and debug","group":"signal","count":[5,14,47],"purpose":"The scanner has a dedicated regulator. Its serial data passes directly to the Pi via sheet 06. The STM32 controls spin, with hardware checks that block it during reset or loss of the heartbeat.","extra":"J901–J905 enable individual functions during testing. J906 takes the A1 harness. J907 and J908 provide programming and debug access.","ics":[["TPS56837RPAR",["U901"],"Converts switched battery power into a dedicated LiDAR supply."],["TPS3808G01DBVR",["U902"],"Checks voltage after the scanner power switch and filter."],["SN74LVC1G14DBVR",["U903"],"Conditions the Pi power indication."],["SN74HCS08PWR",["U904"],"Checks scanner communication, spin permission and the brake-load arm condition."],["SN74LVC2G125DCUR",["U905"],"Buffers the spin command and defaults to off when disabled."]],"pieces":"1 transistor · 8 connectors · 20 resistors · 12 capacitors · 1 inductor"}}</script>
+<script>
+(()=>{
+const root=document.getElementById('amir-map'),get=q=>root.querySelector(q),map=get('.circuit'),svg=get('.paths'),sel=get('select'),a=JSON.parse(get('#amir-parts').textContent);
+const view=[8,2,1,7,5,3,6,4,9],nodes={};
+let current=5;
+for(const k of view){
+ const d=a[k],node=document.createElement('button');
+ node.type='button';node.className='chip cursor-interaction '+d.group;
+ node.innerHTML='<span class="index"><span class="ix">0'+k+'</span><em></em></span><strong>'+d.name+'</strong><span class="key">'+d.key+'</span>';
+ node.addEventListener('click',()=>{current=k;show();save()});map.appendChild(node);nodes[k]=node;
+}
+function detail(k){
+ const d=a[k],n=d.count;
+ return '<div class="pair"><h3>0'+k+' · '+d.long+'</h3><span class="stat">'+n[0]+' ICs · '+n[1]+' excluding passives · '+n[2]+' total</span></div><div class="explain">'+d.purpose+'</div><div class="list">'+d.ics.map(([mpn,refs,role])=>'<div class="ic"><div><b>'+refs.length+' × '+mpn+'</b><small>'+refs.join(' · ')+'</small></div><span>'+role+'</span></div>').join('')+'</div><div class="links">'+d.extra+'</div><div class="minor">'+d.pieces+'</div>';
+}
+function show(){
+ for(const k of view){
+  const q=a[k].count[+sel.value],n=nodes[k];
+  n.querySelector('em').textContent=q+(sel.value==='0'?' ICs':' parts');
+  n.setAttribute('aria-pressed',String(k===current));
+ }
+ get('.focus').innerHTML=detail(current);
+ requestAnimationFrame(draw);
+}
+function save(){
+ const api=window.openai;
+ if(api?.setWidgetState)api.setWidgetState({modelContent:{sheet:current,subsystem:a[current].long},privateContent:{count:sel.value}})?.catch(()=>{});
+}
+function restore(state){
+ if(view.includes(state?.modelContent?.sheet))current=state.modelContent.sheet;
+ if(['0','1','2'].includes(state?.privateContent?.count))sel.value=state.privateContent.count;
+ show();
+}
+sel.addEventListener('change',()=>{show();save()});
+window.addEventListener('openai:set_globals',e=>restore(e.detail?.globals?.widgetState));
+get('.appendix').innerHTML=[1,2,3,4,5,6,7,8,9].map(k=>'<div class="focus">'+detail(k)+'</div>').join('');
+get('.summary').innerHTML=['Board','ICs','Discrete','Connectors','Total¹','A.2',51,20,24,95,'A.3 trial',44,20,24,88].map((x,i)=>'<span class="'+(i<5?'label':'')+'">'+x+'</span>').join('');
+get('.note').prepend('¹ Excludes passives. ');
+function draw(){
+ const b=map.getBoundingClientRect(),w=b.width,h=b.height,tiny=w<546,points={};
+ for(const k of view){
+  const n=nodes[k].getBoundingClientRect(),x=n.left-b.left,y=n.top-b.top;
+  points[k]={x:x+n.width/2,y:y+n.height/2,l:x,r:x+n.width,t:y,b:y+n.height};
+ }
+ const [_,bat,chg,pwr,mcu,wh,pi,cut,qual,scan]=Array.from({length:10},(_,i)=>points[i]);
+ let s='';
+ for(const c of ['p','s','v'])s+='<defs><marker id="amir-head-'+c+'" orient="auto-start-reverse" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse"><path d="M1 1L7 4 1 7" fill="none" stroke="var(--'+c+')" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>';
+ function wire(c,list,both=false,head=true){
+  const d='M'+list.map(pair=>pair.join(' ')).join(' L'),len=c==='s'?'5 3':c==='v'?'2 3':'none',id='url(#amir-head-'+c+')';
+  s+='<path d="'+d+'" stroke="var(--'+c+')" stroke-width="1.6" stroke-dasharray="'+len+'" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="'+(head?id:'none')+'" marker-start="'+(both?id:'none')+'"/>';
+ }
+ function label(x,y,txt){s+='<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+(tiny?11:12)+'" fill="var(--fg)" stroke="var(--bg)" stroke-width="4" paint-order="stroke">'+txt+'</text>'}
+ function across(c,n,m,both){wire(c,[[n.r+3,n.y],[m.l-3,m.y]],both)}
+ const mid=(wh.t+chg.b)/2, low=(mcu.t+wh.b)/2;
+ across('v',qual,chg,true);across('p',chg,bat);across('v',cut,wh,true);
+ wire('p',[[pwr.l-3,pwr.y],[wh.r+3,wh.y]]);
+ across('s',pi,mcu,true);across('s',mcu,scan,false);
+ wire('p',[[chg.x,21],[chg.x,chg.t-4]]);label(chg.x,15,'USB-C · 5 V');
+ wire('p',[[bat.x,22],[bat.x,bat.t-4]],true);label(bat.x,15,'2S Li-ion');
+ wire('v',[[qual.x,21],[qual.x,qual.t-4]]);label(qual.x,15,tiny?'Pack switch':'Pack + switch contacts');
+ wire('p',[[bat.x,bat.b+3],[pwr.x,pwr.t-4]]);
+ label(bat.x,mid+4,tiny?'Switched':'Switched battery');
+ wire('p',[[bat.r-12,bat.b+3],[bat.r-12,bat.b+10],[w-2,bat.b+10],[w-2,scan.y],[scan.r+2,scan.y]]);
+ wire('v',[[chg.x,chg.b+3],[chg.x,mid],[cut.x,mid],[cut.x,cut.t-3]]);
+ label((chg.x+cut.x)/2,mid+4,tiny?'USB inhibit':'USB inhibits drive');
+ wire('s',[[mcu.x,mcu.t-3],[wh.x,wh.b+3]],true);
+ label(mcu.x,low+4,tiny?'Speed':'Speed / feedback');
+ const hx=mcu.l+(tiny?6:18);
+ wire('v',[[hx,mcu.t-3],[hx,low],[cut.x,low],[cut.x,cut.b+3]]);
+ label(cut.x,low+4,tiny?'Heartbeat':'Arm + heartbeat');
+ wire('p',[[pwr.x,pwr.b+3],[pwr.x,low],[mcu.r-(tiny?6:18),low],[mcu.r-(tiny?6:18),mcu.t-3]]);
+ label(pwr.x,low+4,tiny?'3.3 V':'3.3 V logic');
+ wire('s',[[pi.x,pi.b+3],[pi.x,h-22],[scan.x,h-22],[scan.x,scan.b+3]],true);
+ label(mcu.x,h-18,'LiDAR serial data');
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.innerHTML=s;
+}
+restore(window.openai?.widgetState);new ResizeObserver(draw).observe(map);
+})();
+</script>
+</div>
+</body></html>
