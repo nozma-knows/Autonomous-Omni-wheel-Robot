@@ -49,8 +49,12 @@
       "10   Wheel supply"
     ],
     [
-      "306f4291-5369-586a-9481-ae60feeebd6e",
-      "11   Voltage limits"
+      "dccb1377-4184-5496-b32c-669b3a695f69",
+      "11   Battery protection"
+    ],
+    [
+      "88920633-1996-5036-8c41-482f8f441fd2",
+      "12   USB-C and charger"
     ]
   ]
 }

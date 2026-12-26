@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "filename": "AMIR-P1.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "f2806d12-42fb-5d65-94e5-10a83b6d3b41",
+      "Root"
+    ],
+    [
+      "b15ca4e4-4995-52a9-b120-11ee5aeef0df",
+      "01   Controller and debug"
+    ],
+    [
+      "34e0ed15-652d-5f6c-905f-b70658078e48",
+      "02   Encoders and IMU"
+    ],
+    [
+      "bc1f91a0-46c0-5c94-a29a-744bcd4625ce",
+      "03   Drive permission"
+    ],
+    [
+      "e2a9808a-b306-54aa-bd7b-44b83e8eb83b",
+      "04   Dual motor drivers"
+    ],
+    [
+      "79261a2c-49ac-5a46-9fd7-8bad98da379f",
+      "05   Raspberry Pi 4B"
+    ],
+    [
+      "0e68b881-8091-5634-814d-903b561d19da",
+      "06   RPLIDAR A1M8"
+    ],
+    [
+      "1aa030ec-946c-54aa-934e-77533495f0a5",
+      "07   Power and cutoff"
+    ],
+    [
+      "eee5de3a-c19d-5186-ac24-6f73e4f0816b",
+      "08   Shared 5 V supply"
+    ],
+    [
+      "969a510b-f51f-5fe1-a9d9-edd295a52744",
+      "09   Branch protection"
+    ],
+    [
+      "df79d7f9-ab36-5060-b411-c2b4436d4aa3",
+      "10   USB-C charger"
+    ]
+  ]
+}

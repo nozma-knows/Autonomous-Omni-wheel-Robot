@@ -34,4 +34,7 @@ jobs:
             kicad/kicad:10.0.8@sha256:3f4a01786dfbe803a65f345c3342b765db9add913f5e9448f8356793714ddc34 \
             -ec 'python3 hardware/kicad/check_schematic.py
                  python3 hardware/kicad/check_rev_a1.py
-                 python3 hardware/kicad/check_rev_a2.py'
+                 python3 hardware/kicad/check_rev_a2.py
+                 python3 hardware/kicad/check_prototype.py
+                 python3 hardware/kicad/check_p1.py
+                 python3 hardware/check_power.py'

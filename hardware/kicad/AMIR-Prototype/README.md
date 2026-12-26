@@ -1,4 +1,4 @@
-# AMIR P0.5 · Motion, navigation and power
+# AMIR P0.9 · Motion, navigation, battery and charging
 
 [KiCad 10 project](AMIR-Prototype.kicad_pro) · [Root schematic](AMIR-Prototype.kicad_sch) · [Review PDF](AMIR-Prototype.pdf) · [Parts](../../controller-candidates.csv) · [System plan](../../controller-scope.md)
 
@@ -12,11 +12,21 @@
 | [04 Wheels](wheels.kicad_sch) | Two DRV8411APWPR drivers, four motor plugs and current outputs, VM-derived reference | Check ADC injection when logic is off, VREF on rapid VM collapse, startup torque, braking energy and shutdown through automatic retry. See [current estimates](../../battery-options.md#separate-charging-and-driving). |
 | [05 Raspberry Pi](pi.kicad_sch) | J501 follows J8 numbering. U501 connects UART3 to USART6. UART5 goes to sheet 06. | Confirm socket side, mounting height, current per contact, Pi voltage drop and power sequencing. |
 | [06 RPLIDAR A1M8](lidar.kicad_sch) | J601 crossover, filtered core branch, UART5 buffer and dedicated spin latch | Verify mating faces, voltage limits, control polarity, inhibit sources and current through the actual cable. |
-| [07 Distribution](distribution.kicad_sch) | Master loop, separate propulsion cutoff loop and switched voltage measurement | Upstream battery path and cutoff feedback absent. Check ADC injection and both switch ratings. |
+| [07 Distribution](distribution.kicad_sch) | Master loop, separate propulsion cutoff loop and switched voltage measurement | Pack positive disconnected. Cutoff feedback absent. Check ADC injection and both switch ratings. |
 | [08 Pi and logic](logic-power.kicad_sch) | Common V5_PROT for Pi, encoders and U102 | Check full-load drop, fault cutoff and retry. |
 | [09 Scanner](scanner-power.kicad_sch) | Separate A1_VCC for motor and filtered core | Check cable, spin-up, overvoltage and ripple. |
 | [10 Wheels](wheel-power.kicad_sch) | Dedicated buck after J702 with WH_EN held low | Damped bulk storage. Check loop stability, pulse limits and cutoff. |
-| [11 Voltage limits](rail-limits.kicad_sch) | Shared 5 V reference and two independent EN pull-downs | Verify trip spread, overshoot and retry with dummy loads. |
+| [11 Battery protection and balancing](pack.kicad_sch) | XT60, XH center tap, HY2120-CB, switches, shunt and BQ29200 passive balancer | Positive path open. Verify polarity protection, tap loss, cell balance and hot trip margin. |
+| [12 USB-C and charger](charging.kicad_sch) | Type-C sink detection, BQ25886, temperature connector and charge activity LED | Charge disabled. No battery connection. Check source, temperature, cell and master-off interlocks. |
+
+### Battery and USB-C
+
+**Do not connect a pack or USB.** See the [charging trial and electrical limits](../../battery-options.md#p08-charger-trial). The intended path is a fused main lead to the protected terminals, then separate feeds to the master switch and charger. The robot stays off during charging. No cable swap or hand-soldered links.
+
+- **Sheet 11** keeps cell negative (B_MINUS) separate from board GND. Only J1102.2 feeds the midpoint inputs of the protector and balancer. Q1101 and Q1102 share drains. B_PLUS feeds only the cell-side circuits. Confirm the provisional XT60 pin numbers and both mating faces before assigning the footprint.
+- **Cell balancing** adds [U1102 and nine passives](../../battery-options.md#passive-cell-balancing). R1109 holds CB_EN high. There is no enable driver yet. TP1105 reads CB_EN, TP1106 reads local VDD and TP1107 is B_MINUS. TP1108 and TP1109 expose filtered VC1 and VC2 for the [shared cell safety check](../../battery-options.md#shared-cell-safety-check). Use only isolated differential probes. The balancer remains connected to the cells even when the protection switches open.
+- **Sheet 12** uses VBUS for the charger and independent USB detector supply. TP1201 reads VBUS, TP1202/3 read the current code, TP1204 is active-low charge enable, TP1205 reads the isolated BAT node, TP1206 reads TS and TP1207 is active-low power good. D1201 indicates activity. Darkness can mean disabled or complete. The input can energize SYS even with charging disabled.
+- **Sheet 07** still has no source at PACK_PROT. The three positive nodes are separate in copper. Never bridge probes to complete this circuit. The missing safeguards need a schematic revision.
 
 ### Pi and scanner interfaces
 
@@ -68,24 +78,17 @@ Start at [sheet 07](distribution.kicad_sch). J701 and J702 each carry two **posi
 
 ### Voltage limits and motor stops
 
-**P0.5.** The [power review](../reviews/p05-power/README.md) applies the compact backup dividers on sheets 08 and 09. R810/R811 are 34.8 kΩ and 10 kΩ. R910/R911/R913 are 75 kΩ, 20 kΩ and 1.1 kΩ. R812, R813 and R912 are removed. Fast faults can still exceed both output targets. Keep external loads disconnected.
+**P0.8 removes the shared voltage reference, dual comparator, nine passives and four probes.** The [P0.5](../reviews/p05-power/README.md), [P0.6](../reviews/p06-power/README.md) and [P0.7](../reviews/p07-power/README.md) studies could not guarantee survival of a shorted buck switch. Damage to Pi and scanner from that catastrophic failure is an accepted prototype risk. The precision shutdown also covered some slower rises. A gradual excursion past either target still fails validation. Retain both eFuses, soft start, reverse blocking, current limiting, VM storage and coast behavior.
 
-**Primary protection.** [Sheet 11](rail-limits.kicad_sch) uses two ICs for both rails. A resistor-only adjustment cannot cover the thresholds. Even with perfect resistors, a divider that admits 5.208 V on the logic rail at the low eFuse threshold can trip as late as 5.208 × 1.23/1.18 = 5.429 V. The same calculation gives 5.552 V at 5.326 V for the scanner. Both exceed the respective targets.
+| Rail | High estimate including ripple | Rising eFuse OVLO | Target ceiling | Additional rise to target |
+|---|---:|---:|---:|---:|
+| Pi and logic | 5.208 V | 5.262–5.535 V | 5.25 V | 42 mV |
+| A1 core | 5.326 V | 5.343–5.635 V | 5.50 V | 174 mV |
+
+R808/R809 and R908/R909 now drive EN independently. The OVLO dividers remain 34.8 kΩ / 10 kΩ and 75 kΩ / 21.1 kΩ. The earliest A1 trip is only 17 mV above its high estimate. The latest thresholds exceed the operating targets even before delay. At 8.4 V raw, the dividers could apply about 1.88 V and 1.84 V to OVLO, above the 1.5 V recommended range. Do not rely on cutoff in that failure.
 
 - **Logic.** R804 and R806 use 0.02%, 10 ppm/K parts. R805 is 150 Ω. At 3.5 A through U802 and 3 A through a 10 mΩ Pi connection, the modeled minimum is 4.910 V. This leaves 10 mV for additional losses. Measure at the Pi header and account for common copper and ground drop.
 - **Scanner.** At 1 A total, 100 mΩ per cable circuit and 45 mΩ core bead, estimates are 4.984 V at 600 mA core load and 5.031 V at 400 mA motor load. Verify both loads and the 50 mV core ripple limit during startup.
-- **Cutoff.** [ADR4550BRZ-R7, application circuit and Table 11](https://www.analog.com/media/en/technical-documentation/data-sheets/adr4520_4525_4530_4533_4540_4550.pdf#page=35) ([C404005](https://jlcpcb.com/partdetail/C404005)) supplies a shared reference. C1101–1103 bypass it. R1101 limits current on power loss. [TLV1702AIDGKR, §§6–8](https://www.ti.com/lit/ds/symlink/tlv1702.pdf#page=5) ([C2870937](https://jlcpcb.com/partdetail/C2870937)) compares each divided raw rail to the reference and sinks its eFuse EN pin on overvoltage. C1104 bypasses the comparator. Both channels depend on SYS_IN and reference validity. The simplified eFuse OVLO dividers serve as coarse backups.
-
-| Channel | High normal with ripple | Calculated EN trip | Target ceiling | Remaining rise after latest trip |
-|---|---:|---:|---:|---:|
-| Pi and logic | 5.208 V | 5.218–5.246 V | 5.25 V | 4 mV |
-| A1 | 5.326 V | 5.396–5.431 V | 5.50 V | 69 mV |
-
-The estimate assumes ±4 mV at the reference after assembly, ±5.5 mV comparator offset, 20 nA input bias per pin and opposing resistor tolerances plus 60 K drift. The ±4 mV is a budget to verify after reflow, across temperature and under load. The static estimates exclude ground offsets, noise, buck transient response and switch delay. The old 5.2199 V logic allowance in the pack-current calculation remains conservative.
-
-**[Faster cutoff experiment](../reviews/p06-power/README.md).** A comparator driving OVLO improved gradual faults but lost the separate backup and missed a stuck regulator switch. The experiment stays outside the schematic and parts list. Keep layout and power-up on hold.
-
-**Fast faults remain open.** EN shutdown takes time. At an illustrative 20 µs total delay, just 0.20 mV/µs of additional rise consumes the Pi margin. The eFuse OVLO input has different timing. Its possible backup thresholds are 5.535 V and 5.635 V. Neither the input trip estimate nor the backup guarantees peak voltage. There is no external hysteresis or latch on the precision cutoff. Check repeated opening and retry, power sequencing, comparator sink voltage under actual overdrive and common-mode validity as SYS_IN falls.
 
 #### Stop behavior
 
@@ -101,19 +104,19 @@ Use [DRV8411A Tables 8-2 and 8-3](https://www.ti.com/lit/ds/symlink/drv8411a.pdf
 
 The [offline calculation](../../check_power.py) reuses the [earlier hypothetical pulse](../brake-a2.cir). It starts at 6.0312 V and uses ΔV = I × (R + t/C), minimum capacitance, parallel 12 mΩ ESR at 100 kHz, high R1008 and 10 mΩ common wiring. No credit for converter sinking or other loads. At 4.6 A for 400 µs two cans give 7.488 V and three give 7.095 V. The 7.2 V target is crossed near 455 µs. At 1 ms the estimate is 8.245 V. Inductance, frequency-dependent impedance, consecutive stops and moving inertia can make the real pulse worse. No motor pulse has been measured.
 
-The [coast simulation](../reviews/p04-power/README.md#motor-supply) stayed below 7.2 V with one large capacitor in all sampled coast cases. The longer forced pulses exceeded that target. P0.5 keeps three provisional capacitors pending actual pulse data. The [TPS54620 study](../reviews/p05-power/README.md#motor-regulator) is a fallback only.
+The [coast simulation](../reviews/p04-power/README.md#motor-supply) stayed below 7.2 V with one large capacitor in all sampled coast cases. The longer forced pulses exceeded that target. P0.9 keeps three provisional capacitors pending actual pulse data. The [TPS54620 study](../reviews/p05-power/README.md#motor-regulator) is a fallback only.
 
 **Converter stability is a hold.** The extra 3 mF exceeds [TI Table 7-2](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=19). R1008 adds damping and C1005 slows startup to about 22 ms, with roughly 1 A of capacitor charging in the high-capacitance example. Neither proves stability. Verify compensation, inrush, hot restart, reverse current through U1001 and pulse duty. Bleed alone can take about 10 s to reach 0.5 V after removal of all sources. Measure VM before handling. Keep WH_EN and SAFE_OK low.
 
 #### Two measurements that decide the design
 
-- On an isolated, current-limited protection fixture with dummy loads, capture raw rail, EN and load voltage simultaneously through startup, load steps, slow and fast fault ramps, power loss and recovery. Use TP803/1102/804 then TP903/1103/904. Reject overshoot above 5.25 V at J501 or 5.5 V at the LDO or scanner. Do not inject faults into connected equipment.
+- On an isolated, current-limited protection fixture with dummy loads, capture raw rail and load voltage simultaneously through startup, load steps, motor starts, cutoff, power loss and retry. Use TP803/804 and TP501, then TP903/904 and both scanner cable ends. Check OVLO separately within pin ratings. Reject overshoot above 5.25 V at J501 or 5.5 V at the LDO or scanner. Do not inject faults into connected equipment.
 - On a separate wheel fixture, verify loop stability and pulse response before motor tests. Then record VM at the drivers, TP1007 and returned current during controlled stops, cutoff and repeated stops in both directions. Start with one restrained low-speed wheel and progress only after checking current, voltage and temperature. Target ≤7.2 V including spikes. If measured energy is much smaller, reduce the bank. If the target is exceeded or the regulator is unstable, revise the circuit before driving. Use short ground springs at board GND, never at a motor terminal.
 
 ### Scope and checks
 
-The 179 placements comprise 20 ICs, 13 connectors, 142 resistors and capacitors, three inductors and one ferrite bead. The 79 probe pads require no assembly. P0.5 removes three resistors from P0.4. Only eight U1102 parts and five dual drivers were listed. Confirm JLCPCB quantities and assembly at quote time. J701/J702 and the RPA and YWP packages await verified footprints. J501 awaits the mounting decision. The two DCT latches and two driver footprints await package drawing checks. All other assignments are provisional. Verify driver pad 17, connector orientation, quoted stock and assembly before layout.
+Sheets 01–10 have 168 placements. Sheet 11 adds 21 and sheet 12 adds 34. **223 placements** include 24 ICs, 17 connectors, 174 resistors and capacitors, four inductors, two MOSFETs, one LED and one bead. The 87 probe pads need no assembly. The [JLCPCB snapshot](../../controller-candidates.csv) covers all 72 codes on 25 December 2026. Only five dual drivers were listed. Recheck Standard PCBA, minimum quantities, attrition, polarity and connector handling before ordering.
 
-PACK_PROT has no source. The pack fuse, cell protection, reverse-polarity stage, charging, external interlocks, watchdog and stop validation remain open. WDI still ends at a probe pad. No firmware or physical validation is implied.
+J501 awaits the mounting decision. Verify all provisional footprints, including driver pad 17, both latches, RPA and YWP packages, power connectors, FET drain pads, USB shell, balancer and charger thermal pads. PACK_PROT has no source. The fuse harness, polarity protection, cell safeguards, charge and drive interlocks, watchdog and stop validation remain open. WDI ends at a probe. No firmware or physical validation is implied.
 
 From the repository root run `python3 -B hardware/kicad/check_prototype.py` with KiCad 10 for ERC and exported connectivity checks. Run `python3 -B hardware/check_power.py` for the separate load calculations. Regenerate the PDF after schematic edits with `kicad-cli sch export pdf --exclude-pdf-property-popups -o hardware/kicad/AMIR-Prototype/AMIR-Prototype.pdf hardware/kicad/AMIR-Prototype/AMIR-Prototype.kicad_sch`.

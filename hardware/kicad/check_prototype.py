@@ -1,4 +1,4 @@
-"""Check the P0.5 prototype schematic via KiCad 10 ERC and the actual exported nets."""
+"""Check the P0.9 prototype schematic via KiCad 10 ERC and the actual exported nets."""
 
 from collections import Counter
 from itertools import product
@@ -165,31 +165,94 @@ def check_power_nets(tree, nets, parts):
     for cap in ("C1009", "C1010", "C1011"):
         verify(cap, "C236289", "VM_BANK GND", "1000u / 16V")
     probe(1007, "VM_BANK")
-    verify("U1101", "C404005", "- SYS_IN - GND - REF5 - -")
-    verify("U1102", "C2870937", "LG_UV LG_SENSE TRIP_REF GND TRIP_REF LS_SENSE LS_UV SYS_IN")
-    verify("C1101", "C15849", "SYS_IN GND", "1u")
-    verify("C1102", "C14663", "SYS_IN GND", "100n")
-    verify("C1103", "C15849", "REF5 GND", "1u")
-    verify("C1104", "C14663", "SYS_IN GND", "100n")
-    verify("R1101", "C21190", "REF5 TRIP_REF", "1k")
-    verify("R1102", "C22996", "LG_RAW LG_SENSE", "3k48")
-    verify("R1103", "C53280140", "LG_SENSE GND", "75k 0.02%")
-    verify("R1104", "C4260", "LS_RAW LS_SENSE", "6k2")
-    verify("R1105", "C53280140", "LS_SENSE GND", "75k 0.02%")
-    for i, net in enumerate(("TRIP_REF", "LG_UV", "LS_UV", "GND"), 1101):
+
+    # HY2120-CB §10. Common drains, opposing body diodes, CS after R1104.
+    verify("J1101", "C98732", "B_PLUS B_MINUS")
+    verify("J1102", "C144394", "- CELL_TAP -")
+    verify("U1101", "C116509", "DIS_GATE CHG_GATE PACK_CS CELL_VC CELL_VDD B_MINUS")
+    for i, source, sense in [(1, "B_PLUS", "CELL_VDD"), (2, "CELL_TAP", "CELL_VC")]:
+        verify(f"R110{i}", "C23138", f"{source} {sense}", "330")
+        verify(f"C110{i}", "C14663", f"{sense} B_MINUS", "100n")
+    verify("R1103", "C22975", "PACK_CS GND", "2k")
+    verify("R1104", "C723413", "PACK_RTN GND", "10m / 3W")
+    for i, source, gate in [(1, "B_MINUS", "DIS_GATE"), (2, "PACK_RTN", "CHG_GATE")]:
+        verify(f"Q110{i}", "C157569", f"{source} " * 3 + gate + " FET_D" * 4)
+
+    # BQ29200 Fig. 9. The balancer is on the cell side of both switches.
+    # No connection from OUT, and no balance enable sink in this revision.
+    verify("U1102", "C2865505", "BAL_VC2 BAL_VC1 BAL_CB BAL_CD B_MINUS BAL_nEN BAL_VDD - B_MINUS")
+    verify("R1105", "C185369", "B_PLUS BAL_VC2", "160")
+    verify("R1106", "C22925", "CELL_TAP BAL_VC1", "261")
+    verify("R1107", "C22787", "CELL_TAP BAL_CB", "120")
+    verify("R1108", "C22775", "B_PLUS BAL_VDD", "100")
+    verify("R1109", "C25819", "BAL_VDD BAL_nEN", "47k")
+    for i, pair in enumerate(("BAL_VC2 BAL_VC1", "BAL_VC1 B_MINUS",
+                              "BAL_VDD B_MINUS", "BAL_CD B_MINUS"), 1103):
+        verify(f"C{i}", "C14663", pair, "100n")
+    for i, label in enumerate(("BAL_nEN", "BAL_VDD", "B_MINUS", "BAL_VC1", "BAL_VC2"), 1105):
+        probe(i, label)
+
+    # Both Type-C orientations, unconnected SBUs, GPIO sink mode and 3.3 V bias.
+    checked.add("J1201")
+    require(parts.get("J1201") == "C3020560" and nodes.get("J1201.SH") == "GND", "USB shell")
+    for side, cc in (("A", "CC1"), ("B", "CC2")):
+        for pin, net in ((1, "GND"), (4, "VBUS"), (5, cc), (6, "USB_DP"),
+                         (7, "USB_DM"), (9, "VBUS"), (12, "GND")):
+            require(nodes.get(f"J1201.{side}{pin}") == net, f"USB {side}{pin}")
+        require(nodes.get(f"J1201.{side}8", "").startswith("unconnected-"), "USB SBU")
+    verify("U1201", "C138714", "USB_DP USB_DM GND CC1 CC2 - - GND - -")
+    verify("U1202", "C89347", "VBUS GND - - USB_3V3")
+    verify("U1203", "C2836598", "CC1 CC2 GND VDET - - CC_OUT1 CC_OUT2 - GND GND USB_3V3")
+    verify("R1201", "C23178", "VBUS DET_MID", "470k")
+    verify("R1202", "C25969", "DET_MID VDET", "430k")
+    verify("R1203", "C25804", "USB_3V3 CC_OUT1", "10k")
+    verify("R1204", "C25804", "USB_3V3 CC_OUT2", "10k")
+    verify("C1201", "C15849", "VBUS GND", "1u")
+    verify("C1202", "C19666", "USB_3V3 GND", "4u7")
+    verify("C1203", "C14663", "USB_3V3 GND", "100n")
+
+    # BQ25886 Fig. 20. VSET and OTG low, nCE pulled up, SYS and BAT isolated.
+    verify("U1204", "C2765094", "USB_DM STAT CHG_nCE GND GND GND TS ILIM CHG_nPG ISET "
+           "REGN BTST CHG_BAT CHG_BAT CHG_SYS CHG_SYS CHG_SW CHG_SW GND GND PMID PMID VBUS USB_DP GND")
+    verify("J1202", "C131337", "TS GND")
+    verify("L1201", "C285734", "PMID CHG_SW", "1uH")
+    verify("C1204", "C19666", "VBUS GND", "4u7")
+    verify("C1205", "C1622", "CHG_SW BTST", "47n")
+    verify("C1206", "C19666", "REGN GND", "4u7")
+    for i, net in enumerate(["PMID"] + ["CHG_SYS"] * 5 + ["CHG_BAT"] * 2, 1207):
+        verify(f"C{i}", "C21397", f"{net} GND", "22u")
+    verify("R1205", "C23065", "ILIM GND", "499")
+    verify("R1206", "C23018", "ISET GND", "3k90")
+    verify("R1207", "C25804", "VBUS CHG_nCE", "10k")
+    verify("R1208", "C23068", "REGN TS", "5k23")
+    verify("R1209", "C23000", "TS GND", "30k1")
+    verify("R1210", "C25804", "REGN STAT", "10k")
+    verify("R1211", "C25804", "REGN CHG_nPG", "10k")
+    verify("R1212", "C22975", "REGN LED_A", "2k")
+    verify("D1201", "C2287", "STAT LED_A")
+    for i, net in enumerate(("VBUS", "CC_OUT1", "CC_OUT2", "CHG_nCE", "CHG_BAT", "TS", "CHG_nPG"), 1201):
         probe(i, net)
+
+    # Neither new sheet may share a path with the other or the robot except GND.
+    for net, pins in nets.items():
+        if net == "GND":
+            continue
+        pages = {int(re.search(r"(\d+)\.", pin)[1]) // 100 for pin in pins}
+        if pages & {11, 12}:
+            require(len(pages) == 1, f"Unexpected battery or USB connection on {net}")
 
     require(checked == {ref for ref in values if int(re.search(r"\d+$", ref)[0]) >= 700},
             "Review new power components or test pads")
 
 
 def check(tree):
-    require(len(tree.findall("design/sheet")) == 12, "Missing prototype sheet")
+    require(len(tree.findall("design/sheet")) == 13, "Missing prototype sheet")
     catalog = read_rows("controller-candidates.csv")
     mpns = {r["JLCPCB"]: r["MPN"] for r in catalog}
     expected = Counter()
     for row in catalog:
-        if row["Scope"] in ("Core", "Drive trial", "Motion support", "Interface", "Power trial") or (
+        if row["Scope"] in ("Core", "Drive trial", "Motion support", "Interface", "Power trial",
+                            "LiPo protection", "LiPo interface", "Balance trial", "Charge trial") or (
             row["Function"] in ("Arm latch", "Veto inputs")
         ):
             expected[row["JLCPCB"]] += int(row["Qty_in_scope"])
@@ -237,14 +300,26 @@ def check(tree):
     check_power_nets(tree, nets, parts)
     connected("PACK_PROT", "J701.1", "TP701.1", exact=True)
     connected("VM_BANK", "TP1007.1", "R1008.2", "C1009.1", "C1010.1", "C1011.1", exact=True)
-    connected("TRIP_REF", "R1101.2", "U1102.3", "U1102.5", "TP1101.1", exact=True)
+    connected("B_PLUS", "J1101.1", "R1101.1", "R1105.1", "R1108.1", exact=True)
+    connected("CELL_TAP", "J1102.2", "R1102.1", "R1106.1", "R1107.1", exact=True)
+    connected("B_MINUS", "J1101.2", "C1101.2", "C1102.2", "U1101.6",
+              "Q1101.1", "Q1101.2", "Q1101.3", "U1102.5", "U1102.9", "C1104.2",
+              "C1105.2", "C1106.2", "TP1107.1", exact=True)
+    connected("BAL_VC2", "U1102.1", "R1105.2", "C1103.1", "TP1109.1", exact=True)
+    connected("BAL_VC1", "U1102.2", "R1106.2", "C1103.2", "C1104.1", "TP1108.1", exact=True)
+    connected("BAL_CB", "U1102.3", "R1107.2", exact=True)
+    connected("BAL_CD", "U1102.4", "C1106.1", exact=True)
+    connected("BAL_nEN", "U1102.6", "R1109.2", "TP1105.1", exact=True)
+    connected("BAL_VDD", "U1102.7", "R1108.2", "R1109.1", "C1105.1", "TP1106.1", exact=True)
+    connected("CHG_nCE", "U1204.3", "R1207.2", "TP1204.1", exact=True)
+    connected("CHG_BAT", "U1204.13", "U1204.14", "C1213.1", "C1214.1", "TP1205.1", exact=True)
+    connected("CHG_SYS", "U1204.15", "U1204.16", *(f"C{i}.1" for i in range(1208, 1213)), exact=True)
     connected("LG_OV", "U802.2", "R810.2", "R811.1", exact=True)
     connected("LS_OV", "U902.2", "R910.2", "R911.1", exact=True)
     connected("LS_B", "R911.2", "R913.1", exact=True)
-    connected("LG_UV", "U1102.1", "R808.2", "R809.1", "U802.1", "TP1102.1", exact=True)
-    connected("LS_UV", "U1102.7", "R908.2", "R909.1", "U902.1", "TP1103.1", exact=True)
-    connected("SYS_IN", "C1101.1", "C1102.1", "C1104.1", "U1101.2", "U1102.8",
-              "J701.2", "J702.1", "TP702.1", "TP703.1", "R701.1",
+    connected("LG_UV", "R808.2", "R809.1", "U802.1", exact=True)
+    connected("LS_UV", "R908.2", "R909.1", "U902.1", exact=True)
+    connected("SYS_IN", "J701.2", "J702.1", "TP702.1", "TP703.1", "R701.1",
               *(f"{ref}{i}.1" for ref in ("R", "C") for i in (801, 901)),
               "C802.1", "C803.1", "C902.1", "C903.1", "U801.8", "U901.8", exact=True)
     connected("MOT_IN", "J702.2", "TP704.1", "C1001.1", "C1002.1", "C1003.1",
@@ -337,7 +412,8 @@ def check(tree):
 
     check_wheel_stops()
     check_spin_recovery()
-    print(f"P0.5: {len(parts)} placements, {len(pads)} bare pads, {len(actual)} supplier codes.")
+    print(f"P0.9: {len(parts)} placements, {len(pads)} bare pads, {len(actual)} supplier codes.")
+    print("Battery positive, charger BAT and PACK_PROT separate. Charging and balancing disabled.")
     print("Power, wheels, Pi and scanner checked. WH_EN, SAFE_OK, SCAN_OK and SPIN_OK held low. No power or fabrication.")
 
 

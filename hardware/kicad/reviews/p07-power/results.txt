@@ -1,0 +1,34 @@
+KTS1693 optimistic late trip with fixed dividers: Pi 5.5487, A1 5.6745 V
+TPS25981 optimistic late trip with fixed dividers: Pi 5.4207, A1 5.5435 V
+TPS25983 optimistic late trip with fixed dividers: Pi 5.9183, A1 6.0524 V
+TPS25940 optimistic late trip with fixed dividers: Pi 5.4229, A1 5.5457 V
+Pi with ±1% converter and KTS1693: 5.3259 V late minimum
+Pi load min 4.905772, raw max 5.203458, trip 5.210917–5.229086 V
+  At 5 mV/us: 4.183 us from late trip to raw ceiling.
+  At 8.4 V raw: OVLO 1.875 V nominal (recommended max 1.5 V).
+A1 load min 4.983810, raw max 5.326048, trip 5.340747–5.361395 V
+  At 5 mV/us: 27.721 us from late trip to raw ceiling.
+  At 8.4 V raw: OVLO 1.844 V nominal (recommended max 1.5 V).
+rail,case,mV_per_us,EN_us,ohm,raw_at_EN_V,raw_at_open_V,peak_V,within_target
+Pi,late,0.2,20,100,5.229183,5.233182,5.232486,True
+Pi,late,1,20,100,5.229572,5.249572,5.248641,True
+Pi,late,5,20,100,5.231538,5.331499,5.329423,False
+Pi,light,1,20,1000000.0,5.229572,5.249572,5.249449,True
+Pi,slower,1,21,1000000.0,5.229572,5.250572,5.250449,False
+Pi,light,5,20,1000000.0,5.231538,5.331499,5.330889,False
+Pi,slower,5,30,1000000.0,5.231538,5.381499,5.380889,False
+Pi,steep,50,20,1000000.0,5.25335,5.584846,5.578746,False
+Pi,backup,1,20,1000000.0,5.229572,5.536352,5.536229,False
+Pi,stuck_35u_17.5u,,20,1000000.0,5.257826,5.6408,5.617428,False
+Pi,stuck_23u_10u,,20,1000000.0,5.265934,5.671101,5.653545,False
+A1,late,0.2,20,100,5.361492,5.365492,5.364782,True
+A1,late,1,20,100,5.361879,5.381882,5.380947,True
+A1,late,5,20,100,5.363838,5.463799,5.461766,True
+A1,light,1,20,1000000.0,5.361879,5.381882,5.38176,True
+A1,slower,1,21,1000000.0,5.361879,5.382882,5.38276,True
+A1,light,5,20,1000000.0,5.363838,5.463799,5.463189,True
+A1,slower,5,30,1000000.0,5.363838,5.513799,5.513189,False
+A1,steep,50,20,1000000.0,5.385656,5.685059,5.678959,False
+A1,backup,1,20,1000000.0,5.361879,5.635582,5.63546,False
+A1,stuck_35u_17.5u,,20,1000000.0,5.392386,5.738133,5.715287,False
+A1,stuck_23u_10u,,20,1000000.0,5.401086,5.768405,5.751241,False
