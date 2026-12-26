@@ -1,6 +1,6 @@
 # AMIR electrical review · power sheets
 
-**Hold power-up and layout.** [Rev A.3](AMIR-Rev-A3/AMIR-Rev-A3.kicad_sch) is the last wired reference. The [P0.5 rail study](AMIR-Prototype/README.md#switched-power-and-voltage-margins) adds converters and eFuses downstream of an open input. The [retail LiPo study](../battery-options.md) still lacks an approved protection and charging path. Do not connect the GNB pack to A.3. Keep R803 and R814 absent and J901–J905 open.
+**Hold power-up and layout.** [Rev A.3](AMIR-Rev-A3/AMIR-Rev-A3.kicad_sch) is the last wired reference. The [P0.9 prototype](AMIR-Prototype/README.md#switched-power-and-voltage-margins) adds converters and eFuses downstream of an open input. The [retail LiPo study](../battery-options.md) still lacks an approved protection and charging path. Do not connect the GNB pack to A.3. Keep R803 and R814 absent and J901–J905 open.
 
 This review follows power through sheets 01, 02, 08 and 03, including connections to the other sheets. The [checklist](../phase-7-checks.csv) records what still needs proof. No change to the circuit or parts selection is implied.
 

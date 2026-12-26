@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "AMIR    /    08   Pi and logic supply")
-		(rev "P0.5")
+		(rev "P0.9")
 		(company "PHASE 7   /   PROTOTYPE")
 		(comment 1 "DRAFT   /   NO FABRICATION OR POWER")
 	)
@@ -1284,7 +1284,7 @@
 		)
 		(uuid "39f35e54-7e91-590c-83b8-d180159a4497")
 	)
-	(text "Sheet 11 pulls EN low on overvoltage. OVLO is backup only. Verify trip delay, overshoot and restart before connecting loads."
+	(text "OVLO is coarse. Check startup, load steps and motor transients at the load. A failed buck can damage connected devices."
 		(exclude_from_sim no)
 		(at 20.32 254 0)
 		(effects
@@ -2561,49 +2561,25 @@
 		)
 		(uuid "fbefbfca-2e04-5b22-a63e-36827765ccd0")
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 337.82 67.31 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "02e72f97-7fb2-598a-8d94-08fb6b3af9ca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.82 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
-	(global_label "LG_UV"
-		(shape bidirectional)
+	(label "LG_UV"
 		(at 109.22 161.29 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "065f6683-096c-5216-a943-7ebff3b439e3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "V5_PROT"
 		(shape bidirectional)
@@ -2737,49 +2713,25 @@
 			)
 		)
 	)
-	(global_label "LG_UV"
-		(shape bidirectional)
+	(label "LG_UV"
 		(at 200.66 175.26 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "1b570028-c625-5f0f-a27b-b1dfcd329f62")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 39.37 161.29 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "203fc633-b9db-5ffe-bfd1-d837012575f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 39.37 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "GND"
 		(shape bidirectional)
@@ -2825,27 +2777,15 @@
 			)
 		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 273.05 102.87 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "2a4bd897-e5bd-5fb2-97ba-bf6e2c8c9f4e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 273.05 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "V5_PROT"
 		(shape bidirectional)
@@ -2913,49 +2853,25 @@
 			)
 		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 298.45 76.2 0)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "4e421031-6328-5f66-84c2-e4b287923209")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 298.45 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 332.74 160.02 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "5c89d392-1bcf-58f3-8e61-f442525ad849")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 332.74 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "GND"
 		(shape bidirectional)
@@ -3023,71 +2939,35 @@
 			)
 		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 36.83 180.34 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "796aa1f5-7c8d-5617-b238-5670e7731dba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 200.66 165.1 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "7a233650-358d-5891-9e0d-cb7924c56808")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 302.26 121.92 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "8270cf88-d080-5198-88ab-04e2115731de")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 302.26 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "GND"
 		(shape bidirectional)
@@ -3177,27 +3057,15 @@
 			)
 		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 313.69 191.77 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "a5a15ea7-d4d3-5214-8e7a-b8c08836f5f8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 313.69 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "GND"
 		(shape bidirectional)
@@ -3221,27 +3089,15 @@
 			)
 		)
 	)
-	(global_label "LG_UV"
-		(shape bidirectional)
+	(label "LG_UV"
 		(at 62.23 161.29 0)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "ac4d1f7f-eb6f-5fdc-b73f-c5c578cafb6a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "GND"
 		(shape bidirectional)
@@ -3287,49 +3143,25 @@
 			)
 		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 200.66 170.18 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "ca1283ca-d574-5e4b-abd3-2325d77cba98")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
-	(global_label "LG_RAW"
-		(shape bidirectional)
+	(label "LG_RAW"
 		(at 370.84 121.92 180)
 		(effects
 			(font
 				(size 1.04 1.04)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "d0b3e584-9119-52fd-b08a-c8a5d8cff230")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 370.84 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "GND"
 		(shape bidirectional)

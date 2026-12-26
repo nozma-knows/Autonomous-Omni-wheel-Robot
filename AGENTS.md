@@ -36,6 +36,16 @@ Do not plan on hand soldering or give preference to parts the user owns.
   The battery stays installed and the robot power cable stays connected.
   No cable swapping. Prefer the port and a highly integrated standalone
   charger IC on the controller PCB, using the vendor's reference circuit
-  and a retail protected 2S pack. A pack-mounted charger is a fallback
+  and a retail 2S pack. Look first for built-in cell protection and
+  documented balance management. A bare RC LiPo requires separate protection.
+  Keep charging disabled until cell limits, balancing and installed charging
+  are verified. A pack-mounted charger is a fallback
   requiring approval. No custom battery, manufacturer outreach or charger
   design from scratch.
+- Target one shared 5 V main converter, a protected Pi feed, a separately
+  interruptible wheel branch and local 3.3 V for logic. Accept lower wheel
+  performance. Check delivered voltage, noise and braking before layout.
+- Use STM32 firmware for normal stops, command expiry, fault handling and
+  scanner spin. Keep a physical wheel cutoff, hardware default-off inhibit,
+  independent watchdog, USB drive veto and encoder level shifting. Keep the
+  project safety holds on existing schematics.

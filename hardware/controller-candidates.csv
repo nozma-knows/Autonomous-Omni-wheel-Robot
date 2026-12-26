@@ -1,96 +1,144 @@
 Scope,Function,Qty_in_scope,MPN,JLCPCB,Package,Assembly,Service,Listed_stock,Checked_on,Note,Source
-Core,Motion,1,STM32F411RET6,C94355,LQFP-64(10x10),SMT Assembly,Economic and Standard,42,2026-12-24,Four encoder timers and four PWM outputs,https://jlcpcb.com/partdetail/C94355
-Core,Logic supply,1,TLV75533PDBVR,C404027,SOT-23-5,SMT Assembly,Economic and Standard,8885,2026-12-24,Protect IN and EN on logic rail. 5.5 V operating ceiling and 6 V absolute maximum,https://jlcpcb.com/partdetail/C404027
-Core,IMU,1,LSM6DSOTR,C2655100,LGA-14(2.5x3),SMT Assembly,Standard Only,19360,2026-12-24,I2C with INT1,https://jlcpcb.com/partdetail/C2655100
-Core,Encoder input,1,SN74LVC541APWR,C113281,TSSOP-20,SMT Assembly,Economic and Standard,27263,2026-12-24,Eight 5 V inputs to 3.3 V,https://jlcpcb.com/partdetail/C113281
-Core,Programming,1,B-2100S04P-A110,C124378,"Plugin,P=2.54mm",Wave Soldering,Economic and Standard,59368,2026-12-24,SWDIO SWCLK GND VTref,https://jlcpcb.com/partdetail/C124378
-Core,Local bypass,10,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,100 nF x 7 MCU including analog reset and backup + 2 IMU + 1 encoder buffer,https://jlcpcb.com/partdetail/C14663
-Core,Analog and LDO,3,CL10A105KB8NNNC,C15849,0603,SMT Assembly,Economic and Standard,12245225,2026-12-24,1 uF x 1 VDDA + 2 LDO,https://jlcpcb.com/partdetail/C15849
-Core,MCU supply,2,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,2537172,2026-12-24,4.7 uF x 1 VDD + 1 VCAP1,https://jlcpcb.com/partdetail/C19666
-Core,Bus,2,0603WAF4701T5E,C23162,0603,SMT Assembly,Economic and Standard,21584968,2026-12-24,4.7k I2C pull-ups subject to bus capacitance,https://jlcpcb.com/partdetail/C23162
-Core,Boot and enables,2,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,45354880,2026-12-24,10k BOOT0 low and encoder OE high,https://jlcpcb.com/partdetail/C25804
-Drive trial,Dual bridges,2,DRV8411APWPR,C22428260,HTSSOP-16,SMT Assembly,Economic and Standard,5,2026-12-24,Preferred prototype trial. Either pair fault alone must clear the all-wheel drive latch,https://jlcpcb.com/partdetail/C22428260
-Drive trial,Disable,1,SN74LVC541APWR,C113281,TSSOP-20,SMT Assembly,Economic and Standard,27263,2026-12-24,Separate octal gate for eight bridge inputs,https://jlcpcb.com/partdetail/C113281
-Drive trial,Bypass,4,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,100 nF x 2 VM + 1 gate + 1 shared reference,https://jlcpcb.com/partdetail/C14663
-Drive trial,Bulk,2,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,132958,2026-12-24,22 uF x 1 per driver check effective capacitance and add system bulk as needed,https://jlcpcb.com/partdetail/C21397
-Drive trial,Current,4,0603WAF8201T5E,C25981,0603,SMT Assembly,Economic and Standard,434903,2026-12-24,8.2k per IPROPI for nominal 0.599 A at 0.983 V reference,https://jlcpcb.com/partdetail/C25981
-Drive trial,Reference bottom,1,0603WAF2001T5E,C22975,0603,SMT Assembly,Economic and Standard,8228334,2026-12-24,2k lower VREF divider. Check load of both reference inputs,https://jlcpcb.com/partdetail/C22975
-Drive trial,Bias,4,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,45354880,2026-12-24,10k upper VREF divider from switched VM + two separate fault pull-ups + gate disable pull-up,https://jlcpcb.com/partdetail/C25804
-Motion support,Default off,11,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,45354880,2026-12-24,R301 through R303 and R305 through R312. Eight command pulls plus arm permit and SAFE_OK,https://jlcpcb.com/partdetail/C25804
-Motion support,Logic bypass,2,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,100 nF per AND package and arm latch,https://jlcpcb.com/partdetail/C14663
-Drive fallback,Single bridge,4,DRV8243HQRXYRQ1,C3040833,VQFN-HR-14(3x4.5),SMT Assembly,Economic and Standard,28,2026-12-24,Four single drivers as fallback only. ICs only. Recalculate current network and verify wake,https://jlcpcb.com/partdetail/C3040833
-Interface,Motor plugs,4,B2B-XH-A(LF)(SN),C158012,"Plugin,P=2.5mm",Wave Soldering,Economic and Standard,246041,2026-12-24,2 position JST XH verify actual cable and current,https://jlcpcb.com/partdetail/C158012
-Interface,Encoder plugs,4,B4B-XH-A(LF)(SN),C144395,"Plugin,P=2.5mm",Wave Soldering,Economic and Standard,339567,2026-12-24,4 position JST XH verify actual cable,https://jlcpcb.com/partdetail/C144395
-Interface,Scanner,1,B7B-PH-K-S(LF)(SN),C157981,"Plugin,P=2mm",Wave Soldering,Economic and Standard,14475,2026-12-24,7 position JST PH verify keyed preterminated crossover,https://jlcpcb.com/partdetail/C157981
-Interface,Pi,1,FH2.54-09-20PZS,C7500803,"Plugin,P=2.54mm",Wave Soldering,Economic and Standard,67,2026-12-24,2x20 socket if stacked verify orientation and current,https://jlcpcb.com/partdetail/C7500803
-Interface,UART,2,SN74LVC2G126DCUR,C2652104,VSSOP-8,SMT Assembly,Economic and Standard,5677,2026-12-24,Active HIGH OE with partial-power-down support. Check load and startup.,https://jlcpcb.com/partdetail/C2652104
-Interface,Scanner gates,1,SN74LVC08APWR,C465737,TSSOP-14,SMT Assembly,Economic and Standard,13467,2026-12-24,Pi readiness and UART session plus scanner clear and spin PWM. Verify levels and edges.,https://jlcpcb.com/partdetail/C465737
-Interface,Scanner latch,1,SN74LVC1G74DCTR,C840104,MSOP-8,SMT Assembly,Economic and Standard,4878,2026-12-24,Separate rising edge required after scanner inhibit or watchdog loss.,https://jlcpcb.com/partdetail/C840104
-Interface,Interface bias,12,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,45354880,2026-12-24,R501 through R506 and R601 through R606. Local bias and Pi-dependent bias stay separate.,https://jlcpcb.com/partdetail/C25804
-Interface,Scanner TX bias,1,0603WAF4702T5E,C25819,0603,SMT Assembly,Economic and Standard,4603421,2026-12-24,Pull down disconnected scanner TX. Verify loaded levels at 115200.,https://jlcpcb.com/partdetail/C25819
-Interface,Interface bypass,5,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,One per logic IC and one after FB601.,https://jlcpcb.com/partdetail/C14663
-Interface,Scanner local bulk,1,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,2537172,2026-12-24,Core branch after FB601. Validate ripple and bias loss.,https://jlcpcb.com/partdetail/C19666
-Alternative,UART,2,SN74LVC2G125DCUR,C21404,VSSOP-8,SMT Assembly,Economic and Standard,10969,2026-12-24,Active-low enables for reference circuits only. Do not substitute for P0.2 active-high buffers.,https://jlcpcb.com/partdetail/C21404
-Interface,Scanner core,1,BLM21PG221SN1D,C85840,0805,SMT Assembly,Economic and Standard,641719,2026-12-24,Ferrite candidate check voltage loss and ripple,https://jlcpcb.com/partdetail/C85840
-Interface,Switch wiring,2,WJ500V-5.08-2P,C8465,"Plugin,P=5.08mm",Wave Soldering,Economic and Standard,256284,2026-12-24,DC master and independent propulsion cutoff loops,https://jlcpcb.com/partdetail/C8465
-Alternative,Battery header,1,1757242,C90074,"Push-Pull,P=5.08mm",Wave Soldering,Economic and Standard,9298,2026-12-24,Reference only for wire leads. Recheck mating plug and polarity when pack changes,https://jlcpcb.com/partdetail/C90074
-Power trial,Buck,3,TPS56837RPAR,C22428366,VQFN-HR-10(3x3),SMT Assembly,Economic and Standard,8634,2026-12-24,"U801 U901 U1001. TI Fig 7-1 and Table 7-2. Buck trials for logic, scanner and wheel power.",https://jlcpcb.com/partdetail/C22428366
-Alternative,Logic inductor,1,MWSA1004S-3R3MT,C408483,"SMD,11x10mm",SMT Assembly,Economic and Standard,1327,2026-12-24,3.3 uH from the 5 V row only. Recheck above 5 V,https://jlcpcb.com/partdetail/C408483
-Power trial,Buck inductors,3,MWSA1004S-4R7MT,C408484,"SMD,11x10mm",SMT Assembly,Economic and Standard,6315,2026-12-24,"4.7 uH per rail. Check saturation, DCR, heat and high duty behavior.",https://jlcpcb.com/partdetail/C408484
-Power trial,Battery ADC,1,0603WAF2002T5E,C4184,0603,SMT Assembly,Economic and Standard,8368666,2026-12-24,20k upper with 10k lower on switched 2S only check injection when off,https://jlcpcb.com/partdetail/C4184
-Power trial,Battery ADC,1,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,45354880,2026-12-24,10k lower on switched 2S only,https://jlcpcb.com/partdetail/C25804
-Power trial,Battery ADC,1,0603B103K500NT,C57112,0603,SMT Assembly,Economic and Standard,5093664,2026-12-24,10 nF filter verify acquisition time,https://jlcpcb.com/partdetail/C57112
-Power trial,Rail protection,2,TPS259481AYWPR,C35020830,DSBGA-12,SMT Assembly,Standard Only,40,2026-12-24,"U802 U902. Active high EN, auto retry, reverse blocking. Verify cutoff margin and ball escape.",https://jlcpcb.com/partdetail/C35020830
-Power trial,Bypass banks,12,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,132958,2026-12-24,22 uF 25 V. Two input and two output per converter. Check bias and aggregate load capacitance.,https://jlcpcb.com/partdetail/C21397
-Power trial,Bypass and boot,6,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,100 nF per input and bootstrap,https://jlcpcb.com/partdetail/C14663
-Power trial,Soft start,2,CL10B473KB8NNNC,C1622,0603,SMT Assembly,Economic and Standard,1475320,2026-12-24,47 nF logic and scanner,https://jlcpcb.com/partdetail/C1622
-Power trial,Feedforward,3,CL10C101JB8NNNC,C14858,0603,SMT Assembly,Economic and Standard,4881285,2026-12-24,100 pF per feedback upper arm. Tune with actual load.,https://jlcpcb.com/partdetail/C14858
-Power trial,Precision upper,3,RT0603BRD0775KL,C723587,0603,SMT Assembly,Economic and Standard,135961,2026-12-24,75k 0.1% scanner and wheel feedback plus scanner OVLO,https://jlcpcb.com/partdetail/C723587
-Power trial,Precision legs,4,PTFR0603B10K0P9,C328421,0603,SMT Assembly,Economic and Standard,2190,2026-12-24,10k 0.1% scanner and wheel feedback and Pi backup OVLO return,https://jlcpcb.com/partdetail/C328421
-Power trial,Scanner trim,1,0603WAF1801T5E,C4177,0603,SMT Assembly,Economic and Standard,435082,2026-12-24,1.8k,https://jlcpcb.com/partdetail/C4177
-Power trial,Wheel trim,1,0603WAF3301T5E,C22978,0603,SMT Assembly,Economic and Standard,3265923,2026-12-24,3.3k,https://jlcpcb.com/partdetail/C22978
-Power trial,Buck enable,2,0603WAF2002T5E,C4184,0603,SMT Assembly,Economic and Standard,8368666,2026-12-24,20k from SYS_IN for logic and A1 only,https://jlcpcb.com/partdetail/C4184
-Power trial,Mode and bias,10,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,45354880,2026-12-24,"10k three MODE, three EN pull-downs, two eFuse EN dividers",https://jlcpcb.com/partdetail/C25804
-Power trial,Logic OVLO,1,AT0603BRD0734K8L,C855814,0603,SMT Assembly,Economic and Standard,7811,2026-12-24,34.8k 0.1% 25 ppm/K R810 with R811 10k,https://jlcpcb.com/partdetail/C855814
-Power trial,Scanner OVLO,1,RT0603BRD0720KL,C723637,0603,SMT Assembly,Economic and Standard,89681,2026-12-24,20k 0.1% 25 ppm/K R911 in series with R913 1.1k,https://jlcpcb.com/partdetail/C723637
-Power trial,ILM and OVLO,2,0603WAF1101T5E,C22764,0603,SMT Assembly,Economic and Standard,114602,2026-12-24,1.1k logic ILM and scanner OVLO,https://jlcpcb.com/partdetail/C22764
-Power trial,Scanner ILM,1,0603WAF2401T5E,C22940,0603,SMT Assembly,Economic and Standard,647678,2026-12-24,2.4k,https://jlcpcb.com/partdetail/C22940
-Power trial,Slew,2,0603B103K500NT,C57112,0603,SMT Assembly,Economic and Standard,5093664,2026-12-24,10 nF per eFuse,https://jlcpcb.com/partdetail/C57112
-Power trial,Protection inputs,2,CL10A105KB8NNNC,C15849,0603,SMT Assembly,Economic and Standard,12245225,2026-12-24,1 uF at each eFuse input,https://jlcpcb.com/partdetail/C15849
-Power trial,Protection outputs,2,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,132958,2026-12-24,22 uF local to each eFuse output. Include downstream load for inrush.,https://jlcpcb.com/partdetail/C21397
-Power trial,Tight divider,3,PTFR0603Q75K0N9,C53280140,0603,SMT Assembly,Economic and Standard,3364,2026-12-24,75k 0.02% 10 ppm/K logic upper and both sense returns,https://jlcpcb.com/partdetail/C53280140
-Power trial,Logic lower,1,PTFR0603Q10K0N9,C51822132,0603,SMT Assembly,Economic and Standard,5917,2026-12-24,10k 0.02% 10 ppm/K,https://jlcpcb.com/partdetail/C51822132
-Power trial,Logic trim,1,0603WAF1500T5E,C22808,0603,SMT Assembly,Economic and Standard,1304318,2026-12-24,150 ohms,https://jlcpcb.com/partdetail/C22808
-Power trial,Rail comparator,1,TLV1702AIDGKR,C2870937,VSSOP-8,SMT Assembly,Economic and Standard,8,2026-12-24,U1102 dual open collector. Verify fault delay and common mode.,https://jlcpcb.com/partdetail/C2870937
-Power trial,Reference,1,ADR4550BRZ-R7,C404005,SOIC-8,SMT Assembly,Economic and Standard,4543,2026-12-24,U1101 5 V B grade. Check source cost and stock before quote.,https://jlcpcb.com/partdetail/C404005
-Power trial,Logic trip,1,0603WAF3481T5E,C22996,0603,SMT Assembly,Economic and Standard,5834,2026-12-24,3.48k,https://jlcpcb.com/partdetail/C22996
-Power trial,Scanner trip,1,0603WAF6201T5E,C4260,0603,SMT Assembly,Economic and Standard,539960,2026-12-24,6.2k,https://jlcpcb.com/partdetail/C4260
-Power trial,Isolation and bleed,2,0603WAF1001T5E,C21190,0603,SMT Assembly,Economic and Standard,29802362,2026-12-24,1k at trip reference and 1k VM bleed. Check decay and dissipation.,https://jlcpcb.com/partdetail/C21190
-Power trial,Reference and comparator bypass,2,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,100 nF at reference input and comparator supply,https://jlcpcb.com/partdetail/C14663
-Power trial,Reference bulk,2,CL10A105KB8NNNC,C15849,0603,SMT Assembly,Economic and Standard,12245225,2026-12-24,1 uF input and output,https://jlcpcb.com/partdetail/C15849
-Power trial,Wheel ramp,1,CL10B224KA8NNNC,C21120,0603,SMT Assembly,Economic and Standard,1147043,2026-12-24,220 nF trial for 22 ms nominal soft start,https://jlcpcb.com/partdetail/C21120
-Power trial,Bank damping,1,PA2512FKE7W0R05E,C375690,2512,SMT Assembly,Economic and Standard,11295,2026-12-24,50 milliohm series. Verify pulse and loop stability.,https://jlcpcb.com/partdetail/C375690
-Power trial,Wheel energy storage,3,16SVPF1000M,C236289,SMD 10x12.6mm,SMT Assembly,Economic and Standard,1199,2026-12-24,1000 uF 16 V polarized 12.6 mm body. Verify land pattern and clearance.,https://jlcpcb.com/partdetail/C236289
-Stop trial,Arm latch,1,SN74LVC1G74DCTR,C840104,MSOP-8,SMT Assembly,Economic and Standard,4878,2026-12-24,Power and fault veto require fresh arm edge,https://jlcpcb.com/partdetail/C840104
-Stop trial,Veto inputs,1,SN74HCS08PWR,C2868022,TSSOP-14,SMT Assembly,Economic and Standard,734,2026-12-24,Quad AND candidate for asynchronous clear conditions,https://jlcpcb.com/partdetail/C2868022
-Stop trial,Watchdog,1,STWD100NXWY3F,C1852782,SOT-23-5,SMT Assembly,Economic and Standard,17,2026-12-24,Output releases periodically on stall. Verify reset timing and retained inhibit,https://jlcpcb.com/partdetail/C1852782
-LiPo protection,Protector,1,HY2120-CB,C116509,SOT-23-6,SMT Assembly,Economic and Standard,13565,2026-12-24,HYCON section 10. Backup only. Verify overdischarge and zero-volt charge behavior,https://jlcpcb.com/partdetail/C116509
-LiPo protection,Switches,2,CSD17576Q5B,C157569,VSONP-8(5x6),SMT Assembly,Economic and Standard,291,2026-12-24,M1 and M2. Check gate drive and fault pulse limits,https://jlcpcb.com/partdetail/C157569
-LiPo protection,Cell inputs,2,0603WAF3300T5E,C23138,0603,SMT Assembly,Economic and Standard,3722746,2026-12-24,R1 and R2 330 ohms,https://jlcpcb.com/partdetail/C23138
-LiPo protection,CS input,1,0603WAF2001T5E,C22975,0603,SMT Assembly,Economic and Standard,8228334,2026-12-24,R3 2 kilohms,https://jlcpcb.com/partdetail/C22975
-LiPo protection,Filters,2,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,32440756,2026-12-24,C1 and C2 100 nF,https://jlcpcb.com/partdetail/C14663
-LiPo protection,Sense resistor,1,PA2512FKF7T0R01E,C723413,2512,SMT Assembly,Economic and Standard,10660,2026-12-24,10 milliohms 3 W. Proposed addition to section 10. Verify total resistance pulse rating and heat,https://jlcpcb.com/partdetail/C723413
-LiPo interface,Power,1,XT60PW-M,C98732,-,Wave Soldering,Economic and Standard,116480,2026-12-24,Main power via premade fused harness. Verify polarity and fit,https://jlcpcb.com/partdetail/C98732
-LiPo interface,Balance,1,B3B-XH-A(LF)(SN),C144394,"Plugin,P=2.5mm",Wave Soldering,Economic and Standard,278230,2026-12-24,Three positions. Verify center tap and fault isolation. Never bridge power leads,https://jlcpcb.com/partdetail/C144394
+Core,Motion,1,STM32F411RET6,C94355,LQFP-64(10x10),SMT Assembly,Economic and Standard,29,2026-12-25,Four encoder timers and four PWM outputs,https://jlcpcb.com/partdetail/C94355
+Core,Logic supply,1,TLV75533PDBVR,C404027,SOT-23-5,SMT Assembly,Economic and Standard,6627,2026-12-25,Protect IN and EN on logic rail. 5.5 V operating ceiling and 6 V absolute maximum,https://jlcpcb.com/partdetail/C404027
+Core,IMU,1,LSM6DSOTR,C2655100,LGA-14(2.5x3),SMT Assembly,Standard Only,19999,2026-12-25,I2C with INT1,https://jlcpcb.com/partdetail/C2655100
+Core,Encoder input,1,SN74LVC541APWR,C113281,TSSOP-20,SMT Assembly,Economic and Standard,26766,2026-12-25,Eight 5 V inputs to 3.3 V,https://jlcpcb.com/partdetail/C113281
+Core,Programming,1,B-2100S04P-A110,C124378,"Plugin,P=2.54mm",Wave Soldering,Economic and Standard,58574,2026-12-25,SWDIO SWCLK GND VTref,https://jlcpcb.com/partdetail/C124378
+Core,Local bypass,10,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,100 nF x 7 MCU including analog reset and backup + 2 IMU + 1 encoder buffer,https://jlcpcb.com/partdetail/C14663
+Core,Analog and LDO,3,CL10A105KB8NNNC,C15849,0603,SMT Assembly,Economic and Standard,11937392,2026-12-25,1 uF x 1 VDDA + 2 LDO,https://jlcpcb.com/partdetail/C15849
+Core,MCU supply,2,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,2889393,2026-12-25,4.7 uF x 1 VDD + 1 VCAP1,https://jlcpcb.com/partdetail/C19666
+Core,Bus,2,0603WAF4701T5E,C23162,0603,SMT Assembly,Economic and Standard,21471338,2026-12-25,4.7k I2C pull-ups subject to bus capacitance,https://jlcpcb.com/partdetail/C23162
+Core,Boot and enables,2,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,10k BOOT0 low and encoder OE high,https://jlcpcb.com/partdetail/C25804
+Drive trial,Dual bridges,2,DRV8411APWPR,C22428260,HTSSOP-16,SMT Assembly,Economic and Standard,5,2026-12-25,Preferred prototype trial. Either pair fault alone must clear the all-wheel drive latch,https://jlcpcb.com/partdetail/C22428260
+Drive trial,Disable,1,SN74LVC541APWR,C113281,TSSOP-20,SMT Assembly,Economic and Standard,26766,2026-12-25,Separate octal gate for eight bridge inputs,https://jlcpcb.com/partdetail/C113281
+Drive trial,Bypass,4,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,100 nF x 2 VM + 1 gate + 1 shared reference,https://jlcpcb.com/partdetail/C14663
+Drive trial,Bulk,2,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,127630,2026-12-25,22 uF x 1 per driver check effective capacitance and add system bulk as needed,https://jlcpcb.com/partdetail/C21397
+Drive trial,Current,4,0603WAF8201T5E,C25981,0603,SMT Assembly,Economic and Standard,452652,2026-12-25,8.2k per IPROPI for nominal 0.599 A at 0.983 V reference,https://jlcpcb.com/partdetail/C25981
+Drive trial,Reference bottom,1,0603WAF2001T5E,C22975,0603,SMT Assembly,Economic and Standard,7973336,2026-12-25,2k lower VREF divider. Check load of both reference inputs,https://jlcpcb.com/partdetail/C22975
+Drive trial,Bias,4,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,10k upper VREF divider from switched VM + two separate fault pull-ups + gate disable pull-up,https://jlcpcb.com/partdetail/C25804
+Motion support,Default off,11,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,R301 through R303 and R305 through R312. Eight command pulls plus arm permit and SAFE_OK,https://jlcpcb.com/partdetail/C25804
+Motion support,Logic bypass,2,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,100 nF per AND package and arm latch,https://jlcpcb.com/partdetail/C14663
+Drive fallback,Single bridge,4,DRV8243HQRXYRQ1,C3040833,VQFN-HR-14(3x4.5),SMT Assembly,Economic and Standard,24,2026-12-25,Four single drivers as fallback only. ICs only. Recalculate current network and verify wake,https://jlcpcb.com/partdetail/C3040833
+Interface,Motor plugs,4,B2B-XH-A(LF)(SN),C158012,"Plugin,P=2.5mm",Wave Soldering,Economic and Standard,236890,2026-12-25,2 position JST XH verify actual cable and current,https://jlcpcb.com/partdetail/C158012
+Interface,Encoder plugs,4,B4B-XH-A(LF)(SN),C144395,"Plugin,P=2.5mm",Wave Soldering,Economic and Standard,335712,2026-12-25,4 position JST XH verify actual cable,https://jlcpcb.com/partdetail/C144395
+Interface,Scanner,1,B7B-PH-K-S(LF)(SN),C157981,"Plugin,P=2mm",Wave Soldering,Economic and Standard,14401,2026-12-25,7 position JST PH verify keyed preterminated crossover,https://jlcpcb.com/partdetail/C157981
+Interface,Pi,1,FH2.54-09-20PZS,C7500803,"Plugin,P=2.54mm",Wave Soldering,Economic and Standard,67,2026-12-25,2x20 socket if stacked verify orientation and current,https://jlcpcb.com/partdetail/C7500803
+Interface,UART,2,SN74LVC2G126DCUR,C2652104,VSSOP-8,SMT Assembly,Economic and Standard,5622,2026-12-25,Active HIGH OE with partial-power-down support. Check load and startup.,https://jlcpcb.com/partdetail/C2652104
+Interface,Scanner gates,1,SN74LVC08APWR,C465737,TSSOP-14,SMT Assembly,Economic and Standard,13354,2026-12-25,Pi readiness and UART session plus scanner clear and spin PWM. Verify levels and edges.,https://jlcpcb.com/partdetail/C465737
+Interface,Scanner latch,1,SN74LVC1G74DCTR,C840104,MSOP-8,SMT Assembly,Economic and Standard,7818,2026-12-25,Separate rising edge required after scanner inhibit or watchdog loss.,https://jlcpcb.com/partdetail/C840104
+Interface,Interface bias,12,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,R501 through R506 and R601 through R606. Local bias and Pi-dependent bias stay separate.,https://jlcpcb.com/partdetail/C25804
+Interface,Scanner TX bias,1,0603WAF4702T5E,C25819,0603,SMT Assembly,Economic and Standard,4582686,2026-12-25,Pull down disconnected scanner TX. Verify loaded levels at 115200.,https://jlcpcb.com/partdetail/C25819
+Interface,Interface bypass,5,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,One per logic IC and one after FB601.,https://jlcpcb.com/partdetail/C14663
+Interface,Scanner local bulk,1,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,2889393,2026-12-25,Core branch after FB601. Validate ripple and bias loss.,https://jlcpcb.com/partdetail/C19666
+Alternative,UART,2,SN74LVC2G125DCUR,C21404,VSSOP-8,SMT Assembly,Economic and Standard,10887,2026-12-25,Active-low enables for reference circuits only. Do not substitute for P0.2 active-high buffers.,https://jlcpcb.com/partdetail/C21404
+Interface,Scanner core,1,BLM21PG221SN1D,C85840,0805,SMT Assembly,Economic and Standard,636190,2026-12-25,Ferrite candidate check voltage loss and ripple,https://jlcpcb.com/partdetail/C85840
+Interface,Switch wiring,2,WJ500V-5.08-2P,C8465,"Plugin,P=5.08mm",Wave Soldering,Economic and Standard,255237,2026-12-25,DC master and independent propulsion cutoff loops,https://jlcpcb.com/partdetail/C8465
+Alternative,Battery header,1,1757242,C90074,"Push-Pull,P=5.08mm",Wave Soldering,Economic and Standard,8984,2026-12-25,Reference only for wire leads. Recheck mating plug and polarity when pack changes,https://jlcpcb.com/partdetail/C90074
+Shared buck,Main converter,1,TPS568215RNNR,C473367,VQFN-18-HR(3.5x3.5),SMT Assembly,Economic and Standard,734,2026-12-25,One shared TPS568215. TI Fig 8-1 and Tables 7-3 and 8-2 adapted to 5.1546 V.,https://jlcpcb.com/partdetail/C473367
+Shared buck,Inductor,1,MWSA1205S-3R3MT,C408513,"SMD,13.5x12.6mm",SMT Assembly,Economic and Standard,552,2026-12-25,"3.3 uH 7 mOhm max DCR. Verify inductance under bias, temperature and height.",https://jlcpcb.com/partdetail/C408513
+Shared buck,Input bank,4,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,127618,2026-12-25,22 uF 25 V each. Check at least 40 uF effective and RMS current at 8.4 V.,https://jlcpcb.com/partdetail/C21397
+Shared buck,VIN and BOOT,3,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31007744,2026-12-25,100 nF. One per VIN pin to PGND and one from BOOT to SW.,https://jlcpcb.com/partdetail/C14663
+Shared buck,Output bank,4,GRM32ER61C476KE15L,C77101,1210,SMT Assembly,Economic and Standard,79191,2026-12-25,47 uF 16 V each. Check effective capacitance and downstream loads against 88 to 500 uF.,https://jlcpcb.com/partdetail/C77101
+Shared buck,VREG5,1,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,287816,2026-12-25,4.7 uF at internal LDO. No external bias.,https://jlcpcb.com/partdetail/C19666
+Shared buck,Soft start,1,CL10B473KB8NNNC,C1622,0603,SMT Assembly,Economic and Standard,1452064,2026-12-25,47 nF on SS. About 4.7 ms ramp.,https://jlcpcb.com/partdetail/C1622
+Shared buck,Feedforward,1,CL10C101JB8NNNC,C14858,0603,SMT Assembly,Economic and Standard,4772159,2026-12-25,100 pF across the full upper feedback arm. Verify stability.,https://jlcpcb.com/partdetail/C14858
+Shared buck,MODE high,1,0603WAF2003T5E,C25811,0603,SMT Assembly,Economic and Standard,1805509,2026-12-25,200k from VREG5 to MODE. FCCM ILIM 400 kHz.,https://jlcpcb.com/partdetail/C25811
+Shared buck,MODE low,1,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54172217,2026-12-25,10k from MODE to AGND.,https://jlcpcb.com/partdetail/C25804
+Shared buck,FB high,1,PTFR0603Q75K0N9,C53280140,0603,SMT Assembly,Economic and Standard,3364,2026-12-25,75k 0.02% 10 ppm/K in series with 910 ohms.,https://jlcpcb.com/partdetail/C53280140
+Shared buck,FB trim,1,0603WAF9100T5E,C23264,0603,SMT Assembly,Economic and Standard,202537,2026-12-25,910 ohms 1% 100 ppm/K.,https://jlcpcb.com/partdetail/C23264
+Shared buck,FB low,1,PTFR0603Q10K0N9,C51822132,0603,SMT Assembly,Economic and Standard,5917,2026-12-25,10k 0.02% 10 ppm/K from FB to AGND.,https://jlcpcb.com/partdetail/C51822132
+Power trial,Buck,3,TPS56837RPAR,C22428366,VQFN-HR-10(3x3),SMT Assembly,Economic and Standard,8609,2026-12-25,"U801 U901 U1001. TI Fig 7-1 and Table 7-2. Buck trials for logic, scanner and wheel power.",https://jlcpcb.com/partdetail/C22428366
+Alternative,Logic inductor,1,MWSA1004S-3R3MT,C408483,"SMD,11x10mm",SMT Assembly,Economic and Standard,1315,2026-12-25,3.3 uH from the 5 V row only. Recheck above 5 V,https://jlcpcb.com/partdetail/C408483
+Power trial,Buck inductors,3,MWSA1004S-4R7MT,C408484,"SMD,11x10mm",SMT Assembly,Economic and Standard,6130,2026-12-25,"4.7 uH per rail. Check saturation, DCR, heat and high duty behavior.",https://jlcpcb.com/partdetail/C408484
+Power trial,Battery ADC,1,0603WAF2002T5E,C4184,0603,SMT Assembly,Economic and Standard,8152904,2026-12-25,20k upper with 10k lower on switched 2S only check injection when off,https://jlcpcb.com/partdetail/C4184
+Power trial,Battery ADC,1,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,10k lower on switched 2S only,https://jlcpcb.com/partdetail/C25804
+Power trial,Battery ADC,1,0603B103K500NT,C57112,0603,SMT Assembly,Economic and Standard,7010271,2026-12-25,10 nF filter verify acquisition time,https://jlcpcb.com/partdetail/C57112
+Power trial,Rail protection,2,TPS259481AYWPR,C35020830,DSBGA-12,SMT Assembly,Standard Only,40,2026-12-25,"U802 U902. Active high EN, auto retry, reverse blocking. Verify cutoff margin and ball escape.",https://jlcpcb.com/partdetail/C35020830
+Power trial,Bypass banks,12,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,127630,2026-12-25,22 uF 25 V. Two input and two output per converter. Check bias and aggregate load capacitance.,https://jlcpcb.com/partdetail/C21397
+Power trial,Bypass and boot,6,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,100 nF per input and bootstrap,https://jlcpcb.com/partdetail/C14663
+Power trial,Soft start,2,CL10B473KB8NNNC,C1622,0603,SMT Assembly,Economic and Standard,1453523,2026-12-25,47 nF logic and scanner,https://jlcpcb.com/partdetail/C1622
+Power trial,Feedforward,3,CL10C101JB8NNNC,C14858,0603,SMT Assembly,Economic and Standard,4776174,2026-12-25,100 pF per feedback upper arm. Tune with actual load.,https://jlcpcb.com/partdetail/C14858
+Power trial,Precision upper,3,RT0603BRD0775KL,C723587,0603,SMT Assembly,Economic and Standard,135165,2026-12-25,75k 0.1% scanner and wheel feedback plus scanner OVLO,https://jlcpcb.com/partdetail/C723587
+Power trial,Precision legs,4,PTFR0603B10K0P9,C328421,0603,SMT Assembly,Economic and Standard,1954,2026-12-25,10k 0.1% scanner and wheel feedback and Pi backup OVLO return,https://jlcpcb.com/partdetail/C328421
+Power trial,Scanner trim,1,0603WAF1801T5E,C4177,0603,SMT Assembly,Economic and Standard,422482,2026-12-25,1.8k,https://jlcpcb.com/partdetail/C4177
+Power trial,Wheel trim,1,0603WAF3301T5E,C22978,0603,SMT Assembly,Economic and Standard,3212496,2026-12-25,3.3k,https://jlcpcb.com/partdetail/C22978
+Power trial,Buck enable,2,0603WAF2002T5E,C4184,0603,SMT Assembly,Economic and Standard,8152904,2026-12-25,20k from SYS_IN for logic and A1 only,https://jlcpcb.com/partdetail/C4184
+Power trial,Mode and bias,10,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,"10k three MODE, three EN pull-downs, two eFuse EN dividers",https://jlcpcb.com/partdetail/C25804
+Power trial,Logic OVLO,1,AT0603BRD0734K8L,C855814,0603,SMT Assembly,Economic and Standard,7800,2026-12-25,34.8k 0.1% 25 ppm/K R810 with R811 10k,https://jlcpcb.com/partdetail/C855814
+Power trial,Scanner OVLO,1,RT0603BRD0720KL,C723637,0603,SMT Assembly,Economic and Standard,88690,2026-12-25,20k 0.1% 25 ppm/K R911 in series with R913 1.1k,https://jlcpcb.com/partdetail/C723637
+Power trial,ILM and OVLO,2,0603WAF1101T5E,C22764,0603,SMT Assembly,Economic and Standard,109111,2026-12-25,1.1k logic ILM and scanner OVLO,https://jlcpcb.com/partdetail/C22764
+Power trial,Scanner ILM,1,0603WAF2401T5E,C22940,0603,SMT Assembly,Economic and Standard,632238,2026-12-25,2.4k,https://jlcpcb.com/partdetail/C22940
+Power trial,Slew,2,0603B103K500NT,C57112,0603,SMT Assembly,Economic and Standard,7010271,2026-12-25,10 nF per eFuse,https://jlcpcb.com/partdetail/C57112
+Power trial,Protection inputs,2,CL10A105KB8NNNC,C15849,0603,SMT Assembly,Economic and Standard,11937392,2026-12-25,1 uF at each eFuse input,https://jlcpcb.com/partdetail/C15849
+Power trial,Protection outputs,2,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,127630,2026-12-25,22 uF local to each eFuse output. Include downstream load for inrush.,https://jlcpcb.com/partdetail/C21397
+Power trial,Tight divider,1,PTFR0603Q75K0N9,C53280140,0603,SMT Assembly,Economic and Standard,3364,2026-12-25,75k 0.02% 10 ppm/K logic upper,https://jlcpcb.com/partdetail/C53280140
+Power trial,Logic lower,1,PTFR0603Q10K0N9,C51822132,0603,SMT Assembly,Economic and Standard,5917,2026-12-25,10k 0.02% 10 ppm/K,https://jlcpcb.com/partdetail/C51822132
+Power trial,Logic trim,1,0603WAF1500T5E,C22808,0603,SMT Assembly,Economic and Standard,1245708,2026-12-25,150 ohms,https://jlcpcb.com/partdetail/C22808
+Power trial,VM bleed,1,0603WAF1001T5E,C21190,0603,SMT Assembly,Economic and Standard,31293187,2026-12-25,1k VM bleed. Check decay and dissipation.,https://jlcpcb.com/partdetail/C21190
+Power trial,Wheel ramp,1,CL10B224KA8NNNC,C21120,0603,SMT Assembly,Economic and Standard,1139073,2026-12-25,220 nF trial for 22 ms nominal soft start,https://jlcpcb.com/partdetail/C21120
+Power trial,Bank damping,1,PA2512FKE7W0R05E,C375690,2512,SMT Assembly,Economic and Standard,11273,2026-12-25,50 milliohm series. Verify pulse and loop stability.,https://jlcpcb.com/partdetail/C375690
+Power trial,Wheel energy storage,3,16SVPF1000M,C236289,SMD 10x12.6mm,SMT Assembly,Economic and Standard,1199,2026-12-25,1000 uF 16 V polarized 12.6 mm body. Verify land pattern and clearance.,https://jlcpcb.com/partdetail/C236289
+Stop trial,Arm latch,1,SN74LVC1G74DCTR,C840104,MSOP-8,SMT Assembly,Economic and Standard,7818,2026-12-25,Power and fault veto require fresh arm edge,https://jlcpcb.com/partdetail/C840104
+Stop trial,Veto inputs,1,SN74HCS08PWR,C2868022,TSSOP-14,SMT Assembly,Economic and Standard,704,2026-12-25,Quad AND candidate for asynchronous clear conditions,https://jlcpcb.com/partdetail/C2868022
+Stop trial,Watchdog,1,STWD100NXWY3F,C1852782,SOT-23-5,SMT Assembly,Economic and Standard,5,2026-12-25,Output releases periodically on stall. Verify reset timing and retained inhibit,https://jlcpcb.com/partdetail/C1852782
+LiPo protection,Protector,1,HY2120-CB,C116509,SOT-23-6,SMT Assembly,Economic and Standard,13425,2026-12-25,HYCON section 10. Backup only. Lacks balancing and zero-volt lockout.,https://jlcpcb.com/partdetail/C116509
+LiPo protection,Switches,2,CSD17576Q5B,C157569,VSONP-8(5x6),SMT Assembly,Economic and Standard,285,2026-12-25,M1 and M2. Check gate drive and fault pulse limits,https://jlcpcb.com/partdetail/C157569
+LiPo protection,Cell inputs,2,0603WAF3300T5E,C23138,0603,SMT Assembly,Economic and Standard,3650865,2026-12-25,R1 and R2 330 ohms,https://jlcpcb.com/partdetail/C23138
+LiPo protection,CS input,1,0603WAF2001T5E,C22975,0603,SMT Assembly,Economic and Standard,7973336,2026-12-25,R3 2 kilohms,https://jlcpcb.com/partdetail/C22975
+LiPo protection,Filters,2,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,C1 and C2 100 nF,https://jlcpcb.com/partdetail/C14663
+LiPo protection,Sense resistor,1,PA2512FKF7T0R01E,C723413,2512,SMT Assembly,Economic and Standard,10600,2026-12-25,10 milliohms 3 W. Proposed addition to section 10. Verify total resistance pulse rating and heat,https://jlcpcb.com/partdetail/C723413
+LiPo interface,Power,1,XT60PW-M,C98732,-,Wave Soldering,Economic and Standard,117626,2026-12-25,Main power via premade fused harness. Verify polarity and fit,https://jlcpcb.com/partdetail/C98732
+LiPo interface,Balance,1,B3B-XH-A(LF)(SN),C144394,"Plugin,P=2.5mm",Wave Soldering,Economic and Standard,274616,2026-12-25,Three positions. Verify center tap and fault isolation. Never bridge power leads,https://jlcpcb.com/partdetail/C144394
 Smart battery study,SMBus charger,1,LTC4100EG#TRPBF,C580838,SSOP-24-208mil,SMT Assembly,Economic and Standard,9,2026-12-24,Level 2 candidate only. Verify RRC2057 requests wake limits bias and support parts,https://jlcpcb.com/partdetail/C580838
 Smart battery study,USB PD sink,1,HUSB238_002DD,C7471904,DFN-10L(3x3),SMT Assembly,Economic and Standard,17572,2026-12-24,15 V proposal only. Lower offers possible. Check current and contract gating,https://jlcpcb.com/partdetail/C7471904
 Smart battery study,Pack contacts,1,RRC-MC20-180-10,C6785899,"Plugin,P=5mm",Wave Soldering,Economic and Standard,0,2026-12-24,Out of stock. Verify JLCPCB sourcing orientation and loaded drop,https://jlcpcb.com/partdetail/C6785899
-Charge hold,2S balance charger,1,MP2672GD-0000-Z,C2837210,QFN-18(2x3),SMT Assembly,Economic and Standard,149,2026-12-24,Direct MID connection rejected. No approved balancing circuit,https://jlcpcb.com/partdetail/C2837210
-Charge hold,USB-C current detection,1,TUSB320LIRWBR,C2836598,X2-QFN-12(1.6x1.6),SMT Assembly,Standard Only,2082,2026-12-24,Sink GPIO mode candidate. Verify startup and power-off behavior before use,https://jlcpcb.com/partdetail/C2836598
-Alternative,2S charger,1,BQ25886RGER,C2765094,VQFN-24-EP(4x4),SMT Assembly,Economic and Standard,4404,2026-12-24,Exclude 2s1pmj1 pairing. Requires compatible pack with verified balance and temperature control. Keep drive off SYS,https://jlcpcb.com/partdetail/C2765094
-Charge hold,USB-C,1,USB4105-GF-A,C3020560,SMD,SMT Assembly,Economic and Standard,435,2026-12-24,Check shell tabs and factory assembly on chosen footprint,https://jlcpcb.com/partdetail/C3020560
-Charge hold,USB ESD,1,TPD4E05U06DQAR,C138714,USON-10(1x2.5),SMT Assembly,Economic and Standard,40796,2026-12-24,CC and data protection if routed,https://jlcpcb.com/partdetail/C138714
-Charge hold,Boost inductor,1,MHCI05020-1R0M-R8,C285734,"SMD,5.7x5.4mm",SMT Assembly,Economic and Standard,150,2026-12-24,1 uH candidate verify peak and thermal limits,https://jlcpcb.com/partdetail/C285734
-Alternative,D-Tap adapter input,1,XT60PW-M,C98732,-,Wave Soldering,Economic and Standard,116480,2026-12-24,ZG-V50 fallback only. Verify fused lead and polarity. Requires new 14.8 V nominal input,https://jlcpcb.com/partdetail/C98732
-Alternative,Logic module,1,TPSM84824MOLR,C2761172,QFM-24(7.5x7.5),SMT Assembly,Economic and Standard,376,2026-12-24,Logic buck alternative only lacks headroom for 6 V motor rail at low 2S voltage,https://jlcpcb.com/partdetail/C2761172
+USB-C target,Standalone 2S boost charger,1,BQ25886RGER,C2765094,VQFN-24-EP(4x4),SMT Assembly,Economic and Standard,4393,2026-12-25,TI Fig 20. OTG low. VSET pending pack approval. Keep BAT isolated and /CE inhibited.,https://jlcpcb.com/partdetail/C2765094
+USB-C target,USB-C current detection,1,FUSB303BTMX,C895444,X2-QFN-12(1.6x1.6),SMT Assembly,Economic and Standard,10866,2026-12-25,Sink GPIO mode. VBUS powered. OUT1 low for 1.5 A or 3 A. Verify startup and unplug.,https://jlcpcb.com/partdetail/C895444
+USB-C target,Port ESD,1,TPD4E05U06DQAR,C138714,USON-10(1x2.5),SMT Assembly,Economic and Standard,36873,2026-12-25,CC1 CC2 D+ D- at receptacle. Does not clamp VBUS.,https://jlcpcb.com/partdetail/C138714
+USB-C target,USB-C port,1,USB4105-GF-A,C3020560,SMD,SMT Assembly,Economic and Standard,1116,2026-12-25,Check shell tabs and orientation at quote.,https://jlcpcb.com/partdetail/C3020560
+USB-C target,Pack thermistor port,1,B2B-PH-K-S(LF)(SN),C131337,"Plugin,P=2mm",Wave Soldering,Economic and Standard,376085,2026-12-25,External 103AT-2 probe and premade cable unverified.,https://jlcpcb.com/partdetail/C131337
+USB-C target,Master OFF contact,1,WJ500V-5.08-2P,C8465,"Plugin,P=5.08mm",Wave Soldering,Economic and Standard,253585,2026-12-25,Additional two-wire loop to isolated auxiliary contact. Leave open during hold.,https://jlcpcb.com/partdetail/C8465
+USB-C target,Boost inductor,1,MHCI05020-1R0M-R8,C285734,"SMD,5.7x5.4mm",SMT Assembly,Economic and Standard,150,2026-12-25,1 uH. Check saturation and temperature.,https://jlcpcb.com/partdetail/C285734
+USB-C target,Activity LED,1,KT-0603Y,C2287,0603,SMT Assembly,Economic and Standard,103921,2026-12-25,Amber STAT. Dark is ambiguous.,https://jlcpcb.com/partdetail/C2287
+USB-C target,LED current,1,0603WAF2001T5E,C22975,0603,SMT Assembly,Economic and Standard,7947912,2026-12-25,2k from REGN in series with LED.,https://jlcpcb.com/partdetail/C22975
+USB-C target,Sink selection,1,0603WAF9103T5E,C23263,0603,SMT Assembly,Economic and Standard,50602,2026-12-25,910k to ground on PORT. Check sampling at startup.,https://jlcpcb.com/partdetail/C23263
+USB-C target,Bias,4,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54178214,2026-12-25,Two 10k for VBUS to /CE divider plus PG and STAT pull-ups to REGN.,https://jlcpcb.com/partdetail/C25804
+USB-C target,Input ceiling,1,0603WAF9100T5E,C23264,0603,SMT Assembly,Economic and Standard,202517,2026-12-25,910 ohms. 1.220 A nominal. Verify total USB draw.,https://jlcpcb.com/partdetail/C23264
+USB-C target,Fast charge setting,1,0603WAF2401T5E,C22940,0603,SMT Assembly,Economic and Standard,631258,2026-12-25,2.4k. 0.630 A nominal before input limiting. Simulator only.,https://jlcpcb.com/partdetail/C22940
+USB-C target,Temperature bias,1,0603WAF5231T5E,C23068,0603,SMT Assembly,Economic and Standard,96856,2026-12-25,5.23k to REGN.,https://jlcpcb.com/partdetail/C23068
+USB-C target,Temperature shunt,1,0603WAF3012T5E,C23000,0603,SMT Assembly,Economic and Standard,61677,2026-12-25,30.1k in parallel with probe.,https://jlcpcb.com/partdetail/C23000
+USB-C target,CC bypass,1,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31013957,2026-12-25,100 nF at FUSB303B VDD.,https://jlcpcb.com/partdetail/C14663
+USB-C target,Bootstrap,1,CL10B473KB8NNNC,C1622,0603,SMT Assembly,Economic and Standard,1452049,2026-12-25,47 nF BTST to SW.,https://jlcpcb.com/partdetail/C1622
+USB-C target,Input and bias,2,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,2879148,2026-12-25,4.7 uF each at VBUS and REGN. Verify bias loss and inrush.,https://jlcpcb.com/partdetail/C19666
+USB-C target,Reservoirs,8,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,127618,2026-12-25,22 uF nominal. One PMID five SYS two BAT. Confirm effective capacitance.,https://jlcpcb.com/partdetail/C21397
+Charge trial,USB-C current detection,1,TUSB320LIRWBR,C2836598,X2-QFN-12(1.6x1.6),SMT Assembly,Standard Only,2050,2026-12-25,Sink GPIO mode candidate. Verify startup and power-off behavior before use,https://jlcpcb.com/partdetail/C2836598
+Charge trial,USB-C,1,USB4105-GF-A,C3020560,SMD,SMT Assembly,Economic and Standard,328,2026-12-25,Check shell tabs and factory assembly on chosen footprint,https://jlcpcb.com/partdetail/C3020560
+Charge trial,USB ESD,1,TPD4E05U06DQAR,C138714,USON-10(1x2.5),SMT Assembly,Economic and Standard,36911,2026-12-25,CC1 CC2 D+ and D- at connector,https://jlcpcb.com/partdetail/C138714
+Charge trial,Boost inductor,1,MHCI05020-1R0M-R8,C285734,"SMD,5.7x5.4mm",SMT Assembly,Economic and Standard,150,2026-12-25,1 uH candidate verify peak and thermal limits,https://jlcpcb.com/partdetail/C285734
+Alternative,D-Tap adapter input,1,XT60PW-M,C98732,-,Wave Soldering,Economic and Standard,117626,2026-12-25,ZG-V50 fallback only. Verify fused lead and polarity. Requires new 14.8 V nominal input,https://jlcpcb.com/partdetail/C98732
+Alternative,Logic module,1,TPSM84824MOLR,C2761172,QFM-24(7.5x7.5),SMT Assembly,Economic and Standard,376,2026-12-25,Logic buck alternative only lacks headroom for 6 V motor rail at low 2S voltage,https://jlcpcb.com/partdetail/C2761172
 Rejected,2S charger,1,SY6982CQDC,C7435940,QFN-16(3x3),SMT Assembly,Economic and Standard,0,2026-12-23,No listed stock and CV tolerance unresolved,https://jlcpcb.com/partdetail/C7435940
+Charge trial,Charge activity,1,KT-0603Y,C2287,0603,SMT Assembly,Economic and Standard,104112,2026-12-25,Yellow STAT LED. Dark is ambiguous.,https://jlcpcb.com/partdetail/C2287
+Charge trial,LED current,1,0603WAF2001T5E,C22975,0603,SMT Assembly,Economic and Standard,7973336,2026-12-25,2k series from REGN,https://jlcpcb.com/partdetail/C22975
+Charge trial,2S charger,1,BQ25886RGER,C2765094,VQFN-24-EP(4x4),SMT Assembly,Economic and Standard,4393,2026-12-25,TI Fig 20. VSET grounded. Charge disabled and BAT isolated. Exclude 2s1pmj1.,https://jlcpcb.com/partdetail/C2765094
+Charge trial,USB bias,1,TPS70933DBVR,C89347,SOT-23-5,SMT Assembly,Economic and Standard,96809,2026-12-25,3.3 V only for CC logic. Check rise time.,https://jlcpcb.com/partdetail/C89347
+Charge trial,Thermistor port,1,B2B-PH-K-S(LF)(SN),C131337,PH 2mm,Wave Soldering,Economic and Standard,376212,2026-12-25,External pack-contact 103AT-2 probe required. Confirm premade lead.,https://jlcpcb.com/partdetail/C131337
+Charge trial,VBUS sense A,1,0603WAF4703T5E,C23178,0603,SMT Assembly,Economic and Standard,981781,2026-12-25,470k in series with 430k,https://jlcpcb.com/partdetail/C23178
+Charge trial,VBUS sense B,1,0603WAF4303T5E,C25969,0603,SMT Assembly,Economic and Standard,154017,2026-12-25,430k,https://jlcpcb.com/partdetail/C25969
+Charge trial,Open drain and inhibit,5,0603WAF1002T5E,C25804,0603,SMT Assembly,Economic and Standard,54314422,2026-12-25,10k on CC outputs and PG STAT and nCE,https://jlcpcb.com/partdetail/C25804
+Charge trial,Input ceiling,1,0603WAF4990T5E,C23065,0603,SMT Assembly,Economic and Standard,316273,2026-12-25,499 ohm. 2.22 A nominal only with approved source.,https://jlcpcb.com/partdetail/C23065
+Charge trial,Charge setting,1,0603WAF3901T5E,C23018,0603,SMT Assembly,Economic and Standard,664600,2026-12-25,3.90k nominal 1.024 A before input and thermal limiting,https://jlcpcb.com/partdetail/C23018
+Charge trial,TS upper,1,0603WAF5231T5E,C23068,0603,SMT Assembly,Economic and Standard,96876,2026-12-25,5.23k to REGN,https://jlcpcb.com/partdetail/C23068
+Charge trial,TS lower,1,0603WAF3012T5E,C23000,0603,SMT Assembly,Economic and Standard,61677,2026-12-25,30.1k shunt at probe,https://jlcpcb.com/partdetail/C23000
+Charge trial,Bootstrap,1,CL10B473KB8NNNC,C1622,0603,SMT Assembly,Economic and Standard,1453523,2026-12-25,47 nF,https://jlcpcb.com/partdetail/C1622
+Charge trial,CC bypass,1,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,100 nF,https://jlcpcb.com/partdetail/C14663
+Charge trial,USB bias input,1,CL10A105KB8NNNC,C15849,0603,SMT Assembly,Economic and Standard,11937392,2026-12-25,1 uF,https://jlcpcb.com/partdetail/C15849
+Charge trial,Bias and input,3,CL10A475KO8NNNC,C19666,0603,SMT Assembly,Economic and Standard,2889393,2026-12-25,4.7 uF USB bias output VBUS and REGN. Check bias derating.,https://jlcpcb.com/partdetail/C19666
+Charge trial,Charge reservoirs,8,GRM32ER71E226KE15L,C21397,1210,SMT Assembly,Economic and Standard,127630,2026-12-25,22 uF. One PMID five SYS two BAT. Verify installed effective capacitance.,https://jlcpcb.com/partdetail/C21397
+Balance trial,2S balancer,1,BQ29200DRBR,C2865505,VSON-8-EP(3x3),SMT Assembly,Economic and Standard,6176,2026-12-25,TI Fig 9. CB_EN held high pending valid cell checks. OUT unused. Verify DRB0008B pad.,https://jlcpcb.com/partdetail/C2865505
+Balance trial,Upper cell filter,1,RC0603FR-07160RL,C185369,0603,SMT Assembly,Economic and Standard,87254,2026-12-25,R1105 160 ohms to VC2,https://jlcpcb.com/partdetail/C185369
+Balance trial,Lower cell filter,1,0603WAF2610T5E,C22925,0603,SMT Assembly,Economic and Standard,14999,2026-12-25,R1106 261 ohms to VC1. 1% trial near the 260 ohm example.,https://jlcpcb.com/partdetail/C22925
+Balance trial,Balance current,1,0603WAF1200T5E,C22787,0603,SMT Assembly,Economic and Standard,3215385,2026-12-25,R1107 120 ohms to VC1_CB per section 7.6,https://jlcpcb.com/partdetail/C22787
+Balance trial,Balance supply,1,0603WAF1000T5E,C22775,0603,SMT Assembly,Economic and Standard,11324119,2026-12-25,R1108 100 ohms from fused positive to VDD,https://jlcpcb.com/partdetail/C22775
+Balance trial,Balance inhibit,1,0603WAF4702T5E,C25819,0603,SMT Assembly,Economic and Standard,4582686,2026-12-25,R1109 47k to local VDD only. No pull-down fitted.,https://jlcpcb.com/partdetail/C25819
+Balance trial,Balance filters and delay,4,CC0603KRX7R9BB104,C14663,0603,SMT Assembly,Economic and Standard,31084304,2026-12-25,C1103 to C1106 100 nF. VC2 to VC1 plus VC1 VDD and CD to cell negative.,https://jlcpcb.com/partdetail/C14663

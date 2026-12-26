@@ -10,24 +10,26 @@ L298N dual driver module,2,Bench only,Existing motor tests succeeded. Keep separ
 Six-AA holder,1,Legacy,Replaced by the 2S pack in the target assembly
 5 V 5 A UBEC,1,Bench fallback,Verify full-load regulation across the usable 2S input range
 Joystick,1,Optional,Check actual axes and deadman control before use
-2S LiPo battery,1,Study only,Gaoneng GNB50002S5A 7.4 V 5 Ah 5C. Hold purchase and charging per battery-options.md
-2S protection circuit,1 set,Study only,HY2120-CB with two CSD17576Q5B and proposed 10 milliohm resistor. See LiPo protection group in controller-candidates.csv
-Battery harness,1 set,Conditional,XT60PW-M and B3B-XH-A(LF)(SN). Verify fused main lead and isolated balance connection
+Protected 2S retail battery,1,Hold,No qualified P1.0 pack. See battery-options.md for 50E XH and SmallRig 4331 discharge path and charging limits
+2S LiPo battery,1,P0.9 study only,Gaoneng GNB50002S5A 7.4 V 5 Ah 5C. Hold purchase and charging per battery-options.md
+2S protection circuit,1 set,P0.9 study only,HY2120-CB with two CSD17576Q5B and proposed 10 milliohm resistor. See LiPo protection group in controller-candidates.csv
+Battery harness,1 set,Conditional,P1.0 J704 provisional XT60PW-M. Require premade fused protected two-wire path with rated contacts. No midpoint
 Battery temperature probe,1,Conditional,Match selected charger curve. Verify thermal contact and open and short fault behavior before charging
 USB-C receptacle,1,Required,Dedicated PCB charging port without cable swap. GCT USB4105-GF-A candidate. Verify housing clearance and footprint
-USB-C current detection,1,Conditional,TUSB320LIRWBR under review for 5 V. Verify input limits with MCU off. Rev A.3 used TUSB320LAIRWBR
-USB input protection,1,Conditional,Recheck voltage ratings before PD. Legacy TPS259472LRPWR on VBUS only. Verify inrush reverse blocking and clamp behavior
-Onboard 2S Li-ion charger,1,Open,Reject direct MP2672GD-0000-Z MID tap across HY2120-CB cutoff. Installed charging unverified. Keep Rev A.3 on hold with R803 and R814 omitted
+USB-C current detection,1,Conditional,P1.0 FUSB303BTMX C895444 at 5 V. Verify direct bias and master-off permission. Rev A.3 used TUSB320LAIRWBR
+USB input protection,1,Conditional,P1.0 TPD4E05U06DQAR C138714 on CC and data only. No PD. Verify VBUS inrush and hot-plug voltage
+Onboard 2S Li-ion charger,1,Hold,P1.0 BQ25886RGER C2765094 isolated 8.2 V trial. Leave J1203 open. Exclude self-charging packs from BAT. Keep Rev A.3 on hold with R803 and R814 omitted
 Charge indicators and drive interlock,1 set,Required,Use charger activity output if available. VBUS must inhibit propulsion even during a charge fault. Require deliberate rearm
-USB power supply and cable,1 set,External accessory,Rev A uses 5 V Type-C advertising 3 A with DCP signature and data-capable 3 A C-to-C cable. Verify source compatibility with the selected IC
+USB power supply and cable,1 set,External accessory,P1.0 trial 5 V Type-C advertising 1.5 A or 3 A with DCP signature and data-capable 3 A C-to-C cable. Verify full cycle
 Power protection and disconnects,1 set,Rev A reference,LTC4365ITS8#TRMPBF and paired CSD17576Q5B. Verify fault isolation and safe operating area
 Pack fuse and holder,1 set,Conditional,Size for actual connector and wiring after load checks. Littelfuse 0297010.WXNV and FHMS201 are Rev A references only
 Master and propulsion switches,2,Conditional,Verify DC interruption and panel fit. Verify master-off for charging and direct cutoff feedback. J801 loop is A.3 only
 J301 brake load,1,Required on A.3,Guarded external 1 ohm heatsunk pulse resistor. Determine prototype absorption from measured braking energy
 Pi 4 feed,1,Conditional,Single protected feed. Verify contact drop inrush fault recovery and reverse blocking. A.3 used TPS259481AYWPR
-Motor supply stage,1,Conditional,TPS56837RPAR for 5.898 V nominal. Verify simultaneous current limits dropout and braking energy
-Logic supply stage,1,Conditional,TPS56837RPAR near 5.1 V. Protect Pi encoders and LDO and check 4.7 uH trial
-Scanner supply stage,1,Conditional,Budget separate TPS56837RPAR near 5.3 V. Check ripple spin-up recovery and operation through wheel cutoff before combining rails
+Shared 5 V supply,1,Selected for prototype,TI TPS568215RNNR C473367 at 5.1546 V nominal. Use the Shared buck group in controller-candidates.csv. Verify load steps and efficiency before layout
+Motor supply stage,1,P0.9 only,TPS56837RPAR 5.898 V. Next drawing uses a wheel cutoff after the shared buck
+Logic supply stage,1,P0.9 only,TPS56837RPAR near 5.1 V. Next drawing retains a protected logic branch
+Scanner supply stage,1,P0.9 only,TPS56837RPAR 5.208 V. Next drawing retains separate core and motor wiring
 Removable jumper caps,5,A.3 service only,2.54 mm for J901 through J905. Ship disconnected
 Local MCU supply,1,Conditional,TLV75533PDBVR from protected logic. IN and EN maximum 5.5 V operating and 6 V absolute. Check heat
 Motion controller PCB,1,Proposed,One JLCPCB assembled board including all plugs. Stack or cable after fit check. Top-side debug access

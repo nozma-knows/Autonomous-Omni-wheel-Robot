@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "AMIR    /    07   Power distribution")
-		(rev "P0.5")
+		(rev "P0.9")
 		(company "PHASE 7   /   PROTOTYPE")
 		(comment 1 "DRAFT   /   NO FABRICATION OR POWER")
 	)
@@ -824,7 +824,7 @@
 		)
 		(uuid "93a85724-67d3-5eee-954f-04de477ee63e")
 	)
-	(text "Upstream work     /     Fused main lead, cell protection, valid tap detection, polarity protection and a separate charging branch before J701."
+	(text "Sheets 11 and 12 remain separate from PACK_PROT. Resolve polarity, valid tap, cell balance and charging interlocks before joining them."
 		(exclude_from_sim no)
 		(at 20.32 242.57 0)
 		(effects

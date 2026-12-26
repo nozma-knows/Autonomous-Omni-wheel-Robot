@@ -1,0 +1,42 @@
+AMIR P0.7 isolated ramp, one of two TLV1822 channels. Settled SYS_IN and REF5.
+.include tlv1821.lib
+.param start=5.1045 upper=3300 lower=75k ref=5 slope=5000
+.param ovtop=34800 ovbot=10000 dly=20u primary=1 load=100 cout=23u
+Vsys sys 0 7.4
+Vref ref 0 {ref}
+R1101 ref trip 1k
+Vraw raw 0 PWL(0 {start} 250u {start} {250u+(5.9-start)/slope} 5.9)
+R1102 raw sense {upper}
+R1103 sense 0 {lower}
+* Macro already has 1 pF to the rails per input.
+Cs sense 0 7p
+Ct trip 0 7p
+Cd sense trip 2p
+Xcmp trip sense sys 0 en TLV1821
+R808 raw en 10k
+R809 en 0 10k
+Cpin en 0 30p
+* Equivalent DC arms. Scanner lower arm includes the 1.1k series trim.
+R810 raw ov {ovtop}
+R811 ov 0 {ovbot}
+Iov ov 0 100n
+* Delayed ideal opening, two independent paths as in P0.5.
+Ben en_cmd 0 V={2*((v(en)>1.07) || (primary<0.5))}
+Bov ov_cmd 0 V={2*(v(ov)<1.23)}
+Ren en_cmd te 50
+Rov ov_cmd to1 50
+Ten te 0 en_ok 0 z0=50 td={dly}
+Tov to1 0 ov_ok 0 z0=50 td=1u
+Rte en_ok 0 50
+Rto ov_ok 0 50
+Bpermit permit 0 V={min(v(en_ok),v(ov_ok))}
+Sfuse raw out permit 0 fuse
+.model fuse sw(ron=0.0122 roff=1e9 vt=0.5)
+Cout out 0 {cout}
+Rload out 0 {load}
+.tran 20n {250u+(5.73-start)/slope+5u} 0 20n
+.meas tran en_v find v(raw) when v(en)=1.07 fall=1 td=250u
+.meas tran opened find v(raw) when v(permit)=0.5 fall=1 td=250u
+.meas tran peak max v(out) from=250u
+.meas tran idle find v(en) at=245u
+.end

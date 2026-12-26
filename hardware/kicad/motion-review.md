@@ -2,7 +2,7 @@
 
 [Rev A.3 project](AMIR-Rev-A3/AMIR-Rev-A3.kicad_sch) · [Power review](power-review.md) · [Phase 7 checks](../phase-7-checks.csv) · [Probe map](../rev-a3-probes.csv)
 
-**Hold layout and powered use.** Keep R803 and R814 absent and J901–J905 open. The four individual bridges below belong to A.3. The [simplified prototype](../controller-scope.md) now evaluates two dual bridges first with pair-level fault reporting. See [P0.5](AMIR-Prototype/README.md) for the dual-driver draft. Keep the MCU, timer allocation and IMU as starting points. Resolve scanner restart and loss of control before reusing the interlocks.
+**Hold layout and powered use.** Keep R803 and R814 absent and J901–J905 open. The four individual bridges below belong to A.3. The [simplified prototype](../controller-scope.md) now evaluates two dual bridges first with pair-level fault reporting. See [P0.9](AMIR-Prototype/README.md) for the dual-driver draft. Keep the MCU, timer allocation and IMU as starting points. Resolve scanner restart and loss of control before reusing the interlocks.
 
 ## 07 and 09 · What happens when control stops?
 

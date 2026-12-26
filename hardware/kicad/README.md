@@ -2,11 +2,17 @@
 
 The prototype uses `Motion.kicad_sym` and Rev A uses `AMIR.kicad_sym`. Each has a local `sym-lib-table`. Keep both files beside the sheets. The local `PWR_FLAG` comes from the [KiCad power library](https://gitlab.com/kicad/libraries/kicad-symbols) under the [KiCad libraries license](https://www.kicad.org/libraries/license/). This lets the same electrical checks run with an empty global symbol table.
 
-## P0.5 · Simplified controller prototype
+## P1.0 · Current single-supply prototype
+
+[Open in KiCad](AMIR-P1/AMIR-P1.kicad_pro) · [Sheet guide and holds](AMIR-P1/README.md) · [Review PDF](AMIR-P1/AMIR-P1.pdf) · [Parts](AMIR-P1/parts.csv)
+
+Run `python3 -B hardware/kicad/check_p1.py` from the repository root. Battery and charging paths remain isolated. Keep all external contacts open. No power, layout or fabrication.
+
+## P0.9 · Earlier controller prototype
 
 [Project and sheet guide](AMIR-Prototype/README.md) · [Open in KiCad](AMIR-Prototype/AMIR-Prototype.kicad_pro) · [Review PDF](AMIR-Prototype/AMIR-Prototype.pdf)
 
-This separate draft covers motion, feedback, drive inhibit, the Pi 4B, direct RPLIDAR A1 and three regulated supplies. The battery and charger are disconnected. WH_EN, SAFE_OK, SCAN_OK and SPIN_OK are held low pending the external interlocks. Keep it unpowered. Run `python3 -B hardware/kicad/check_prototype.py` from the repository root.
+This separate draft covers motion, feedback, drive inhibit, the Pi 4B, direct RPLIDAR A1 and three regulated supplies. Sheets 11 and 12 add battery protection, passive balancing and USB-C charging. Balance and charge remain disabled. Their positive paths remain open. WH_EN, SAFE_OK, SCAN_OK and SPIN_OK are held low pending the external interlocks. Keep it unpowered. Run `python3 -B hardware/kicad/check_prototype.py` from the repository root.
 
 ## Rev A.3 · simplified power draft
 
